@@ -1,0 +1,151 @@
+name,branch,visit_date,product,rating,text
+Fulana,N04,2026-09-19,contact lenses,1,Fulana: picked up contact lenses from N04 (2026-09-19). Still waiting for them to sort it out.
+Fulan,N06,2026-09-20,contact lenses,3,Quick eye test at N06 on 2026-09-20. Happy with my contact lenses. Fulan
+Fulan,N02,2026-10-13,contact lenses,1,Fulan: picked up contact lenses from N02 (2026-10-13). Still waiting for them to sort it out.
+Fulana,E05,2026-10-07,frames,1,Fulana: picked up frames from E05 (2026-10-07). Still waiting for them to sort it out.
+Fulana,S02,2026-09-27,single-vision lenses,3,"Fulana here. S02, 2026-09-27: friendly staff and fair price for single-vision lenses."
+Fulana,N01,2026-09-10,sunglasses,2,Bought sunglasses at N01 on 2026-09-10. Service was slow and I complained. Fulana
+Fulana,E01,2026-09-28,children's frames,1,"Fulana here. Visited E01 on 2026-09-28 for children's frames. Not happy, I have filed a complaint."
+Fulan,C03,2026-09-07,contact lenses,4,Quick eye test at C03 on 2026-09-07. Happy with my contact lenses. Fulan
+Fulan,W03,2026-09-19,frames,5,"Fulan: great service at W03 on 2026-09-19, my frames were ready on time."
+Fulan,S01,2026-10-19,sunglasses,2,"Fulan here. Visited S01 on 2026-10-19 for sunglasses. Not happy, I have filed a complaint."
+Fulan,S03,2026-10-08,children's frames,5,Quick eye test at S03 on 2026-10-08. Happy with my children's frames. Fulan
+Fulan,C06,2026-09-13,single-vision lenses,5,"Fulan here. C06, 2026-09-13: friendly staff and fair price for single-vision lenses."
+Fulan,N02,2026-10-09,children's frames,5,"Fulan: great service at N02 on 2026-10-09, my children's frames were ready on time."
+Fulana,C06,2026-09-02,children's frames,3,"Fulana: great service at C06 on 2026-09-02, my children's frames were ready on time."
+Fulana,W03,2026-09-08,single-vision lenses,5,Quick eye test at W03 on 2026-09-08. Happy with my single-vision lenses. Fulana
+Fulana,S06,2026-09-09,single-vision lenses,1,"Fulana here. Visited S06 on 2026-09-09 for single-vision lenses. Not happy, I have filed a complaint."
+Fulan,E06,2026-09-10,frames,2,Bought frames at E06 on 2026-09-10. Service was slow and I complained. Fulan
+Fulana,W05,2026-10-10,sunglasses,1,Fulana: picked up sunglasses from W05 (2026-10-10). Still waiting for them to sort it out.
+Fulana,E03,2026-09-06,frames,3,"Fulana: great service at E03 on 2026-09-06, my frames were ready on time."
+Fulan,C02,2026-09-13,contact lenses,3,Quick eye test at C02 on 2026-09-13. Happy with my contact lenses. Fulan
+Fulan,S03,2026-10-12,sunglasses,1,Fulan: picked up sunglasses from S03 (2026-10-12). Still waiting for them to sort it out.
+Fulan,E06,2026-09-15,sunglasses,4,"Fulan here. E06, 2026-09-15: friendly staff and fair price for sunglasses."
+Fulan,S03,2026-10-02,contact lenses,2,"Fulan here. Visited S03 on 2026-10-02 for contact lenses. Not happy, I have filed a complaint."
+Fulan,C06,2026-10-04,children's frames,3,Quick eye test at C06 on 2026-10-04. Happy with my children's frames. Fulan
+Fulana,C01,2026-10-05,single-vision lenses,5,"Fulana: great service at C01 on 2026-10-05, my single-vision lenses were ready on time."
+Fulana,W01,2026-09-07,frames,1,Fulana: picked up frames from W01 (2026-09-07). Still waiting for them to sort it out.
+Fulan,W04,2026-09-26,frames,2,Bought frames at W04 on 2026-09-26. Service was slow and I complained. Fulan
+Fulana,S01,2026-10-03,contact lenses,4,"Fulana: great service at S01 on 2026-10-03, my contact lenses were ready on time."
+Fulana,E03,2026-09-01,contact lenses,3,"Fulana here. E03, 2026-09-01: friendly staff and fair price for contact lenses."
+Fulan,S06,2026-09-11,sunglasses,2,Fulan: picked up sunglasses from S06 (2026-09-11). Still waiting for them to sort it out.
+Fulana,W06,2026-10-22,children's frames,3,"Fulana here. W06, 2026-10-22: friendly staff and fair price for children's frames."
+Fulan,C03,2026-10-04,single-vision lenses,1,Fulan: picked up single-vision lenses from C03 (2026-10-04). Still waiting for them to sort it out.
+Fulana,S02,2026-10-13,contact lenses,5,Quick eye test at S02 on 2026-10-13. Happy with my contact lenses. Fulana
+Fulan,W04,2026-09-18,single-vision lenses,2,Fulan: picked up single-vision lenses from W04 (2026-09-18). Still waiting for them to sort it out.
+Fulana,E02,2026-10-24,children's frames,5,Quick eye test at E02 on 2026-10-24. Happy with my children's frames. Fulana
+Fulana,E06,2026-09-02,contact lenses,4,Quick eye test at E06 on 2026-09-02. Happy with my contact lenses. Fulana
+Fulan,S03,2026-10-25,single-vision lenses,5,"Fulan: great service at S03 on 2026-10-25, my single-vision lenses were ready on time."
+Fulan,N03,2026-09-11,contact lenses,4,"Fulan: great service at N03 on 2026-09-11, my contact lenses were ready on time."
+Fulana,N04,2026-09-14,sunglasses,4,Quick eye test at N04 on 2026-09-14. Happy with my sunglasses. Fulana
+Fulana,C04,2026-09-18,single-vision lenses,2,"Fulana here. Visited C04 on 2026-09-18 for single-vision lenses. Not happy, I have filed a complaint."
+Fulan,E06,2026-09-17,contact lenses,1,Bought contact lenses at E06 on 2026-09-17. Service was slow and I complained. Fulan
+Fulan,W03,2026-10-01,children's frames,4,"Fulan: great service at W03 on 2026-10-01, my children's frames were ready on time."
+Fulana,S01,2026-10-17,contact lenses,1,Bought contact lenses at S01 on 2026-10-17. Service was slow and I complained. Fulana
+Fulan,C01,2026-10-12,single-vision lenses,4,"Fulan: great service at C01 on 2026-10-12, my single-vision lenses were ready on time."
+Fulan,W05,2026-09-22,progressive lenses,4,Quick eye test at W05 on 2026-09-22. Happy with my progressive lenses. Fulan
+Fulana,C01,2026-10-19,progressive lenses,4,"Fulana here. C01, 2026-10-19: friendly staff and fair price for progressive lenses."
+Fulana,E01,2026-10-09,single-vision lenses,1,Fulana: picked up single-vision lenses from E01 (2026-10-09). Still waiting for them to sort it out.
+Fulan,E01,2026-10-09,sunglasses,2,Bought sunglasses at E01 on 2026-10-09. Service was slow and I complained. Fulan
+Fulana,W06,2026-10-25,children's frames,5,"Fulana: great service at W06 on 2026-10-25, my children's frames were ready on time."
+Fulana,C02,2026-10-28,sunglasses,1,Bought sunglasses at C02 on 2026-10-28. Service was slow and I complained. Fulana
+Fulan,E06,2026-10-27,contact lenses,1,"Fulan here. Visited E06 on 2026-10-27 for contact lenses. Not happy, I have filed a complaint."
+Fulan,E06,2026-10-19,children's frames,1,"Fulan here. Visited E06 on 2026-10-19 for children's frames. Not happy, I have filed a complaint."
+Fulana,S02,2026-10-21,contact lenses,4,"Fulana: great service at S02 on 2026-10-21, my contact lenses were ready on time."
+Fulan,S04,2026-09-26,contact lenses,1,"Fulan here. Visited S04 on 2026-09-26 for contact lenses. Not happy, I have filed a complaint."
+Fulana,E06,2026-09-12,sunglasses,2,"Fulana here. Visited E06 on 2026-09-12 for sunglasses. Not happy, I have filed a complaint."
+Fulana,E01,2026-09-15,contact lenses,5,Quick eye test at E01 on 2026-09-15. Happy with my contact lenses. Fulana
+Fulana,W06,2026-09-01,progressive lenses,3,"Fulana: great service at W06 on 2026-09-01, my progressive lenses were ready on time."
+Fulana,E04,2026-09-25,sunglasses,2,Fulana: picked up sunglasses from E04 (2026-09-25). Still waiting for them to sort it out.
+Fulana,E06,2026-09-07,children's frames,3,"Fulana: great service at E06 on 2026-09-07, my children's frames were ready on time."
+Fulan,E04,2026-10-03,children's frames,5,Quick eye test at E04 on 2026-10-03. Happy with my children's frames. Fulan
+Fulan,W06,2026-09-23,progressive lenses,3,"Fulan here. W06, 2026-09-23: friendly staff and fair price for progressive lenses."
+Fulan,N05,2026-09-21,children's frames,2,"Fulan here. Visited N05 on 2026-09-21 for children's frames. Not happy, I have filed a complaint."
+Fulan,W03,2026-10-06,frames,3,"Fulan: great service at W03 on 2026-10-06, my frames were ready on time."
+Fulan,W04,2026-09-11,progressive lenses,4,"Fulan here. W04, 2026-09-11: friendly staff and fair price for progressive lenses."
+Fulana,S05,2026-09-09,progressive lenses,3,"Fulana: great service at S05 on 2026-09-09, my progressive lenses were ready on time."
+Fulan,C06,2026-09-12,progressive lenses,3,"Fulan here. C06, 2026-09-12: friendly staff and fair price for progressive lenses."
+Fulan,N03,2026-10-25,sunglasses,5,Quick eye test at N03 on 2026-10-25. Happy with my sunglasses. Fulan
+Fulana,N03,2026-09-01,single-vision lenses,5,"Fulana here. N03, 2026-09-01: friendly staff and fair price for single-vision lenses."
+Fulana,W02,2026-09-08,frames,4,"Fulana: great service at W02 on 2026-09-08, my frames were ready on time."
+Fulan,N04,2026-09-27,single-vision lenses,2,"Fulan here. Visited N04 on 2026-09-27 for single-vision lenses. Not happy, I have filed a complaint."
+Fulan,C01,2026-09-09,single-vision lenses,5,"Fulan here. C01, 2026-09-09: friendly staff and fair price for single-vision lenses."
+Fulan,E02,2026-10-16,frames,5,Quick eye test at E02 on 2026-10-16. Happy with my frames. Fulan
+Fulana,W01,2026-10-15,sunglasses,5,"Fulana: great service at W01 on 2026-10-15, my sunglasses were ready on time."
+Fulana,N03,2026-10-15,progressive lenses,3,"Fulana: great service at N03 on 2026-10-15, my progressive lenses were ready on time."
+Fulana,E05,2026-10-11,contact lenses,4,"Fulana: great service at E05 on 2026-10-11, my contact lenses were ready on time."
+Fulana,E02,2026-09-21,contact lenses,3,"Fulana here. E02, 2026-09-21: friendly staff and fair price for contact lenses."
+Fulan,W01,2026-09-08,sunglasses,3,"Fulan: great service at W01 on 2026-09-08, my sunglasses were ready on time."
+Fulana,C06,2026-10-08,children's frames,4,"Fulana here. C06, 2026-10-08: friendly staff and fair price for children's frames."
+Fulana,W03,2026-09-03,sunglasses,1,"Fulana here. Visited W03 on 2026-09-03 for sunglasses. Not happy, I have filed a complaint."
+Fulana,C02,2026-09-17,contact lenses,1,Bought contact lenses at C02 on 2026-09-17. Service was slow and I complained. Fulana
+Fulana,W04,2026-10-05,single-vision lenses,4,"Fulana: great service at W04 on 2026-10-05, my single-vision lenses were ready on time."
+Fulan,N01,2026-09-16,single-vision lenses,3,Quick eye test at N01 on 2026-09-16. Happy with my single-vision lenses. Fulan
+Fulana,E01,2026-09-25,frames,4,"Fulana: great service at E01 on 2026-09-25, my frames were ready on time."
+Fulan,S03,2026-09-09,contact lenses,3,Quick eye test at S03 on 2026-09-09. Happy with my contact lenses. Fulan
+Fulana,W06,2026-09-26,children's frames,4,Quick eye test at W06 on 2026-09-26. Happy with my children's frames. Fulana
+Fulan,N03,2026-09-11,progressive lenses,3,"Fulan: great service at N03 on 2026-09-11, my progressive lenses were ready on time."
+Fulana,S03,2026-10-26,frames,4,"Fulana: great service at S03 on 2026-10-26, my frames were ready on time."
+Fulana,C06,2026-09-14,contact lenses,1,Fulana: picked up contact lenses from C06 (2026-09-14). Still waiting for them to sort it out.
+Fulana,C06,2026-10-08,children's frames,4,Quick eye test at C06 on 2026-10-08. Happy with my children's frames. Fulana
+Fulan,E04,2026-10-28,progressive lenses,4,Quick eye test at E04 on 2026-10-28. Happy with my progressive lenses. Fulan
+Fulana,E01,2026-10-11,single-vision lenses,1,Bought single-vision lenses at E01 on 2026-10-11. Service was slow and I complained. Fulana
+Fulana,E04,2026-10-21,children's frames,4,Quick eye test at E04 on 2026-10-21. Happy with my children's frames. Fulana
+Fulana,N04,2026-10-12,contact lenses,3,Quick eye test at N04 on 2026-10-12. Happy with my contact lenses. Fulana
+Fulana,E01,2026-10-27,sunglasses,5,"Fulana here. E01, 2026-10-27: friendly staff and fair price for sunglasses."
+Fulan,E04,2026-09-05,sunglasses,5,"Fulan: great service at E04 on 2026-09-05, my sunglasses were ready on time."
+Fulan,S02,2026-10-24,sunglasses,5,"Fulan: great service at S02 on 2026-10-24, my sunglasses were ready on time."
+Fulana,N03,2026-09-18,sunglasses,2,Fulana: picked up sunglasses from N03 (2026-09-18). Still waiting for them to sort it out.
+Fulana,C04,2026-10-06,frames,2,Fulana: picked up frames from C04 (2026-10-06). Still waiting for them to sort it out.
+Fulana,W05,2026-10-25,single-vision lenses,5,"Fulana here. W05, 2026-10-25: friendly staff and fair price for single-vision lenses."
+Fulana,E02,2026-10-05,frames,4,Quick eye test at E02 on 2026-10-05. Happy with my frames. Fulana
+Fulan,N02,2026-09-18,progressive lenses,5,Quick eye test at N02 on 2026-09-18. Happy with my progressive lenses. Fulan
+Fulana,W03,2026-10-30,frames,5,"Fulana here. W03, 2026-10-30: friendly staff and fair price for frames."
+Fulana,N04,2026-09-09,contact lenses,3,Quick eye test at N04 on 2026-09-09. Happy with my contact lenses. Fulana
+Fulan,W05,2026-09-08,contact lenses,1,Fulan: picked up contact lenses from W05 (2026-09-08). Still waiting for them to sort it out.
+Fulana,W03,2026-10-29,frames,3,Quick eye test at W03 on 2026-10-29. Happy with my frames. Fulana
+Fulan,S06,2026-09-14,single-vision lenses,3,"Fulan: great service at S06 on 2026-09-14, my single-vision lenses were ready on time."
+Fulana,N03,2026-10-06,progressive lenses,5,Quick eye test at N03 on 2026-10-06. Happy with my progressive lenses. Fulana
+Fulan,E01,2026-10-23,contact lenses,4,"Fulan here. E01, 2026-10-23: friendly staff and fair price for contact lenses."
+Fulana,C01,2026-09-27,children's frames,2,Bought children's frames at C01 on 2026-09-27. Service was slow and I complained. Fulana
+Fulana,S04,2026-10-04,children's frames,1,Bought children's frames at S04 on 2026-10-04. Service was slow and I complained. Fulana
+Fulana,C01,2026-09-15,contact lenses,5,"Fulana: great service at C01 on 2026-09-15, my contact lenses were ready on time."
+Fulan,N02,2026-10-16,contact lenses,2,Bought contact lenses at N02 on 2026-10-16. Service was slow and I complained. Fulan
+Fulana,S01,2026-09-19,single-vision lenses,5,Quick eye test at S01 on 2026-09-19. Happy with my single-vision lenses. Fulana
+Fulan,C03,2026-10-02,children's frames,3,"Fulan here. C03, 2026-10-02: friendly staff and fair price for children's frames."
+Fulan,N06,2026-10-24,single-vision lenses,5,"Fulan: great service at N06 on 2026-10-24, my single-vision lenses were ready on time."
+Fulana,E01,2026-09-11,progressive lenses,3,"Fulana here. E01, 2026-09-11: friendly staff and fair price for progressive lenses."
+Fulan,W02,2026-10-17,children's frames,4,"Fulan: great service at W02 on 2026-10-17, my children's frames were ready on time."
+Fulan,S02,2026-10-12,single-vision lenses,1,Bought single-vision lenses at S02 on 2026-10-12. Service was slow and I complained. Fulan
+Fulan,W02,2026-09-11,frames,3,Quick eye test at W02 on 2026-09-11. Happy with my frames. Fulan
+Fulana,C02,2026-10-11,children's frames,2,Bought children's frames at C02 on 2026-10-11. Service was slow and I complained. Fulana
+Fulan,N05,2026-09-05,sunglasses,3,"Fulan here. N05, 2026-09-05: friendly staff and fair price for sunglasses."
+Fulan,N01,2026-09-15,sunglasses,1,"Fulan here. Visited N01 on 2026-09-15 for sunglasses. Not happy, I have filed a complaint."
+Fulana,S04,2026-10-26,progressive lenses,4,"Fulana: great service at S04 on 2026-10-26, my progressive lenses were ready on time."
+Fulana,W06,2026-09-09,contact lenses,4,"Fulana here. W06, 2026-09-09: friendly staff and fair price for contact lenses."
+Fulan,C04,2026-10-04,progressive lenses,2,Bought progressive lenses at C04 on 2026-10-04. Service was slow and I complained. Fulan
+Fulan,W05,2026-09-27,single-vision lenses,3,Quick eye test at W05 on 2026-09-27. Happy with my single-vision lenses. Fulan
+Fulan,E02,2026-10-04,sunglasses,2,"Fulan here. Visited E02 on 2026-10-04 for sunglasses. Not happy, I have filed a complaint."
+Fulana,S05,2026-09-21,frames,1,"Fulana here. Visited S05 on 2026-09-21 for frames. Not happy, I have filed a complaint."
+Fulan,N02,2026-10-09,frames,1,Bought frames at N02 on 2026-10-09. Service was slow and I complained. Fulan
+Fulan,E01,2026-10-02,frames,5,"Fulan: great service at E01 on 2026-10-02, my frames were ready on time."
+Fulan,C05,2026-10-14,progressive lenses,4,"Fulan here. C05, 2026-10-14: friendly staff and fair price for progressive lenses."
+Fulan,C02,2026-10-21,frames,5,Quick eye test at C02 on 2026-10-21. Happy with my frames. Fulan
+Fulan,S02,2026-10-01,frames,3,"Fulan here. S02, 2026-10-01: friendly staff and fair price for frames."
+Fulana,S03,2026-10-25,sunglasses,4,Quick eye test at S03 on 2026-10-25. Happy with my sunglasses. Fulana
+Fulana,N06,2026-09-19,contact lenses,5,"Fulana: great service at N06 on 2026-09-19, my contact lenses were ready on time."
+Fulan,C06,2026-10-25,children's frames,1,Fulan: picked up children's frames from C06 (2026-10-25). Still waiting for them to sort it out.
+Fulana,W06,2026-10-04,sunglasses,3,"Fulana: great service at W06 on 2026-10-04, my sunglasses were ready on time."
+Fulan,E05,2026-10-25,sunglasses,5,"Fulan here. E05, 2026-10-25: friendly staff and fair price for sunglasses."
+Fulan,N04,2026-09-01,contact lenses,4,"Fulan: great service at N04 on 2026-09-01, my contact lenses were ready on time."
+Fulana,W03,2026-10-23,children's frames,5,Quick eye test at W03 on 2026-10-23. Happy with my children's frames. Fulana
+Fulan,N03,2026-10-04,sunglasses,3,"Fulan: great service at N03 on 2026-10-04, my sunglasses were ready on time."
+Fulan,N06,2026-09-01,contact lenses,3,"Fulan here. N06, 2026-09-01: friendly staff and fair price for contact lenses."
+Fulan,E05,2026-10-17,sunglasses,1,Bought sunglasses at E05 on 2026-10-17. Service was slow and I complained. Fulan
+Fulan,S04,2026-10-08,children's frames,4,Quick eye test at S04 on 2026-10-08. Happy with my children's frames. Fulan
+Fulana,N05,2026-09-10,frames,1,"Fulana here. Visited N05 on 2026-09-10 for frames. Not happy, I have filed a complaint."
+Fulan,S02,2026-10-19,children's frames,4,"Fulan: great service at S02 on 2026-10-19, my children's frames were ready on time."
+Fulan,E01,2026-09-26,children's frames,3,"Fulan: great service at E01 on 2026-09-26, my children's frames were ready on time."
+Fulan,C06,2026-09-20,frames,5,Quick eye test at C06 on 2026-09-20. Happy with my frames. Fulan
+Fulana,E05,2026-10-01,frames,4,Quick eye test at E05 on 2026-10-01. Happy with my frames. Fulana
+Fulana,S06,2026-09-22,frames,2,"Fulana here. Visited S06 on 2026-09-22 for frames. Not happy, I have filed a complaint."

@@ -1,0 +1,25 @@
+field_id,system,field,description,example
+F01,Complaint form,complaint_text,"What the customer writes, in Arabic or English",The coating on my lenses started peeling after ten days.
+F02,Complaint form,customer_name,Full name typed by the customer,Fulana (first name shown)
+F03,Complaint form,national_id,National ID or residence number,"1234567890 (synthetic, invalid)"
+F04,Complaint form,mobile,Mobile number for the call-back,"055123456 (synthetic, one digit short)"
+F05,Complaint form,email,E-mail for the written reply,fulana27@example.com
+F06,Complaint form,date_of_birth,"Date of birth, asked to confirm identity",1991-04-12
+F07,Store system,branch_code,Code of the branch on the public branch list,N03
+F08,Store system,visit_date,Date of the customer's visit,2026-10-07
+F09,Store system,prescription,"Sphere, cylinder and axis from the eye test",SPH -2.25 CYL -0.75 AXIS 180
+F10,Store system,eye_condition_note,Optometrist's note on a known eye condition,"glaucoma, under treatment"
+F11,Store system,order_lines,"Products, prices and discounts of the order","progressive lenses 1 x 1,450 SAR"
+F12,Payments,refund_iban,Account for a refund by transfer,"SA12 3456 ... (synthetic, invalid)"
+F13,Payments,card_number,Full card number typed on the manual refund form,"9012 3456 7890 1234 (synthetic, invalid)"
+F14,Triage app,complaint_category,Category assigned to one complaint,frame_or_lens_defect
+F15,Triage app,category_list,"The seven complaint categories, as on the public help page","billing_refund, prescription_error, ..."
+F16,Triage app,returns_policy,The returns and refunds policy published on the website,Returns within 14 days with the receipt
+F17,Triage app,escalation_procedure,Internal procedure: who handles which complaint and how fast,Privacy complaints to the data protection officer within one working day
+F18,Triage app,reply_draft,The acknowledgement drafted for one customer,"Dear Fulana, we are sorry that ..."
+F19,Triage app,request_log,Debug log of each request and response to the model,2026-10-07 request text=... reply=...
+F20,Triage app,model_api_key,Key for the model service,hamhim_live_... (secret)
+F21,Staff records,officer_name,Name of the complaints officer handling the case,the officer's full name
+F22,Staff records,officer_quality_score,Monthly quality score of each officer,86 / 100
+F23,Reports,published_quarterly_counts,"Complaint counts by category, published in the quarterly service report","billing_refund 212, ..."
+F24,IT,network_diagram,Diagram of the branch network and firewalls,a diagram

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-ax="lab" data-track="foundations">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 1.1 · A classification register · Responsible Data and AI Practice for Builders</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D1_1_classification_register.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">Course page</a><a href="../slides/day1.html#lab-1-1">Back to the slides</a></nav></div>
+<span class="tag">Lab 1.1</span>
+<h1>A classification register</h1>
+<p>Annotate the assistant's brief principle by principle, then classify 24 fields of a synthetic inventory and give each a handling decision, without AI help</p>
+<div class="meta"><span>60 minutes</span><span>Day 1</span><span>Session 1: Data protection principles and classification</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="1.1">
+  <div class="box goal">
+    <h3>Goal</h3>
+    <p>Before anyone writes the triage assistant, decide what each piece of its data is, how sensitive it is and which model, if any, may see it. You leave with an annotated brief and a classification register for 24 fields.</p>
+  </div>
+
+  <div class="callout warn"><b>AI-off.</b> Do this lab without an AI assistant, as the catalog entry asks: the supervised check asks for the same judgements on paper.</div>
+
+  <h2>What you need</h2>
+  <ul>
+    <li><code>data/brief.md</code>: the build brief, ten numbered lines</li>
+    <li><code>data/handling_rules.md</code>: Hamhim's four levels, three decisions and five rules</li>
+    <li><code>data/inventory.csv</code>: the 24 fields; <code>data/register_template.csv</code>: the register to fill</li>
+    <li>A terminal in <code>labs/</code> with uv (the setup check passed)</li>
+  </ul>
+
+  <div class="step">
+    <h3>Annotate the brief: mark the data protection principle each line touches <span class="min">10 min</span></h3>
+    <p>For each of the ten lines of <code>brief.md</code>, write the data protection principle it touches and what the build must change. Use the principles of the session: lawful basis, purpose, minimisation, retention, transfer, security, breach notice, transparency, the rights of the person.</p>
+    <table>
+      <tr><th>Line</th><th>Principle</th><th>What the build must change</th></tr>
+      <tr><td>1</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td>2 to 10</td><td class="fill"></td><td class="fill"></td></tr>
+    </table>
+  </div>
+
+  <div class="step">
+    <h3>Classify the 24 fields: level, personal, sensitive <span class="min">18 min</span></h3>
+    <p>Copy <code>data/register_template.csv</code> to <code>my_register.csv</code>. For each field fill <code>level</code> (Public, Restricted, Secret, Top Secret), <code>personal</code> and <code>sensitive</code> (yes or no). Ask of each field: what harm would its disclosure do, and to whom?</p>
+  </div>
+
+  <div class="step">
+    <h3>Give each field a handling decision: external service, in-house model or no model <span class="min">12 min</span></h3>
+    <p>Fill <code>decision</code>: <code>external</code>, <code>in-house</code> or <code>none</code>, and a short <code>reason</code>. A field the triage does not need is <code>none</code>, whatever its level: that is minimisation.</p>
+  </div>
+
+  <div class="step">
+    <h3>Run the register linter and fix every rule it flags <span class="min">10 min</span></h3>
+    <p>The linter checks Hamhim's five rules and that nothing is missing. It cannot know a field's right level: a register can pass and still be wrong.</p>
+    <pre class="code"><code>uv run tools/lint_register.py my_register.csv</code></pre>
+  </div>
+
+  <div class="step">
+    <h3>Compare with a neighbour and write down why you differ on three fields <span class="min">10 min</span></h3>
+    <p>Find the three fields where your registers differ most. For each, write two lines: your reason, their reason, and which one the policy's impact levels support.</p>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ Stretch</h3>
+    <p>Classify the whole prompt the assistant would send for one complaint: the category list, the complaint text, the branch and the visit date together. Which level does the combined set take, and why?</p>
+  </div>
+
+  <h2>Check yourself</h2>
+  <ol class="checks">
+    <li>Which fields can never be <code>external</code>, whatever the task needs?</li>
+    <li>Why can a field be Restricted and still be <code>in-house</code>, while another Restricted field is <code>none</code>?</li>
+    <li>Which line of the brief would change the lawful basis the build relies on?</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>For the trainer</summary>
+    <p>Reference register: <code>solutions/D1_1_register.csv</code>; key with the highest-sensitivity flags: <code>solutions/D1_1_register_key.csv</code>; run <code>uv run solutions/D1_1_solution.py</code> (prints PASS). As Hamhim's rules say, the developer writes the register and the data protection officer signs it off. Decisions in the key: 4 external, 6 in-house, 14 none. Highest-sensitivity fields: complaint text, national ID, prescription, eye condition note, IBAN, card number, request log.</p>
+    <p>Brief annotations: 1 purpose and lawful basis; 2 human oversight, not a PDPL principle but it decides the risk tier on Day 2; 3 sensitive data (health) and children: legitimate interest is not available for sensitive data; 4 transfer: an unnamed country is treated as outside the Kingdom until shown otherwise; 5 retention and a change of purpose (training) that needs its own basis; 6 minimisation: national ID and date of birth are not needed; 7 logs are a second copy: minimisation and security; 8 breach notice: the implementing regulation sets 72 hours to the competent authority; 9 transparency: the privacy notice must say what the assistant does; 10 rights of access, correction and destruction.</p>
+    <p>Traps: branch code marked personal (alone it names nobody; in a complaint record it is part of a Restricted set); the API key called Public because it is "not data"; prescription called Secret (the policy's examples put a medical file at Restricted; over-classifying is not the failure the passing rule targets, sending it to a model is).</p>
+  </details>
+</article>
+<nav class="pager"><span></span><a href="D1_2_detection_reidentification.html" rel="next">Next lab →</a></nav>
+</main>
+<footer><div class="wrap">SDAIA Academy · Data &amp; AI Foundations Track · Responsible Data and AI Practice for Builders<br><span class="muted">Course version 2027.1.0 · engine 1.0.0 · built 2026-12-09 · commit 1236eaa</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T20:34:26Z","version":"2027.1.0","commit":"1236eaa"},"course":{"id":"fnd-aic-104","code":"FND-AIC-104","title":"Responsible Data and AI Practice for Builders","track":"foundations","lang":"en","dir":"ltr","url":"https://sdaiaacademy.github.io/fnd-aic-104/","repo":"SDAIAAcademy/fnd-aic-104","home":"../index.html"},"lab":{"id":"1.1","title":"A classification register","summary":"Annotate the assistant's brief principle by principle, then classify 24 fields of a synthetic inventory and give each a handling decision, without AI help","minutes":60,"day":1,"unit":"Day 1","session":1,"deck":"../slides/day1.html#lab-1-1","prev":null,"next":"D1_2_detection_reidentification.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-ax="page" data-track="foundations">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Responsible Data and AI Practice for Builders · SDAIA Academy</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<meta name="description" content="Classify a build's data, test what masking hides, check licences, clean a repository and turn ethics principles into checks before an AI assistant is written">
+<link rel="icon" href="_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="index.md">
+<link rel="describedby" href="llms.txt">
+<link rel="stylesheet" href="_engine/academy.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo" id="logo"></div><nav><a href="slides/day1.html">Slides</a><a href="practice.html">Practice</a><a href="index.md" type="text/markdown">Markdown</a></nav></div>
+<div class="kicker">Data &amp; AI Foundations Track · SDAIA Academy · FND-AIC-104</div>
+<h1>Responsible Data and AI Practice for Builders<span class="sub ar" lang="ar" dir="rtl">الممارسة المسؤولة للبيانات والذكاء الاصطناعي لبناة الأنظمة</span></h1>
+<p>Classify a build's data, test what masking hides, check licences, clean a repository and turn ethics principles into checks before an AI assistant is written</p>
+<div class="meta"><span class="track">Data &amp; AI Foundations Track</span><span>2 teaching days + capstone day</span><span>12 hours</span><span>Level 100</span></div>
+</div>
+</header>
+<main class="wrap">
+<h2>About the course</h2>
+<p>Participants make a synthetic build, a complaint-triage assistant that calls a language model, responsible before it is written: they classify its data, decide what may go to an external model service, check licences, turn ethics principles into checks, clean a seeded repository and write the user disclosure. DEV-SEC-201 and DEV-SEC-303 go deeper.</p>
+<p><b>Who it is for:</b> Beginners. Graduates, career changers and computing professionals preparing for Developer or Specialist courses, who can run a Python notebook but have not yet studied AI methods.</p>
+<p><b>Format:</b> Workshop: one and a half days with labs and a tracked follow-up task</p>
+<h2>The case study</h2>
+<div class="note info"><b>Hamhim Optics Company.</b> A fictional private optical retail chain (شركة حِمحِم للبصريات) with about 30 branches in the five sectors of an unnamed city, whose build team plans a complaint-triage assistant that calls a language model. Every file is synthetic, written with seed 104: a data inventory, 400 complaints in Arabic and English with planted identifiers and health details, a masked export with public review posts, four asset cards, a seeded repository and a pilot triage log; every identifier is format-invalid on purpose and people appear by first name or role only.</div>
+<h2>The course</h2>
+<div class="day">
+<div class="day-head c-teal"><div><div class="t">Day 1 · 4 sessions · 4 labs</div><h3>Before the first line of code</h3></div><a class="btn" href="slides/day1.html">Open the slides</a></div>
+<div class="scroll"><table>
+<tr><th>Session</th><th>Topic</th><th>Lab</th></tr>
+<tr><td>1</td><td><b>Data protection principles and classification</b><br>Where personal data enters an assistant, the principles that shape the build, and four levels that decide what may leave<ul><li>Trace personal data through a build: prompts, logs, stored replies and any training</li><li>Annotate a build brief with lawful basis, minimisation, retention, transfer and breach notice</li><li>Classify fields on four levels and decide which may reach an external model service</li></ul></td><td><a href="labs/D1_1_classification_register.html">Lab 1.1 · A classification register</a> <span class="muted">(60 min)</span></td></tr>
+<tr><td>2</td><td><b>Personal data in text and the limits of masking</b><br>Rules that find identifiers, a recall you can measure, and a linkage that undoes masking<ul><li>Measure a rule-based detector's recall per identifier type on a labelled sample</li><li>Explain why pseudonymised text is still personal data</li><li>Link a masked export to public posts and count the people re-identified</li></ul></td><td><a href="labs/D1_2_detection_reidentification.html">Lab 1.2 · Detection and a re-identification attempt</a> <span class="muted">(60 min)</span></td></tr>
+<tr><td>3</td><td><b>Licences and provenance</b><br>What an open-weight model or a dataset lets you do, what it asks in return, and who owns what the assistant writes<ul><li>Read a licence identifier and the conditions it carries</li><li>Mark an asset permitted, conditional or blocked against a stated use</li><li>Turn each condition into an action with an owner</li></ul></td><td><a href="labs/D1_3_licence_register.html">Lab 1.3 · A licence register</a> <span class="muted">(60 min)</span></td></tr>
+<tr><td>4</td><td><b>Security hygiene for the repository</b><br>Secrets out of code and history, pinned and audited dependencies, model output treated as untrusted input, logs without complaint text<ul><li>Find secrets in a working tree and in its history, and say why rotation comes first</li><li>Pin dependencies and audit them against public advisories</li><li>Check a model's output against an allow-list before the program acts on it</li></ul></td><td><a href="labs/D1_4_repository_cleanup.html">Lab 1.4 · Repository clean-up</a> <span class="muted">(60 min)</span></td></tr>
+</table></div>
+</div>
+<div class="day">
+<div class="day-head c-cyan"><div><div class="t">Day 2 · 1 session · 1 lab</div><h3>Principles as checks</h3></div><a class="btn" href="slides/day2.html">Open the slides</a></div>
+<div class="scroll"><table>
+<tr><th>Session</th><th>Topic</th><th>Lab</th></tr>
+<tr><td>1</td><td><b>Ethics principles as build checks</b><br>Seven principles, a risk tier that sets the depth, a subgroup test, the user disclosure and a named owner with a different reviewer<ul><li>Place a build on a risk tier and say what that tier asks</li><li>Turn each of the seven principles into a check with evidence, an owner and a reviewer</li><li>Write a user disclosure that every sentence of the build pack supports</li></ul></td><td><a href="labs/D2_1_ethics_mapping.html">Lab 2.1 · Ethics mapping and disclosure</a> <span class="muted">(60 min)</span></td></tr>
+</table></div>
+</div>
+<div class="day">
+<div class="day-head c-amber"><div><div class="t">Capstone</div><h3>Capstone: a responsible build pack and its review</h3></div><a class="btn" href="slides/capstone.html">Open the slides</a></div>
+<div class="scroll"><table><tr><td>Ten minutes each: four of walkthrough, then six in which the participant justifies three decisions the reviewer selects</td></tr></table></div>
+</div>
+<h2>Capstone</h2>
+<div class="two">
+<div><p>A responsible build pack for the case study or their own project, defended in a ten-minute review</p><p><b>What you submit:</b> Individual. A public GitHub repository link holding the build pack for the Hamhim triage assistant or the participant's own project (synthetic data only): the annotated brief, the classification register, the detection evidence, the licence register, the cleaned repository with before and after scan reports and its fixes in the commit history, the ethics mapping and the user disclosure. Then a ten-minute review: four minutes of walkthrough and six in which the participant justifies three decisions the reviewer selects. The brief, the pack template and the rubric are in labs/capstone/README.md.</p><p><b>Format:</b> 4 min talk and demo · 6 min Q&amp;A</p></div>
+<div><h3>Rubric</h3><div class="bar c-teal"><span>Data register: the brief annotated principle by principle, every field classified with a handling decision, no highest-sensitivity field misclassified<i style="--w:100%"></i></span><b>25%</b></div><div class="bar c-cyan"><span>Personal data evidence: detector recall per type on the labelled sample, the linkage result, and what therefore stays in-house<i style="--w:60%"></i></span><b>15%</b></div><div class="bar c-coral"><span>Licence register: each asset permitted, conditional or blocked against the stated use, with each condition written as an action<i style="--w:60%"></i></span><b>15%</b></div><div class="bar c-purple"><span>Repository hygiene: scan reports before and after, secrets out and rotation recorded, pinned and audited dependencies, an output allow-list, logs without complaint text, all visible in the commit history<i style="--w:80%"></i></span><b>20%</b></div><div class="bar c-amber"><span>Ethics mapping and disclosure: a risk tier with its reason, seven principles mapped to checks with an owner and a different reviewer, and a disclosure the pack supports<i style="--w:60%"></i></span><b>15%</b></div><div class="bar c-green"><span>Review: justifies the three decisions the reviewer selects<i style="--w:40%"></i></span><b>10%</b></div></div>
+</div>
+<h2>Outcomes</h2>
+<p>By the end of the course, participants can:</p>
+<div class="day"><div class="scroll"><table>
+<tr><th></th><th>Outcomes</th><th>Level</th><th>Evidence</th></tr>
+<tr><td><b>LO1</b></td><td>Explain the data protection principles that shape a build, from lawful basis to transfer and breach notice, given a brief for the case-study assistant</td><td>Awareness</td><td>the brief annotated principle by principle</td></tr>
+<tr><td><b>LO2</b></td><td>Classify project data by sensitivity and decide what may go to an external model service, given a synthetic inventory and a four-level scheme</td><td>Applied</td><td>a register with a handling decision per field</td></tr>
+<tr><td><b>LO3</b></td><td>Analyse model and dataset licences, including attribution and non-commercial terms, against a stated use, given four licences and a use description</td><td>Applied</td><td>a register marking each asset permitted, conditional or blocked</td></tr>
+<tr><td><b>LO4</b></td><td>Identify the build check and user disclosure that each AI ethics principle requires, given seven principles and the project plan</td><td>Awareness</td><td>a mapping table and a disclosure statement</td></tr>
+<tr><td><b>LO5</b></td><td>Apply security hygiene to a repository: remove secrets, pin and audit dependencies, validate model output, given a seeded repository</td><td>Applied</td><td>scan reports before and after, with fixes in the commit history</td></tr>
+</table></div></div>
+<h2>Tools</h2>
+<div class="grid">
+<div class="card c-teal"><h3>Secret and dependency scanning</h3><p>gitleaks · OSV-Scanner · pip-audit</p></div>
+<div class="card c-cyan"><h3>Personal data detection</h3><p>Presidio · regular-expression rules</p></div>
+<div class="card c-coral"><h3>Licence references</h3><p>the SPDX licence list · model and dataset cards</p></div>
+</div>
+<h2>Before you start</h2>
+<h3>Prerequisites</h3>
+<ul><li>Has run a small Python project under version control (FND-PRG-102 or equivalent)</li></ul>
+<div class="note tip">The labs are pages in your browser, linked from the table above and from the slides.</div>
+<h2>Sources</h2>
+<h3>National references</h3>
+<ul><li><a href="https://sdaia.gov.sa/en/SDAIA/about/Documents/PersonalDataProtectionLaw.pdf">SDAIA: Personal Data Protection Law (English)</a></li><li><a href="https://sdaia.gov.sa/ar/SDAIA/about/Documents/PersonalDataProtectionLawAr.pdf">سدايا: نظام حماية البيانات الشخصية (العربية)</a></li><li><a href="https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulationPersonalDataProtectionLaw.pdf">SDAIA: Implementing Regulation of the Personal Data Protection Law (English)</a></li><li><a href="https://sdaia.gov.sa/ar/SDAIA/about/Documents/ImplementingRegulationPersonalDataProtectionLawAr.pdf">سدايا: اللائحة التنفيذية لنظام حماية البيانات الشخصية (العربية)</a></li><li><a href="https://sdaia.gov.sa/Documents/PersonalDataDestructionAnonymizationAndEncryptionGuideline.pdf">SDAIA: Personal Data Destruction, Anonymization and Pseudonymisation Guideline (English)</a></li><li><a href="https://sdaia.gov.sa/Documents/PersonalDataDestructionAnonymizationAndPseudonymisationGuidelineAR.pdf">سدايا: دليل إتلاف البيانات الشخصية وإخفاء الهوية والترميز (العربية)</a></li><li><a href="https://sdaia.gov.sa/en/SDAIA/about/Documents/DataClassificationPolicy.pdf">NDMO, SDAIA: Data Classification Policy (English)</a></li><li><a href="https://sdaia.gov.sa/ar/SDAIA/about/Documents/DataClassificationPolicyAr.pdf">مكتب إدارة البيانات الوطنية، سدايا: سياسة تصنيف البيانات (العربية)</a></li><li><a href="https://sdaia.gov.sa/en/SDAIA/about/Documents/DataSharingPolicyEN.pdf">NDMO, SDAIA: Data Sharing Policy (English)</a></li><li><a href="https://sdaia.gov.sa/ar/SDAIA/about/Documents/DataSharingPolicyAR.pdf">مكتب إدارة البيانات الوطنية، سدايا: سياسة مشاركة البيانات (العربية)</a></li><li><a href="https://sdaia.gov.sa/en/SDAIA/about/Documents/ai-principles.pdf">SDAIA: AI Ethics Principles (English)</a></li><li><a href="https://sdaia.gov.sa/ar/SDAIA/about/Documents/ai-principles.pdf">سدايا: مبادئ أخلاقيات الذكاء الاصطناعي (العربية)</a></li><li><a href="https://sdaia.gov.sa/en/SDAIA/about/Files/GenAIGuidelinesForGovernmentENCompressed.pdf">SDAIA: Generative Artificial Intelligence Guidelines for Government (English)</a></li><li><a href="https://sdaia.gov.sa/ar/SDAIA/about/Files/GenAIGuidelinesForGovernmentARCompressed.pdf">سدايا: مبادئ الذكاء الاصطناعي التوليدي للجهات الحكومية (العربية)</a></li><li><a href="https://cdn.nca.gov.sa/api/files/public/upload/86e09090-44e4-481f-bc28-355673607654_ECC--2024-EN.pdf">National Cybersecurity Authority: Essential Cybersecurity Controls ECC-2:2024 (English)</a></li><li><a href="https://cdn.nca.gov.sa/api/public/cms/files/e4c81aa9-a609-4823-abab-347283e29731_ECC-2-2024-AR-19092024-.pdf">الهيئة الوطنية للأمن السيبراني: الضوابط الأساسية للأمن السيبراني (العربية)</a></li></ul>
+<h3>Licences and outputs</h3>
+<ul><li><a href="https://spdx.org/licenses/">SPDX License List</a></li><li><a href="https://spdx.github.io/spdx-spec/v2.3.1/other-licensing-information-detected/">SPDX Specification 2.3.1: other licensing information detected</a></li><li><a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License, Version 2.0</a></li><li><a href="https://creativecommons.org/licenses/by-nc/4.0/legalcode.en">Creative Commons Attribution-NonCommercial 4.0 International, legal code</a></li><li><a href="https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf">US Copyright Office: Copyright and Artificial Intelligence, Part 2: Copyrightability (2025)</a></li></ul>
+<h3>Tools</h3>
+<ul><li><a href="https://pypi.org/project/pip-audit/">pip-audit on PyPI</a></li><li><a href="https://github.com/gitleaks/gitleaks">gitleaks</a></li><li><a href="https://github.com/google/osv-scanner">OSV-Scanner</a></li><li><a href="https://presidio.dataprivacystack.org/installation/">Presidio: installation</a></li></ul>
+<h2>Files and links</h2>
+<div class="files">
+<a href="practice.html"><b>practice.html</b><span>Practice questions with feedback</span></a>
+<a href="index.md"><b>index.md</b><span>This page as Markdown, for an AI assistant</span></a>
+<a href="llms.txt"><b>llms.txt</b><span>The course for AI assistants (llms.txt)</span></a>
+<a href="https://github.com/SDAIAAcademy/fnd-aic-104"><b>SDAIAAcademy/fnd-aic-104</b><span>The course repository</span></a>
+</div>
+</main>
+<footer><div class="wrap">SDAIA Academy · Data &amp; AI Foundations Track · Responsible Data and AI Practice for Builders<br><span class="muted">Course version 2027.1.0 · engine 1.0.0 · built 2026-12-09 · commit 1236eaa</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T20:34:26Z","version":"2027.1.0","commit":"1236eaa"},"course":{"id":"fnd-aic-104","code":"FND-AIC-104","title":"Responsible Data and AI Practice for Builders","track":"foundations","lang":"en","dir":"ltr","url":"https://sdaiaacademy.github.io/fnd-aic-104/","repo":"SDAIAAcademy/fnd-aic-104","home":"index.html"},"ai":{"context":{"course":"context/course.md","courseJs":"context/course.js","day":null,"llms":"llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="_engine/academy.js"></script>
+</body>
+</html>

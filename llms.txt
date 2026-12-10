@@ -1,0 +1,32 @@
+# Responsible Data and AI Practice for Builders
+
+> Classify a build's data, test what masking hides, check licences, clean a repository and turn ethics principles into checks before an AI assistant is written. SDAIA Academy course FND-AIC-104, version 2027.1.0, in English.
+
+Each slide is a heading such as "#### [day1#slide-id] Title": cite slides by that id, and each citation is a link (slides/day1.html#slide-id). These files are what a trainee sees: no speaker notes and no answer keys.
+
+## Course
+
+- [Course page](https://sdaiaacademy.github.io/fnd-aic-104/index.md): overview, outcomes, schedule and labs; the page itself is https://sdaiaacademy.github.io/fnd-aic-104/index.html
+- [The whole course](https://sdaiaacademy.github.io/fnd-aic-104/llms-full.txt): every unit, session and slide in one file, about 9,546 tokens
+- [Practice questions](https://sdaiaacademy.github.io/fnd-aic-104/practice.html): questions to check yourself, with feedback after each answer
+
+## Slides
+
+- [Day 1: Before the first line of code](https://sdaiaacademy.github.io/fnd-aic-104/slides/day1.md): Classify the data, test what masking hides, read the licences and clean the repository; sessions: Data protection principles and classification, Personal data in text and the limits of masking, Licences and provenance, Security hygiene for the repository; page: https://sdaiaacademy.github.io/fnd-aic-104/slides/day1.html; about 6,441 tokens
+- [Day 2: Principles as checks](https://sdaiaacademy.github.io/fnd-aic-104/slides/day2.md): Half a day: seven principles become build checks and a disclosure, then the scenario check; sessions: Ethics principles as build checks; page: https://sdaiaacademy.github.io/fnd-aic-104/slides/day2.html; about 1,957 tokens
+- [Capstone: Capstone: a responsible build pack and its review](https://sdaiaacademy.github.io/fnd-aic-104/slides/capstone.md): Ten minutes each: four of walkthrough, then six in which the participant justifies three decisions the reviewer selects; page: https://sdaiaacademy.github.io/fnd-aic-104/slides/capstone.html; about 738 tokens
+
+## Labs
+
+- [Lab 1.1: A classification register](https://sdaiaacademy.github.io/fnd-aic-104/labs/D1_1_classification_register.md): Day 1, Session 1, 60 min; page: https://sdaiaacademy.github.io/fnd-aic-104/labs/D1_1_classification_register.html
+- [Lab 1.2: Detection and a re-identification attempt](https://sdaiaacademy.github.io/fnd-aic-104/labs/D1_2_detection_reidentification.md): Day 1, Session 2, 60 min; page: https://sdaiaacademy.github.io/fnd-aic-104/labs/D1_2_detection_reidentification.html
+- [Lab 1.3: A licence register](https://sdaiaacademy.github.io/fnd-aic-104/labs/D1_3_licence_register.md): Day 1, Session 3, 60 min; page: https://sdaiaacademy.github.io/fnd-aic-104/labs/D1_3_licence_register.html
+- [Lab 1.4: Repository clean-up](https://sdaiaacademy.github.io/fnd-aic-104/labs/D1_4_repository_cleanup.md): Day 1, Session 4, 60 min; page: https://sdaiaacademy.github.io/fnd-aic-104/labs/D1_4_repository_cleanup.html
+- [Lab 2.1: Ethics mapping and disclosure](https://sdaiaacademy.github.io/fnd-aic-104/labs/D2_1_ethics_mapping.md): Day 2, Session 1, 60 min; page: https://sdaiaacademy.github.io/fnd-aic-104/labs/D2_1_ethics_mapping.html
+
+## Context files
+
+- [context/course.md](https://sdaiaacademy.github.io/fnd-aic-104/context/course.md): the whole course, for an assistant that takes a file, about 9,546 tokens
+- [context/day1.md](https://sdaiaacademy.github.io/fnd-aic-104/context/day1.md): Day 1, about 6,441 tokens
+- [context/day2.md](https://sdaiaacademy.github.io/fnd-aic-104/context/day2.md): Day 2, about 1,957 tokens
+- [context/capstone.md](https://sdaiaacademy.github.io/fnd-aic-104/context/capstone.md): Capstone, about 738 tokens

@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+queues/
+triage.log
+__pycache__/
+.venv/

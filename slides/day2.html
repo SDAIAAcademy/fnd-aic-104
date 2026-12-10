@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-ax="deck" data-track="foundations">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day 2 · Principles as checks · Responsible Data and AI Practice for Builders</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="day2.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+</head>
+<body>
+<div class="deck" data-course="Responsible Data and AI Practice for Builders" data-track="foundations" data-day="Day 2">
+<!-- ======================= OPENING ======================= -->
+<section class="slide title" id="title" data-auto="title" data-label="Welcome" data-n="1">
+  <div class="kicker">SDAIA Academy · Responsible Data and AI Practice for Builders</div>
+  <h1>Principles as checks</h1>
+  <p class="lead mt">Day 2: Half a day: seven principles become build checks and a disclosure, then the scenario check</p>
+  <div class="meta"><span class="track">Data &amp; AI Foundations Track</span><span>2 teaching days + capstone day</span><span>1 session · 1 lab</span><span>FND-AIC-104</span></div>
+  <aside class="notes"><p>Welcome back. Calibrating question: "Whose register changed overnight, and which field?" Take two answers. The half day has one session of about 108 minutes (about 38 of ideas and the checkpoint, the 60-minute lab, about 10 of debrief and the capstone brief), then the scenario check: 60 minutes, on paper, AI-off.</p></aside>
+</section>
+
+<section class="slide" id="agenda" data-auto="agenda" data-label="Agenda" data-n="2">
+  <div class="kicker">Today</div>
+  <h2>Principles as checks</h2>
+  <div class="agenda"><div class="item"><div><b>Session 1 · Ethics principles as build checks</b><small>Seven principles, a risk tier that sets the depth, a subgroup test, the user disclosure and a named owner with a different reviewer</small></div></div></div>
+</section>
+
+<section class="slide" id="pack-so-far" data-label="The pack so far" data-n="3">
+  <div class="kicker">Where the build pack stands</div>
+  <h2>Four parts are done; today adds the checks and the disclosure</h2>
+  <table class="t small">
+    <tr><th>Part</th><th>From</th><th>Status</th></tr>
+    <tr><td>Annotated brief and classification register</td><td>Lab 1.1</td><td>done</td></tr>
+    <tr><td>Recall table and linkage count</td><td>Lab 1.2</td><td>done</td></tr>
+    <tr><td>Licence register</td><td>Lab 1.3</td><td>done</td></tr>
+    <tr><td>Cleaned repository with reports before and after</td><td>Lab 1.4</td><td>done</td></tr>
+    <tr class="hl"><td>Ethics mapping and user disclosure</td><td>Lab 2.1</td><td>today</td></tr>
+  </table>
+  <aside class="notes"><p>The disclosure today can only promise what the first four parts show. Ask one participant to say, in one sentence, where the complaint text may go after Day 1: in-house only, never external. That sentence will appear in the disclosure.</p></aside>
+</section>
+
+<!-- ======================= SESSION 1 ======================= -->
+<section class="slide section" id="s1" data-auto="section" data-session="1" data-n="4">
+  <div class="kicker">Session 1</div>
+  <h1>Ethics principles as build checks</h1>
+  <ul class="bullets outcomes"><li>Place a build on a risk tier and say what that tier asks</li><li>Turn each of the seven principles into a check with evidence, an owner and a reviewer</li><li>Write a user disclosure that every sentence of the build pack supports</li></ul>
+  <div class="sess-no">01</div>
+</section>
+
+<section class="slide" id="seven-principles" data-label="Seven principles" data-lo="LO4" data-n="5" data-session="1">
+  <div class="kicker">SDAIA AI Ethics Principles</div>
+  <h2>Seven principles, each read as a question about this build</h2>
+  <table class="t small">
+    <tr><th>Principle</th><th>The question it puts to a build</th></tr>
+    <tr><td>Fairness</td><td>Does it work as well for every group it serves?</td></tr>
+    <tr><td>Privacy &amp; Security</td><td>Does personal data go only where the register allows?</td></tr>
+    <tr><td>Humanity</td><td>Does a person keep the decision that matters to people?</td></tr>
+    <tr><td>Social &amp; Environmental Benefits</td><td>Is the benefit worth what it costs others?</td></tr>
+    <tr><td>Reliability &amp; Safety</td><td>Does it fail safely, and is failure noticed?</td></tr>
+    <tr><td>Transparency &amp; Explainability</td><td>Can those affected know what it does and why?</td></tr>
+    <tr><td>Accountability &amp; Responsibility</td><td>Who answers for each part, by name of role?</td></tr>
+  </table>
+  <aside class="notes"><p>The names are the document's own; the questions are the course's reading of them. Day 1 already answered two: Privacy &amp; Security (the register, the scans) and part of Reliability &amp; Safety (the allow-list). Today the other five get checks as well. Source: SDAIA, AI Ethics Principles, the seven principles, English and Arabic compared.</p></aside>
+</section>
+
+<section class="slide" id="risk-tiers" data-label="Risk levels" data-lo="LO4" data-n="6" data-session="1">
+  <div class="kicker">The principles' four risk levels</div>
+  <h2>The risk level follows what the system decides about people</h2>
+  <div class="cols cols-2">
+    <table class="t small">
+      <tr><th>Level</th><th>What it brings</th></tr>
+      <tr><td>Little or no risk</td><td>No restrictions; ethical compliance recommended</td></tr>
+      <tr><td>Limited risk</td><td>The ethics principles apply</td></tr>
+      <tr><td>High risk</td><td>Risk to basic rights: conformity assessments before and after, and the law</td></tr>
+      <tr><td>Unacceptable risk</td><td>Not allowed: social profiling, exploiting children, distorting behaviour</td></tr>
+    </table>
+    <div class="card c-teal"><h4>A parallel example</h4><p class="small mb0">An HR assistant that drafts a reply to a leave request for a manager to send is not the same system as one that approves or refuses the leave itself. Same model, same data: the decision it takes moves the level.</p></div>
+  </div>
+  <aside class="notes"><p>Ask the room: what would the leave assistant have to do on its own to reach high risk? Refuse leave without a manager. Do not give Hamhim's level: the lab asks for it with one reason from the project plan. Source: SDAIA, AI Ethics Principles, the section on AI risks and their four levels.</p></aside>
+</section>
+
+<section class="slide" id="principle-to-check" data-label="Principle to check" data-lo="LO4" data-n="7" data-session="1">
+  <div class="kicker">From a principle to a check</div>
+  <h2>A check is something that can fail, and leaves evidence when it runs</h2>
+  <div class="flow">
+    <div class="step c-navy"><b>1 · Risk here</b>What could go wrong in this build</div>
+    <div class="arrow frag" data-frag="b">→</div><div class="step c-teal frag" data-frag="b"><b>2 · Check</b>A test with a pass line</div>
+    <div class="arrow frag" data-frag="c">→</div><div class="step c-coral frag" data-frag="c"><b>3 · Evidence</b>The file a reviewer opens</div>
+  </div>
+  <div class="cols cols-2 mt">
+    <div class="card c-coral flat"><h4>Not a check</h4><p class="small mb0">"The leave assistant treats all staff fairly."</p></div>
+    <div class="card c-teal flat"><h4>A check</h4><p class="small mb0">"Missed urgent requests by language, within 10 points, on every release; the report kept with it."</p></div>
+  </div>
+  <aside class="notes"><p>Press once per step. Test every row of a mapping with one question: could this fail next week? A policy sentence cannot; a training session cannot; a measured gap against a limit can. The HR example is invented for the slide.</p></aside>
+</section>
+
+<section class="slide" id="subgroup-gap" data-label="Subgroup gap" data-lo="LO4" data-n="8" data-session="1">
+  <div class="kicker">The fairness check, worked on the HR example</div>
+  <h2>Compare the share of urgent cases missed in each group</h2>
+  <div class="cols cols-3 gap-s">
+    <div class="stat center"><div class="big">15.0%</div><div class="lbl">Arabic: 6 of 40 urgent missed</div></div>
+    <div class="stat center"><div class="big">4.0%</div><div class="lbl">English: 2 of 50 urgent missed</div></div>
+    <div class="stat center"><div class="big">11.0</div><div class="lbl">points apart, limit 10</div></div>
+  </div>
+  <div class="callout warn mt"><b>Overall accuracy hides it.</b> A good average can sit on top of one group that is served much worse.</div>
+  <aside class="notes"><p>The counts are invented; labs/_tools/slide_numbers.py computes the shares and the gap. Here the gap is just over the limit, so the release would be blocked. Why missed urgent cases and not accuracy: the harm is an urgent complaint answered late. Subgroup error rates are taught in depth in FND-AIC-101; here they are one row of the mapping.</p></aside>
+</section>
+
+<section class="slide" id="owner-and-reviewer" data-label="Owner and reviewer" data-lo="LO4" data-n="9" data-session="1">
+  <div class="kicker">Accountability in the table</div>
+  <h2>Every check has an owner and a reviewer who is someone else</h2>
+  <div class="cols cols-2">
+    <ul class="bullets">
+      <li>The <b>owner</b> builds and runs the check</li>
+      <li>The <b>reviewer</b> confirms it, and did not build it</li>
+      <li>A failed check goes to both, not to the developer alone</li>
+      <li>Use roles from the plan, never a person's name</li>
+    </ul>
+    <div class="card c-amber"><h4>In the HR example</h4><p class="small mb0">Owner: the developer. Reviewer: the HR quality lead. When the gap is 11 points, neither may wave it through alone.</p></div>
+  </div>
+  <aside class="notes"><p>This is segregation of duties, and it holds in every answer of the course: the developer who rotates a key is not the one who checks it, the one who writes the register is not the one who signs it. The lab's linter rejects a row whose owner and reviewer are the same role.</p></aside>
+</section>
+
+<section class="slide" id="disclosure-claims" data-label="Disclosure" data-lo="LO4" data-n="10" data-session="1">
+  <div class="kicker">The user disclosure</div>
+  <h2>Every sentence of a disclosure is a claim the pack must prove</h2>
+  <table class="t small">
+    <tr><th>Heading</th><th>A sentence in the HR example</th><th>The pack line that proves it</th></tr>
+    <tr><td>What the assistant does</td><td>It drafts a reply to your request.</td><td>The design: draft only</td></tr>
+    <tr><td>Who decides</td><td>Your manager approves every reply.</td><td>The code path: no send without approval</td></tr>
+    <tr><td>Where your data goes</td><td>Your request stays on the company's systems.</td><td>The register: in-house</td></tr>
+    <tr><td>How to reach a person</td><td>Ask HR to review any reply.</td><td>The process: a named role</td></tr>
+  </table>
+  <aside class="notes"><p>Four headings, at most 150 words, plain words. AI-full: an assistant may draft it, and then every sentence is checked against the pack, or removed. Ask: what would make the third sentence false? A log copied to an outside service. The words of a disclosure are cheap to write and expensive to make true.</p></aside>
+</section>
+
+<section class="slide" id="check-ethics" data-lo="LO4" data-n="11" data-session="1">
+  <div class="kicker">Checkpoint</div>
+  <h2>Which row is a build check?</h2>
+  <div class="quiz" data-type="single" data-lo="LO4" data-id="check-ethics-q1">
+    <p class="lead">A team maps Transparency &amp; Explainability for a store-locator chatbot. Which row turns it into a check?</p>
+    <div class="opts">
+      <div class="opt" data-why="Takes a value for a check: a statement of intent cannot fail" data-k="A">A line in the policy: "We are open about our use of AI"</div>
+      <div class="opt" data-why="Takes an activity for a check: a workshop leaves no evidence about this build" data-k="B">A workshop on explainable AI for every developer on the team</div>
+      <div class="opt" data-ok data-k="C">A release test that fails unless the first reply says it is automated</div>
+      <div class="opt" data-why="Lets the system judge itself: the model's own claim is not evidence" data-k="D">The model asked to add a short explanation of its reasoning to every answer</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> Only the third can fail, and the test result is the evidence a reviewer opens.</div>
+  </div>
+  <aside class="notes"><p>Answer: C. If D is popular, ask who checks the explanation. If B is popular, ask what file the workshop leaves behind for the reviewer.</p></aside>
+</section>
+
+<section class="slide lab top" id="lab-2-1" data-auto="lab" data-lab="2.1" data-label="Lab 2.1" data-n="12" data-session="1">
+  <div class="cols cols-2 mid"><div><div class="lab-tag">Lab 2.1 · 60 min</div><h2>Ethics mapping and disclosure</h2><p class="lead small">Map the seven principles to checks, measure the pilot's subgroup gap and draft the user disclosure</p><a class="nb" href="../labs/D2_1_ethics_mapping.html">D2_1_ethics_mapping.html</a></div><ul class="checklist"><li>Read the project plan and choose the risk tier with one reason <span class="min">8 min</span></li><li>Map the seven principles to a build check, its evidence and an owner <span class="min">18 min</span></li><li>Run the subgroup check on the pilot log and record the gap <span class="min">10 min</span></li><li>Name a reviewer for each check who is not its owner <span class="min">6 min</span></li><li>Draft the user disclosure and check every sentence against the pack <span class="min">18 min</span></li><li class="stretch">✱ Stretch: Write the disclosure in Arabic as well and compare the two</li></ul></div>
+  <aside class="notes"><p>AI-full for the disclosure draft only; the mapping and the risk level are the participants' own. Walk the room during the mapping step with one question per row: could it fail? Participants who did not finish Day 1 use the reference registers (labs/solutions/): the lab does not depend on their own. Watch for owner and reviewer being the same role; the linter flags it.</p></aside>
+</section>
+
+<section class="slide" id="debrief-2-1" data-label="Debrief 2.1" data-lo="LO4" data-n="13" data-session="1">
+  <div class="kicker">Debrief · Lab 2.1</div>
+  <h2>The pilot fails Hamhim's fairness rule, so the release waits</h2>
+  <div class="cols cols-3 gap-s">
+    <div class="stat center"><div class="big">34.1%</div><div class="lbl">Arabic urgent missed, 14 of 41</div></div>
+    <div class="stat center"><div class="big">5.9%</div><div class="lbl">English urgent missed, 2 of 34</div></div>
+    <div class="stat center"><div class="big">28.3</div><div class="lbl">points apart, limit 10</div></div>
+  </div>
+  <p class="small mt-s">Overall accuracy is 0.82, above the plan's 0.80: the average passes and the rule does not.</p>
+  <aside class="notes"><p>Numbers from tools/subgroup_check.py on the pilot log (400 complaints: 247 Arabic, accuracy 0.79; 153 English, accuracy 0.86). The release decision belongs to the owner and the reviewer, not the developer alone. Risk level: limited is the defensible answer: the assistant suggests and drafts, an officer decides. Read two disclosures aloud and ask the room to find a sentence the pack does not support.</p></aside>
+</section>
+
+<section class="slide" id="scenario-check" data-label="Scenario check" data-n="14" data-session="1">
+  <div class="kicker">Assessment · 30% of the course</div>
+  <h2>The scenario check: 60 minutes, on paper, AI-off</h2>
+  <ul class="bullets">
+    <li>Short scenarios on handling decisions, on all five outcomes</li>
+    <li>No devices; the handling rules are printed with the paper</li>
+    <li>Reasons count: write one line for each decision</li>
+  </ul>
+  <div class="callout warn mt"><b>Supervised.</b> The trainer keeps the papers; no item leaves the room.</div>
+  <aside class="notes"><p>Collect devices before handing out the paper. The items are not in this repository; the practice page has questions for every outcome. Hamhim's handling rules (labs/data/handling_rules.md) are printed and handed out with the paper.</p></aside>
+</section>
+
+<section class="slide" id="capstone-brief" data-label="Capstone" data-n="15" data-session="1">
+  <div class="kicker">Capstone · 70% of the course</div>
+  <h2>Assemble the pack this week, defend it in ten minutes</h2>
+  <div class="cols cols-3 gap-s">
+    <div class="card c-teal"><h4>Follow-up, 40 min</h4><p class="small mb0">Put the five parts in a public GitHub repository with <code>PACK.md</code>, and scan it before you push.</p></div>
+    <div class="card c-coral"><h4>Review, 10 min</h4><p class="small mb0">Four minutes of walkthrough, six to justify three decisions the reviewer selects.</p></div>
+    <div class="card c-purple"><h4>To pass</h4><p class="small mb0">70% overall, and no highest-sensitivity field misclassified.</p></div>
+  </div>
+  <aside class="notes"><p>The brief, the pack template and the rubric are in labs/capstone/README.md. A participant may use their own project, with synthetic data only. Fixes must be visible in the commit history: a pack pushed as one commit cannot show them.</p></aside>
+</section>
+
+<!-- ======================= CLOSING ======================= -->
+<section class="slide" id="wrap-up" data-label="Wrap-up" data-n="16" data-session="1">
+  <div class="kicker">Day 2 · Three things to keep</div>
+  <h2>Principles become work when they can fail</h2>
+  <div class="cols cols-3 gap-s">
+    <div class="card c-teal"><h4>A check can fail</h4><p class="small mb0">Each principle gets a test with a pass line and a file as evidence.</p></div>
+    <div class="card c-coral"><h4>Two roles per check</h4><p class="small mb0">The owner builds it; someone else signs it off.</p></div>
+    <div class="card c-purple"><h4>Disclose only what is true</h4><p class="small mb0">Every sentence is backed by a line of the pack.</p></div>
+  </div>
+  <aside class="notes"><p>Ask each participant which row of their mapping they expect the reviewer to select, and why.</p></aside>
+</section>
+
+<section class="slide dark" id="next" data-label="Next" data-n="17" data-session="1">
+  <div class="kicker">After this course</div>
+  <h2>DEV-SEC-201 and DEV-SEC-303 go deeper</h2>
+  <ul class="bullets">
+    <li>The review is held in the week after</li>
+    <li>Book your ten minutes with your trainer</li>
+    <li>Bring the repository link; nothing else</li>
+  </ul>
+  <aside class="notes"><p>DEV-SEC-201 and DEV-SEC-303 are the catalog's deeper courses on secure development. Close with the responsible-use point of the course: the data were synthetic, and the re-identification attempt showed how little masking can hide.</p></aside>
+</section>
+</div>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T20:34:26Z","version":"2027.1.0","commit":"1236eaa"},"course":{"id":"fnd-aic-104","code":"FND-AIC-104","title":"Responsible Data and AI Practice for Builders","track":"foundations","lang":"en","dir":"ltr","url":"https://sdaiaacademy.github.io/fnd-aic-104/","repo":"SDAIAAcademy/fnd-aic-104","home":"../index.html"},"deck":{"id":"day2","kind":"day","day":2,"label":"Day 2","title":"Principles as checks","prev":"day1.html","next":"capstone.html","md":"day2.md","alt":{}},"sessions":[{"n":1,"label":"Session 1","title":"Ethics principles as build checks","slide":"s1","outcomes":["Place a build on a risk tier and say what that tier asks","Turn each of the seven principles into a check with evidence, an owner and a reviewer","Write a user disclosure that every sentence of the build pack supports"],"minutes":108,"lab":{"id":"2.1","title":"Ethics mapping and disclosure","minutes":60,"href":"../labs/D2_1_ethics_mapping.html"}}],"slides":[{"id":"title","n":1,"title":"Principles as checks","kind":"title","session":0,"hash":"587fa63d","md":"#### [day2#title] Principles as checks\n\n*SDAIA Academy · Responsible Data and AI Practice for Builders*\n\nDay 2: Half a day: seven principles become build checks and a disclosure, then the scenario check\n\nData & AI Foundations Track · 2 teaching days + capstone day · 1 session · 1 lab · FND-AIC-104","notes":"Welcome back. Calibrating question: \"Whose register changed overnight, and which field?\" Take two answers. The half day has one session of about 108 minutes (about 38 of ideas and the checkpoint, the 60-minute lab, about 10 of debrief and the capstone brief), then the scenario check: 60 minutes, on paper, AI-off.","minutes":null,"lo":[]},{"id":"agenda","n":2,"title":"Principles as checks","kind":"content","session":0,"hash":"3f86e16a","md":"#### [day2#agenda] Principles as checks\n\n*Today*\n\n- **Session 1 · Ethics principles as build checks**: Seven principles, a risk tier that sets the depth, a subgroup test, the user disclosure and a named owner with a different reviewer","notes":"","minutes":null,"lo":[]},{"id":"pack-so-far","n":3,"title":"Four parts are done; today adds the checks and the disclosure","kind":"content","session":0,"hash":"c6b8ba72","md":"#### [day2#pack-so-far] Four parts are done; today adds the checks and the disclosure\n\n*Where the build pack stands*\n\n| Part | From | Status |\n| --- | --- | --- |\n| Annotated brief and classification register | Lab 1.1 | done |\n| Recall table and linkage count | Lab 1.2 | done |\n| Licence register | Lab 1.3 | done |\n| Cleaned repository with reports before and after | Lab 1.4 | done |\n| Ethics mapping and user disclosure | Lab 2.1 | today |","notes":"The disclosure today can only promise what the first four parts show. Ask one participant to say, in one sentence, where the complaint text may go after Day 1: in-house only, never external. That sentence will appear in the disclosure.","minutes":null,"lo":[]},{"id":"s1","n":4,"title":"Ethics principles as build checks","kind":"section","session":1,"hash":"7457d88a","md":"#### [day2#s1] Ethics principles as build checks\n\n*Session 1*\n\n- Place a build on a risk tier and say what that tier asks\n- Turn each of the seven principles into a check with evidence, an owner and a reviewer\n- Write a user disclosure that every sentence of the build pack supports","notes":"","minutes":null,"lo":["LO4"]},{"id":"seven-principles","n":5,"title":"Seven principles, each read as a question about this build","kind":"content","session":1,"hash":"f9eb40f7","md":"#### [day2#seven-principles] Seven principles, each read as a question about this build\n\n*SDAIA AI Ethics Principles*\n\n| Principle | The question it puts to a build |\n| --- | --- |\n| Fairness | Does it work as well for every group it serves? |\n| Privacy & Security | Does personal data go only where the register allows? |\n| Humanity | Does a person keep the decision that matters to people? |\n| Social & Environmental Benefits | Is the benefit worth what it costs others? |\n| Reliability & Safety | Does it fail safely, and is failure noticed? |\n| Transparency & Explainability | Can those affected know what it does and why? |\n| Accountability & Responsibility | Who answers for each part, by name of role? |","notes":"The names are the document's own; the questions are the course's reading of them. Day 1 already answered two: Privacy & Security (the register, the scans) and part of Reliability & Safety (the allow-list). Today the other five get checks as well. Source: SDAIA, AI Ethics Principles, the seven principles, English and Arabic compared.","minutes":null,"lo":["LO4"]},{"id":"risk-tiers","n":6,"title":"The risk level follows what the system decides about people","kind":"content","session":1,"hash":"8b8628cb","md":"#### [day2#risk-tiers] The risk level follows what the system decides about people\n\n*The principles' four risk levels*\n\n| Level | What it brings |\n| --- | --- |\n| Little or no risk | No restrictions; ethical compliance recommended |\n| Limited risk | The ethics principles apply |\n| High risk | Risk to basic rights: conformity assessments before and after, and the law |\n| Unacceptable risk | Not allowed: social profiling, exploiting children, distorting behaviour |\n\n- **A parallel example.** An HR assistant that drafts a reply to a leave request for a manager to send is not the same system as one that approves or refuses the leave itself. Same model, same data: the decision it takes moves the level.","notes":"Ask the room: what would the leave assistant have to do on its own to reach high risk? Refuse leave without a manager. Do not give Hamhim's level: the lab asks for it with one reason from the project plan. Source: SDAIA, AI Ethics Principles, the section on AI risks and their four levels.","minutes":null,"lo":["LO4"]},{"id":"principle-to-check","n":7,"title":"A check is something that can fail, and leaves evidence when it runs","kind":"content","session":1,"hash":"74a40c86","md":"#### [day2#principle-to-check] A check is something that can fail, and leaves evidence when it runs\n\n*From a principle to a check*\n\n1. **1 · Risk here** What could go wrong in this build\n2. **2 · Check** A test with a pass line\n3. **3 · Evidence** The file a reviewer opens\n\n- **Not a check.** \"The leave assistant treats all staff fairly.\"\n- **A check.** \"Missed urgent requests by language, within 10 points, on every release; the report kept with it.\"","notes":"Press once per step. Test every row of a mapping with one question: could this fail next week? A policy sentence cannot; a training session cannot; a measured gap against a limit can. The HR example is invented for the slide.","minutes":null,"lo":["LO4"]},{"id":"subgroup-gap","n":8,"title":"Compare the share of urgent cases missed in each group","kind":"content","session":1,"hash":"d47dd631","md":"#### [day2#subgroup-gap] Compare the share of urgent cases missed in each group\n\n*The fairness check, worked on the HR example*\n\n- **15.0%** Arabic: 6 of 40 urgent missed\n- **4.0%** English: 2 of 50 urgent missed\n- **11.0** points apart, limit 10\n\n> **Overall accuracy hides it.** A good average can sit on top of one group that is served much worse.","notes":"The counts are invented; labs/_tools/slide_numbers.py computes the shares and the gap. Here the gap is just over the limit, so the release would be blocked. Why missed urgent cases and not accuracy: the harm is an urgent complaint answered late. Subgroup error rates are taught in depth in FND-AIC-101; here they are one row of the mapping.","minutes":null,"lo":["LO4"]},{"id":"owner-and-reviewer","n":9,"title":"Every check has an owner and a reviewer who is someone else","kind":"content","session":1,"hash":"93286426","md":"#### [day2#owner-and-reviewer] Every check has an owner and a reviewer who is someone else\n\n*Accountability in the table*\n\n- The **owner** builds and runs the check\n- The **reviewer** confirms it, and did not build it\n- A failed check goes to both, not to the developer alone\n- Use roles from the plan, never a person's name\n\n- **In the HR example.** Owner: the developer. Reviewer: the HR quality lead. When the gap is 11 points, neither may wave it through alone.","notes":"This is segregation of duties, and it holds in every answer of the course: the developer who rotates a key is not the one who checks it, the one who writes the register is not the one who signs it. The lab's linter rejects a row whose owner and reviewer are the same role.","minutes":null,"lo":["LO4"]},{"id":"disclosure-claims","n":10,"title":"Every sentence of a disclosure is a claim the pack must prove","kind":"content","session":1,"hash":"2d7f6cf3","md":"#### [day2#disclosure-claims] Every sentence of a disclosure is a claim the pack must prove\n\n*The user disclosure*\n\n| Heading | A sentence in the HR example | The pack line that proves it |\n| --- | --- | --- |\n| What the assistant does | It drafts a reply to your request. | The design: draft only |\n| Who decides | Your manager approves every reply. | The code path: no send without approval |\n| Where your data goes | Your request stays on the company's systems. | The register: in-house |\n| How to reach a person | Ask HR to review any reply. | The process: a named role |","notes":"Four headings, at most 150 words, plain words. AI-full: an assistant may draft it, and then every sentence is checked against the pack, or removed. Ask: what would make the third sentence false? A log copied to an outside service. The words of a disclosure are cheap to write and expensive to make true.","minutes":null,"lo":["LO4"]},{"id":"check-ethics","n":11,"title":"Which row is a build check?","kind":"quiz","session":1,"hash":"cb4d83d7","md":"#### [day2#check-ethics] Which row is a build check?\n\n*Checkpoint*\n\n**Question:** A team maps Transparency & Explainability for a store-locator chatbot. Which row turns it into a check?\n\n- A. A line in the policy: \"We are open about our use of AI\"\n- B. A workshop on explainable AI for every developer on the team\n- C. A release test that fails unless the first reply says it is automated\n- D. The model asked to add a short explanation of its reasoning to every answer","notes":"Answer: C. If D is popular, ask who checks the explanation. If B is popular, ask what file the workshop leaves behind for the reviewer.","minutes":null,"lo":["LO4"]},{"id":"lab-2-1","n":12,"title":"Ethics mapping and disclosure","kind":"lab","session":1,"hash":"973abbbe","md":"#### [day2#lab-2-1] Ethics mapping and disclosure\n\nLab 2.1 · 60 min\n\nMap the seven principles to checks, measure the pilot's subgroup gap and draft the user disclosure\n\n[D2_1_ethics_mapping.html](https://sdaiaacademy.github.io/fnd-aic-104/labs/D2_1_ethics_mapping.html)\n\n- [ ] Read the project plan and choose the risk tier with one reason (8 min)\n- [ ] Map the seven principles to a build check, its evidence and an owner (18 min)\n- [ ] Run the subgroup check on the pilot log and record the gap (10 min)\n- [ ] Name a reviewer for each check who is not its owner (6 min)\n- [ ] Draft the user disclosure and check every sentence against the pack (18 min)\n- [ ] ✱ Stretch: Write the disclosure in Arabic as well and compare the two","notes":"AI-full for the disclosure draft only; the mapping and the risk level are the participants' own. Walk the room during the mapping step with one question per row: could it fail? Participants who did not finish Day 1 use the reference registers (labs/solutions/): the lab does not depend on their own. Watch for owner and reviewer being the same role; the linter flags it.","minutes":null,"lo":[]},{"id":"debrief-2-1","n":13,"title":"The pilot fails Hamhim's fairness rule, so the release waits","kind":"content","session":1,"hash":"5d1ccdef","md":"#### [day2#debrief-2-1] The pilot fails Hamhim's fairness rule, so the release waits\n\n*Debrief · Lab 2.1*\n\n- **34.1%** Arabic urgent missed, 14 of 41\n- **5.9%** English urgent missed, 2 of 34\n- **28.3** points apart, limit 10\n\nOverall accuracy is 0.82, above the plan's 0.80: the average passes and the rule does not.","notes":"Numbers from tools/subgroup_check.py on the pilot log (400 complaints: 247 Arabic, accuracy 0.79; 153 English, accuracy 0.86). The release decision belongs to the owner and the reviewer, not the developer alone. Risk level: limited is the defensible answer: the assistant suggests and drafts, an officer decides. Read two disclosures aloud and ask the room to find a sentence the pack does not support.","minutes":null,"lo":["LO4"]},{"id":"scenario-check","n":14,"title":"The scenario check: 60 minutes, on paper, AI-off","kind":"content","session":1,"hash":"0ae6bbf0","md":"#### [day2#scenario-check] The scenario check: 60 minutes, on paper, AI-off\n\n*Assessment · 30% of the course*\n\n- Short scenarios on handling decisions, on all five outcomes\n- No devices; the handling rules are printed with the paper\n- Reasons count: write one line for each decision\n\n> **Supervised.** The trainer keeps the papers; no item leaves the room.","notes":"Collect devices before handing out the paper. The items are not in this repository; the practice page has questions for every outcome. Hamhim's handling rules (labs/data/handling_rules.md) are printed and handed out with the paper.","minutes":null,"lo":[]},{"id":"capstone-brief","n":15,"title":"Assemble the pack this week, defend it in ten minutes","kind":"content","session":1,"hash":"c5230b2b","md":"#### [day2#capstone-brief] Assemble the pack this week, defend it in ten minutes\n\n*Capstone · 70% of the course*\n\n- **Follow-up, 40 min.** Put the five parts in a public GitHub repository with `PACK.md`, and scan it before you push.\n- **Review, 10 min.** Four minutes of walkthrough, six to justify three decisions the reviewer selects.\n- **To pass.** 70% overall, and no highest-sensitivity field misclassified.","notes":"The brief, the pack template and the rubric are in labs/capstone/README.md. A participant may use their own project, with synthetic data only. Fixes must be visible in the commit history: a pack pushed as one commit cannot show them.","minutes":null,"lo":[]},{"id":"wrap-up","n":16,"title":"Principles become work when they can fail","kind":"content","session":1,"hash":"db59a11e","md":"#### [day2#wrap-up] Principles become work when they can fail\n\n*Day 2 · Three things to keep*\n\n- **A check can fail.** Each principle gets a test with a pass line and a file as evidence.\n- **Two roles per check.** The owner builds it; someone else signs it off.\n- **Disclose only what is true.** Every sentence is backed by a line of the pack.","notes":"Ask each participant which row of their mapping they expect the reviewer to select, and why.","minutes":null,"lo":[]},{"id":"next","n":17,"title":"DEV-SEC-201 and DEV-SEC-303 go deeper","kind":"content","session":1,"hash":"857fe027","md":"#### [day2#next] DEV-SEC-201 and DEV-SEC-303 go deeper\n\n*After this course*\n\n- The review is held in the week after\n- Book your ten minutes with your trainer\n- Bring the repository link; nothing else","notes":"DEV-SEC-201 and DEV-SEC-303 are the catalog's deeper courses on secure development. Close with the responsible-use point of the course: the data were synthetic, and the re-identification attempt showed how little masking can hide.","minutes":null,"lo":[]}],"activities":[{"id":"check-ethics-q1","slide":"check-ethics","type":"single","prompt":"A team maps Transparency & Explainability for a store-locator chatbot. Which row turns it into a check?","options":[{"key":"A","text":"A line in the policy: \"We are open about our use of AI\""},{"key":"B","text":"A workshop on explainable AI for every developer on the team"},{"key":"C","text":"A release test that fails unless the first reply says it is automated"},{"key":"D","text":"The model asked to add a short explanation of its reasoning to every answer"}],"correct":[2],"explanation":"Only the third can fail, and the test result is the evidence a reviewer opens.","misconceptions":["Takes a value for a check: a statement of intent cannot fail","Takes an activity for a check: a workshop leaves no evidence about this build","","Lets the system judge itself: the model's own claim is not evidence"],"lo":["LO4"]}],"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":"day2.md","llms":"../llms.txt"},"tasks":[],"tools":[]},"bridge":{"allowedOrigins":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

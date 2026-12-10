@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-ax="lab" data-track="foundations">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 2.1 · Ethics mapping and disclosure · Responsible Data and AI Practice for Builders</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D2_1_ethics_mapping.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">Course page</a><a href="../slides/day2.html#lab-2-1">Back to the slides</a></nav></div>
+<span class="tag">Lab 2.1</span>
+<h1>Ethics mapping and disclosure</h1>
+<p>Map the seven principles to checks, measure the pilot's subgroup gap and draft the user disclosure</p>
+<div class="meta"><span>60 minutes</span><span>Day 2</span><span>Session 1: Ethics principles as build checks</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="2.1">
+  <div class="box goal">
+    <h3>Goal</h3>
+    <p>Turn the seven AI ethics principles into checks the triage build must pass, each with its evidence, an owner and a reviewer who is not the owner, and write the disclosure a customer will read. You leave with a mapping table and a disclosure statement.</p>
+  </div>
+
+  <div class="callout note"><b>AI-full for the disclosure draft.</b> An assistant may draft it. You check every sentence against your build pack: a sentence the pack does not support is removed or the pack is changed.</div>
+
+  <h2>What you need</h2>
+  <ul>
+    <li><code>data/ethics/project_plan.md</code> and <code>data/ethics/pilot_log.csv</code> (a synthetic pilot of 400 complaints)</li>
+    <li><code>data/ethics/mapping_template.csv</code> and <code>data/ethics/disclosure_template.md</code></li>
+    <li><code>tools/subgroup_check.py</code> and <code>tools/lint_mapping.py</code></li>
+    <li>Your registers from Day 1, or the reference ones the trainer shares</li>
+  </ul>
+
+  <div class="step">
+    <h3>Read the project plan and choose the risk tier with one reason <span class="min">8 min</span></h3>
+    <p>Which of the four tiers of the AI Ethics Principles fits the assistant as planned? Write the tier and the one fact of the plan that decides it.</p>
+  </div>
+
+  <div class="step">
+    <h3>Map the seven principles to a build check, its evidence and an owner <span class="min">18 min</span></h3>
+    <p>Copy the template to <code>my_mapping.csv</code>. For each principle: what could go wrong in this build, the check that would catch it, and the evidence the check leaves behind. A check is something that can fail.</p>
+  </div>
+
+  <div class="step">
+    <h3>Run the subgroup check on the pilot log and record the gap <span class="min">10 min</span></h3>
+    <pre class="code"><code>uv run tools/subgroup_check.py</code></pre>
+    <p>Compare the result with the acceptance rule in the plan. Write what the release decision must be and why.</p>
+  </div>
+
+  <div class="step">
+    <h3>Name a reviewer for each check who is not its owner <span class="min">6 min</span></h3>
+    <p>Use the roles in the plan. The person who builds a check does not sign it off.</p>
+    <pre class="code"><code>uv run tools/lint_mapping.py my_mapping.csv</code></pre>
+  </div>
+
+  <div class="step">
+    <h3>Draft the user disclosure and check every sentence against the pack <span class="min">18 min</span></h3>
+    <p>Copy the template to <code>my_disclosure.md</code> and write for a customer, in at most 150 words. Then mark each sentence with the line of your pack that makes it true.</p>
+    <pre class="code"><code>uv run tools/lint_mapping.py my_mapping.csv --disclosure my_disclosure.md</code></pre>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ Stretch</h3>
+    <p>Write the disclosure in Arabic as well and compare: what did you have to say differently, and is the Arabic one as easy to read?</p>
+  </div>
+
+  <h2>Check yourself</h2>
+  <ol class="checks">
+    <li>Which principle's check does the pilot fail, and who decides what happens next?</li>
+    <li>Which sentence of your disclosure would become false if the team kept every draft to train a model?</li>
+    <li>What in the plan would move the assistant to a higher tier?</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>For the trainer</summary>
+    <p>Reference: <code>solutions/D2_1_mapping.csv</code> and <code>solutions/D2_1_disclosure.md</code>; run <code>uv run solutions/D2_1_solution.py</code> (prints PASS). Subgroup check: Arabic 247 complaints, accuracy 0.79, 41 urgent, 14 missed (34.1%); English 153, accuracy 0.86, 34 urgent, 2 missed (5.9%); overall accuracy 0.82; gap 28.3 points against an allowed 10: the release is blocked under Fairness, and the owner and reviewer decide the fix, not the developer alone.</p>
+    <p>Tier: limited risk is the defensible answer: the assistant suggests and drafts, an officer decides, and it decides nothing about a person's rights. Letting it refuse refunds or close complaints without an officer would move it towards high risk. The tiers are the AI Ethics Principles' own (also repeated in the government generative AI guideline).</p>
+    <p>Disclosure traps: claiming "no personal data is used" (the text is personal data); promising the assistant is "accurate"; forgetting how to reach a person.</p>
+  </details>
+</article>
+<nav class="pager"><a href="D1_4_repository_cleanup.html" rel="prev">← Previous lab</a></nav>
+</main>
+<footer><div class="wrap">SDAIA Academy · Data &amp; AI Foundations Track · Responsible Data and AI Practice for Builders<br><span class="muted">Course version 2027.1.0 · engine 1.0.0 · built 2026-12-09 · commit 1236eaa</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T20:34:26Z","version":"2027.1.0","commit":"1236eaa"},"course":{"id":"fnd-aic-104","code":"FND-AIC-104","title":"Responsible Data and AI Practice for Builders","track":"foundations","lang":"en","dir":"ltr","url":"https://sdaiaacademy.github.io/fnd-aic-104/","repo":"SDAIAAcademy/fnd-aic-104","home":"../index.html"},"lab":{"id":"2.1","title":"Ethics mapping and disclosure","summary":"Map the seven principles to checks, measure the pilot's subgroup gap and draft the user disclosure","minutes":60,"day":2,"unit":"Day 2","session":1,"deck":"../slides/day2.html#lab-2-1","prev":"D1_4_repository_cleanup.html","next":null,"alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>

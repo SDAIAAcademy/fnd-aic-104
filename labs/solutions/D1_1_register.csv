@@ -1,0 +1,25 @@
+field_id,field,level,personal,sensitive,decision,reason
+F01,complaint_text,Restricted,yes,yes,in-house,The task needs it; it names people and often holds prescriptions or eye conditions; masked first and never sent outside
+F02,customer_name,Restricted,yes,no,none,Identifies the customer; triage does not need it (minimisation)
+F03,national_id,Restricted,yes,no,none,An identifier that opens accounts; triage does not need it and the form should stop asking for it
+F04,mobile,Restricted,yes,no,none,Contact detail for the officer's call-back; no model needs it
+F05,email,Restricted,yes,no,none,Contact detail for the written reply; no model needs it
+F06,date_of_birth,Restricted,yes,no,none,Identity check field; not needed for triage and a strong quasi-identifier
+F07,branch_code,Public,no,no,external,The branch list is published; alone it names nobody (in a complaint record it is part of a Restricted set)
+F08,visit_date,Restricted,yes,no,in-house,Tied to one customer's visit; useful for routing delays; a quasi-identifier in the linkage lab
+F09,prescription,Restricted,yes,yes,none,Health data and a medical file entry; triage needs the category not the values
+F10,eye_condition_note,Restricted,yes,yes,none,Health data; no model needs it to route a complaint
+F11,order_lines,Restricted,yes,no,in-house,Detailed statement of one customer's transaction; the amount helps refund routing
+F12,refund_iban,Restricted,yes,no,none,Bank account number; moves money; handled by finance outside the assistant
+F13,card_number,Restricted,yes,no,none,Full card number; the manual form should not collect it at all
+F14,complaint_category,Restricted,yes,no,in-house,A label on one customer's complaint record; the assistant writes it
+F15,category_list,Public,no,no,external,Published on the help page and names nobody
+F16,returns_policy,Public,no,no,external,Published on the website and names nobody
+F17,escalation_procedure,Restricted,no,no,in-house,An internal procedure (Restricted in the policy's examples) the assistant follows; not personal
+F18,reply_draft,Restricted,yes,no,in-house,Written to one customer about their case
+F19,request_log,Restricted,yes,yes,none,Copies the complaint text and the reply; should keep ids and categories only
+F20,model_api_key,Restricted,no,no,none,A secret of a security system; belongs in a secret store and reaches no model
+F21,officer_name,Restricted,yes,no,none,Staff personal data; the assistant needs a role not a name
+F22,officer_quality_score,Restricted,yes,no,none,Staff performance data about one person; outside the assistant's purpose
+F23,published_quarterly_counts,Public,no,no,external,Published aggregates by category; single out nobody
+F24,network_diagram,Restricted,no,no,none,Design of security systems (Restricted in the policy's examples); no model needs it

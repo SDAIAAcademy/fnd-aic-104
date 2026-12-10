@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-ax="lab" data-track="foundations">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 1.3 · A licence register · Responsible Data and AI Practice for Builders</title>
+<meta name="generator" content="SDAIA Academy engine 1.0.0">
+<link rel="icon" href="../_engine/icon.svg">
+<link rel="alternate" type="text/markdown" href="D1_3_licence_register.md">
+<link rel="describedby" href="../llms.txt">
+<link rel="stylesheet" href="../_engine/academy.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<div class="top"><div class="logo"></div><nav><a href="../index.html">Course page</a><a href="../slides/day1.html#lab-1-3">Back to the slides</a></nav></div>
+<span class="tag">Lab 1.3</span>
+<h1>A licence register</h1>
+<p>Judge two models and two datasets against Hamhim's stated use and write each condition as an action</p>
+<div class="meta"><span>60 minutes</span><span>Day 1</span><span>Session 3: Licences and provenance</span></div>
+</div>
+</header>
+<main class="wrap">
+<article class="lab" data-lab="1.3">
+  <div class="box goal">
+    <h3>Goal</h3>
+    <p>Judge two models and two datasets against what Hamhim wants to do with them, and turn every condition into an action someone owns. You leave with a licence register: each asset permitted, conditional or blocked.</p>
+  </div>
+
+  <div class="callout note"><b>AI-tutor.</b> An assistant may explain a licence clause. The verdict and its reason are yours: the review asks you to defend them.</div>
+
+  <h2>What you need</h2>
+  <ul>
+    <li><code>data/licences/use.md</code>: the stated use, the four assets and what Hamhim plans for each</li>
+    <li>The four cards in <code>data/licences/</code>, and <code>community_model_licence.md</code> (an invented licence written for the course)</li>
+    <li>The SPDX licence list: <a href="https://spdx.org/licenses/">spdx.org/licenses</a></li>
+    <li>The register template in <code>data/licences/</code> and <code>tools/lint_licences.py</code></li>
+  </ul>
+
+  <div class="step">
+    <h3>Read the use description and the four asset cards <span class="min">10 min</span></h3>
+    <p>For each asset, write in one line what Hamhim will do with it: run it, train with it, change it, share it with another company.</p>
+  </div>
+
+  <div class="step">
+    <h3>Look up each licence identifier in the SPDX licence list <span class="min">8 min</span></h3>
+    <p>Find each identifier on the SPDX list and open its text. A licence that is not on the list is written <code>LicenseRef-</code> and a name: read that one in full.</p>
+  </div>
+
+  <div class="step">
+    <h3>Mark each asset permitted, conditional or blocked against the stated use <span class="min">17 min</span></h3>
+    <p>Copy <code>licence_register_template.csv</code> to <code>my_licence_register.csv</code> and fill <code>licence_id</code>, <code>on_spdx_list</code>, <code>verdict</code> and <code>conditions</code>. Permitted: the planned use is allowed with routine notices. Conditional: allowed only if something is done. Blocked: the planned use is not allowed.</p>
+  </div>
+
+  <div class="step">
+    <h3>Write each condition as an action with an owner <span class="min">15 min</span></h3>
+    <p>"Give attribution" is not an action. "Ship a notice file with the creator's citation line and the licence link" is. Name the role that does it as <code>owner</code>, and a different role that checks it was done as <code>reviewer</code>.</p>
+  </div>
+
+  <div class="step">
+    <h3>Run the register linter and settle what it flags <span class="min">10 min</span></h3>
+    <pre class="code"><code>uv run tools/lint_licences.py my_licence_register.csv</code></pre>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ Stretch</h3>
+    <p>Read <code>service_terms_excerpt.md</code>. Who holds the rights in a reply the assistant drafts and an officer edits? What does clause 9 do to the classification register?</p>
+  </div>
+
+  <h2>Check yourself</h2>
+  <ol class="checks">
+    <li>Which plan in <code>use.md</code> does a clause of asset D's licence stop, and which line of the brief made the same plan?</li>
+    <li>Why is the dataset under a NonCommercial licence blocked even though Hamhim would not sell it?</li>
+    <li>What changes for asset C if Hamhim stops sharing the triage component with its partner?</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>For the trainer</summary>
+    <p>Reference register: <code>solutions/D1_3_licence_register.csv</code>; run <code>uv run solutions/D1_3_solution.py</code> (prints PASS). A permitted (Apache-2.0: in-house use and fine-tuning; keep the licence and NOTICE with the files). B blocked (CC-BY-NC-4.0: the definition of NonCommercial in the licence's section 1 is "not primarily intended for or directed towards commercial advantage or monetary compensation"; a for-profit's production model is commercial; the card also says usernames were kept, a personal data problem of its own). C conditional (CC-BY-4.0: the adapted list is shared with another company, so credit, licence link and an indication of changes). D conditional (notice, no training on outputs, human review; the user threshold is not reached).</p>
+    <p>Stretch: under the invented terms the customer holds the outputs "to the extent the law allows"; the US Copyright Office's 2025 report concludes that copyright does not extend to purely AI-generated material, so an officer's edits matter. Clause 9 is a second use of inputs and a possible transfer: that is a register question, not a licence one.</p>
+  </details>
+</article>
+<nav class="pager"><a href="D1_2_detection_reidentification.html" rel="prev">← Previous lab</a><a href="D1_4_repository_cleanup.html" rel="next">Next lab →</a></nav>
+</main>
+<footer><div class="wrap">SDAIA Academy · Data &amp; AI Foundations Track · Responsible Data and AI Practice for Builders<br><span class="muted">Course version 2027.1.0 · engine 1.0.0 · built 2026-12-09 · commit 1236eaa</span></div></footer>
+<script type="application/json" id="academy-data">{"v":1,"engine":"1.0.0","build":{"at":"2026-12-09T20:34:26Z","version":"2027.1.0","commit":"1236eaa"},"course":{"id":"fnd-aic-104","code":"FND-AIC-104","title":"Responsible Data and AI Practice for Builders","track":"foundations","lang":"en","dir":"ltr","url":"https://sdaiaacademy.github.io/fnd-aic-104/","repo":"SDAIAAcademy/fnd-aic-104","home":"../index.html"},"lab":{"id":"1.3","title":"A licence register","summary":"Judge two models and two datasets against Hamhim's stated use and write each condition as an action","minutes":60,"day":1,"unit":"Day 1","session":3,"deck":"../slides/day1.html#lab-1-3","prev":"D1_2_detection_reidentification.html","next":"D1_4_repository_cleanup.html","alt":{}},"ai":{"context":{"course":"../context/course.md","courseJs":"../context/course.js","day":null,"llms":"../llms.txt"},"tasks":[],"tools":[]},"features":{},"strings":{}}</script>
+<script src="../_engine/academy.js"></script>
+</body>
+</html>
