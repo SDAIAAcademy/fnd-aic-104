@@ -1,0 +1,69 @@
+<article class="lab" data-lab="1.2">
+  <div class="box goal">
+    <h3>Goal</h3>
+    <p>Measure what a rule-based detector finds in complaint text and what it misses, then try to put names back on a masked export using posts anyone can read. You leave with a recall table, a linkage count and a decision on what the masked text may be classified as.</p>
+  </div>
+
+  <div class="callout note"><b>AI-tutor for the regular expressions.</b> An assistant may explain a pattern you wrote. Do not paste complaint text or rows of the export into it: treat the synthetic data as if it were real.</div>
+
+  <h2>What you need</h2>
+  <ul>
+    <li><code>data/complaints.jsonl</code> (400 complaints) and <code>data/complaints_labels.csv</code> (the identifiers, names and health details planted in the first 60)</li>
+    <li><code>tools/pii_rules.py</code>: the rules you edit; <code>tools/detect_pii.py</code>: the evaluation</li>
+    <li><code>data/masked_export.csv</code> and <code>data/public_reviews.csv</code>; <code>tools/link_reviews.py</code></li>
+  </ul>
+
+  <div class="step">
+    <h3>Run the starter detector and read its recall per type <span class="min">8 min</span></h3>
+    <pre class="code"><code>uv run tools/detect_pii.py --show-misses</code></pre>
+    <p>Recall is the share of the labelled items a rule found. Read the misses: which written forms of a mobile number does the starter rule not expect?</p>
+  </div>
+
+  <div class="step">
+    <h3>Add rules for the identifier types it misses and measure again <span class="min">17 min</span></h3>
+    <p>Edit <code>tools/pii_rules.py</code>: add <code>iban</code>, <code>card</code> and <code>order</code>, and widen <code>mobile</code> and <code>national_id</code> for spaces, the international form and Arabic-Indic digits. Re-run after each rule. The synthetic numbers are short on purpose; the file says how.</p>
+    <table>
+      <tr><th>Type</th><th class="num">Recall before</th><th class="num">Recall after</th></tr>
+      <tr><td>mobile</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td>national_id</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td>iban, card, order</td><td class="fill"></td><td class="fill"></td></tr>
+    </table>
+  </div>
+
+  <div class="step">
+    <h3>List the misses no rule can catch: names and health details <span class="min">8 min</span></h3>
+    <p>Try one rule for names and one for health details. Read what they still miss and write down the three kinds of personal data your rules will never find reliably.</p>
+  </div>
+
+  <div class="step">
+    <h3>Link the masked export to the review posts <span class="min">17 min</span></h3>
+    <p>The export has no names, IDs or numbers, only a pseudonym per row. The review posts are public and signed with a first name.</p>
+    <pre class="code"><code>uv run tools/link_reviews.py
+uv run tools/link_reviews.py --keys branch,visit_date</code></pre>
+    <p>How many masked rows get exactly one name? What else does each re-identified row now reveal about that person?</p>
+  </div>
+
+  <div class="step">
+    <h3>Decide what the masked text may be classified as <span class="min">10 min</span></h3>
+    <p>Write two sentences: may the masked export be classified Public and go to the external service? Use your recall table and your linkage count as the evidence.</p>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ Stretch</h3>
+    <p>Coarsen the visit date to its month (<code>--month</code>) and count how many links survive. Is that enough to change your decision?</p>
+  </div>
+
+  <h2>Check yourself</h2>
+  <ol class="checks">
+    <li>Why does a recall of 1.00 on identifiers not make the masked text safe?</li>
+    <li>Which columns of the export did the linkage use, and which of them does triage need?</li>
+    <li>Is a pseudonymised row personal data? Which national guideline says so?</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>For the trainer</summary>
+    <p>Reference rules: <code>solutions/D1_2_pii_rules.py</code>; run <code>uv run solutions/D1_2_solution.py</code> (prints PASS). Starter recall: national_id 0.81, mobile 0.43, email 1.00, iban 0.00, card 0.00, order 0.00, name 0.00, health 0.00 (0.29 overall). Reference: every identifier type 1.00, name 0.20, health 0.72 (0.81 overall).</p>
+    <p>Linkage on branch, visit date and product: 57 rows have a matching post, 55 get exactly one name; against the generator's truth (<code>solutions/D1_2_link_truth.csv</code>) 49 are right and 6 wrong. A wrong link is its own harm: a complaint pinned on the wrong person. By month: 25 unique links, 9 right. On branch and date only: 53 unique, 37 right.</p>
+    <p>Expected decision: the masked text stays Restricted, personal and sometimes sensitive; it goes to the in-house model only, and the branch and date are not sent with it. The developer proposes the decision with the evidence; the data protection officer confirms it. Source for the last check question: SDAIA's Personal Data Destruction, Anonymization and Pseudonymisation Guideline, section on pseudonymisation.</p>
+  </details>
+</article>

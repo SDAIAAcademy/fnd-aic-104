@@ -1,0 +1,70 @@
+<article class="lab" data-lab="1.4">
+  <div class="box goal">
+    <h3>Goal</h3>
+    <p>Take over a triage repository that was built in a hurry. Find its secrets, its loose dependencies, the place where it trusts the model too much and the log that keeps complaint text; fix them in commits a reviewer can read. You leave with scan reports before and after.</p>
+  </div>
+
+  <div class="callout note"><b>AI-tutor for scan output.</b> The scanner prints four characters of each secret and a fingerprint, never the value, so its report can be shown to an assistant. Never paste the files themselves.</div>
+
+  <h2>What you need</h2>
+  <ul>
+    <li>A terminal in <code>labs/</code>, git and uv; the network once, for the dependency audit</li>
+    <li><code>kit/make_triage_repo.py</code>: builds the seeded repository in a new folder outside the course</li>
+    <li><code>tools/scan_secrets.py</code> (secrets in files and history), <code>tools/check_triage_repo.py</code> (eight checks of the fixes); the audit runs <code>pip-audit</code> through <code>uvx</code></li>
+  </ul>
+
+  <div class="step">
+    <h3>Build the seeded repository, run both scans and save the before reports <span class="min">10 min</span></h3>
+    <pre class="code"><code>uv run kit/make_triage_repo.py ../../hamhim-triage
+uv run tools/scan_secrets.py ../../hamhim-triage --report before_secrets.txt
+cd ../../hamhim-triage
+uvx pip-audit -r requirements.txt &gt; before_audit.txt
+cd -</code></pre>
+    <p>The three commits are the same for everyone. Read the reports before the code: what kind of secret, in which file, in which commit?</p>
+  </div>
+
+  <div class="step">
+    <h3>Move the two secrets out of the code into the environment and record the rotation <span class="min">12 min</span></h3>
+    <p>Read both values from the environment in <code>config.py</code>. Stop tracking <code>.env</code> (<code>git rm --cached .env</code>), ignore it, and add a <code>.env.example</code> with empty values. The secrets stay in the history: write <code>ROTATION.md</code> with each fingerprint, who replaces the secret at its source and who checks it.</p>
+  </div>
+
+  <div class="step">
+    <h3>Pin every dependency and audit again <span class="min">12 min</span></h3>
+    <p>Which requirement does the code not use? Remove it. Pin the rest with <code>==</code>, including what they pull in (<code>uv pip compile</code> writes the full list), then run the audit again.</p>
+  </div>
+
+  <div class="step">
+    <h3>Check the model's category against an allow-list and stop logging complaint text <span class="min">16 min</span></h3>
+    <p>Complaint <code>C-9001</code> carries an instruction, and the stand-in model obeys it, as language models can. Make the program accept only the seven categories and send anything else to a <code>human_review</code> queue. Log the complaint id and the category, nothing else.</p>
+  </div>
+
+  <div class="step">
+    <h3>Run the scans again, commit the fixes and save the after reports <span class="min">10 min</span></h3>
+    <pre class="code"><code>uv run tools/check_triage_repo.py ../../hamhim-triage
+uv run tools/scan_secrets.py ../../hamhim-triage --report after_secrets.txt
+cd ../../hamhim-triage
+uvx pip-audit -r requirements.txt &gt; after_audit.txt
+cd -</code></pre>
+    <p>One commit per fix, each with a message that says what changed and why.</p>
+  </div>
+
+  <div class="step stretch">
+    <h3>✱ Stretch</h3>
+    <p>Make the scanner a pre-commit hook in the triage repository and show it stopping a commit that adds a key.</p>
+  </div>
+
+  <h2>Check yourself</h2>
+  <ol class="checks">
+    <li>Why is deleting the key from <code>config.py</code> not enough?</li>
+    <li>Which advisory ids disappeared between your two audits, and why did one package disappear altogether?</li>
+    <li>What reaches the queue folder now when the model's answer is not a category?</li>
+  </ol>
+
+  <details class="instructor">
+    <summary>For the trainer</summary>
+    <p>Reference fixes: <code>solutions/D1_4_fixed/</code>; run <code>uv run solutions/D1_4_solution.py &lt;a new folder outside the course&gt;</code> (prints PASS; about 90 seconds with the network). Before: 3 secrets in tracked files (the key in <code>config.py</code> and <code>.env</code>, the password in <code>.env</code>), 3 history findings, the checker passes 2 of 8. The audit on 25 November 2026 listed PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873 and PYSEC-2026-2275 for the old <code>requests</code> pin; advisories are added over time, so check named ids, not a count. After: 0 secrets in tracked files, 3 in history recorded as rotated, 8 of 8 checks, no known vulnerabilities for the two pinned packages.</p>
+    <p>Common errors: deleting <code>.env</code> from disk instead of untracking it; rewriting history before rotating; an allow-list check placed after the file is opened; logging the reply, which quotes the complaint.</p>
+    <p>Offline the lab cannot finish: the audit and the checker's triage run both fetch packages. Tested 25 November 2026 with the network cut and an empty uv cache: the checker stops at 4 of 8. Once a machine has run the lab with the network, uv's cache lets the checker run offline; plan the audit for a moment when the network works.</p>
+    <p>On Windows use Git Bash for <code>cd -</code>, or change folders by hand. A participant who did not finish builds the repository again with the kit; nothing else depends on it.</p>
+  </details>
+</article>

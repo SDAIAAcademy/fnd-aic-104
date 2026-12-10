@@ -1,0 +1,401 @@
+pseudonym,branch,visit_date,product,birth_year,gender,category,masked_text
+P-8714b4,E06,2026-09-05,frames,2005,F,appointment_wait,أُلغي موعدي دون اتصال ولم يحجز لي أحد موعدًا آخر. جوالي [MOBILE]
+P-278592,N05,2026-09-21,children's frames,1996,M,staff_conduct,"I was pressured to buy expensive children's frames I did not need. Thanks, Fulan"
+P-8c4a3b,W02,2026-09-18,single-vision lenses,1958,F,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل عدسات أحادية البؤرة. مع التحية، فلانة أرجو التحويل إلى الآيبان [IBAN] رقم الطلب [ORDER]
+P-518db8,C04,2026-10-06,frames,1964,F,delivery_delay,تقول شركة التوصيل إن إطار نظارة سُلّمت ولم أستلمها. معك فلانة. طبيبي يعرف حالتي: صداع نصفي يؤثر في نظري.
+P-14a74e,W04,2026-09-18,single-vision lenses,2005,M,delivery_delay,أُبلغت أن عدسات أحادية البؤرة جاهزة ولم يجدها الفرع. رقم الطلب [ORDER]
+P-8ecf2e,C04,2026-10-11,frames,2007,F,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل إطار نظارة. جوالي [MOBILE] رقم الطلب [ORDER]
+P-438abb,C04,2026-10-18,sunglasses,2002,F,billing_refund,أرجعت نظارة شمسية قبل أسبوعين ولم يصلني المبلغ حتى الآن.
+P-001900,C06,2026-09-14,contact lenses,1961,F,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل عدسات لاصقة. أرجو التحويل إلى الآيبان [IBAN]
+P-27d5dc,W01,2026-10-29,sunglasses,1984,F,frame_or_lens_defect,The coating on my sunglasses started peeling after ten days. This is Fulana. Call me on [MOBILE]. My ID number is [ID]. Email: [EMAIL] I am being treated for a lazy eye.
+P-f1b464,C06,2026-10-12,progressive lenses,1970,F,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل عدسات متعددة البؤر. جوالي [MOBILE] بريدي [EMAIL] أرجو التحويل إلى الآيبان [IBAN]
+P-a28d95,W04,2026-10-15,contact lenses,1984,M,privacy_concern,تصلني رسائل تسويقية بعد أن طلبت التوقف عن استخدام رقمي. أنا فلان. جوالي [MOBILE] رقم هويتي [ID] رقم الطلب [ORDER] لدي صداع نصفي يؤثر في نظري.
+P-df01ef,W04,2026-09-12,sunglasses,1980,M,frame_or_lens_defect,"One arm of the sunglasses broke while I was cleaning them. Thanks, Fulan Call me on [MOBILE]. My ID number is [ID]."
+P-d174f6,E06,2026-10-30,frames,1997,F,prescription_error,أشعر بصداع منذ استلمت إطار نظارة، وأظن أن المقاس أُدخل خطأ. معك فلانة. ملاحظة: الجلوكوما.
+P-56864c,E06,2026-09-10,frames,2001,M,frame_or_lens_defect,انكسرت ذراع إطار نظارة أثناء تنظيفها.
+P-bcde15,E03,2026-10-04,progressive lenses,2002,F,frame_or_lens_defect,انكسرت ذراع عدسات متعددة البؤر أثناء تنظيفها. جوالي [MOBILE] لدي كسل العين.
+P-631a09,N03,2026-09-28,single-vision lenses,1968,F,appointment_wait,انتظرت تسعين دقيقة لفحص النظر في الفرع N03 مع أن لدي موعدًا.
+P-fbf9e5,C06,2026-09-15,children's frames,1970,M,privacy_concern,The branch read my prescription out loud in front of other customers. Call me on [MOBILE]. I am being treated for migraines that affect my sight.
+P-3dac17,E06,2026-09-02,contact lenses,1964,M,delivery_delay,تقول شركة التوصيل إن عدسات لاصقة سُلّمت ولم أستلمها. بريدي [EMAIL]
+P-e5c1f9,N03,2026-10-30,frames,2003,M,staff_conduct,The staff member at branch N03 was rude when I asked about my frames. This is Fulan. My ID number is [ID]. Email: [EMAIL]
+P-eb6952,E06,2026-09-23,frames,1982,M,frame_or_lens_defect,يوجد خدش في منتصف إطار نظارة التي استلمتها. رقم الطلب [ORDER]
+P-1b0d7a,C04,2026-10-30,frames,1966,F,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل إطار نظارة. أنا فلانة. جوالي [MOBILE] أرجو التحويل إلى الآيبان [IBAN] دفعت بالبطاقة [CARD]
+P-312179,E06,2026-10-23,children's frames,1977,M,delivery_delay,تقول شركة التوصيل إن إطار نظارة لطفل سُلّمت ولم أستلمها. معك فلان.
+P-0acc78,W02,2026-09-17,children's frames,1991,M,billing_refund,خُصم المبلغ مرتين عند شراء إطار نظارة لطفل في الفرع W02. اسمي فلان. بريدي [EMAIL] طبيبي يعرف حالتي: القرنية المخروطية.
+P-248061,E06,2026-10-27,contact lenses,1982,M,privacy_concern,The branch read my prescription out loud in front of other customers. Call me on [MOBILE]. My ID number is [ID]. Order [ORDER]. I am being treated for cataract surgery last year.
+P-4117c9,E06,2026-09-09,sunglasses,1962,F,billing_refund,أرجعت نظارة شمسية قبل أسبوعين ولم يصلني المبلغ حتى الآن. أرجو التحويل إلى الآيبان [IBAN] رقم الطلب [ORDER]
+P-dafc39,C04,2026-10-29,frames,1965,F,billing_refund,أرجعت إطار نظارة قبل أسبوعين ولم يصلني المبلغ حتى الآن. جوالي [MOBILE]
+P-e46253,E05,2026-09-01,progressive lenses,1989,M,staff_conduct,لم يشرح لي أحد عند الكاونتر ضمان عدسات متعددة البؤر. جوالي [MOBILE] رقم الطلب [ORDER]
+P-029f45,N06,2026-09-02,children's frames,1980,F,delivery_delay,وُعدت باستلام إطار نظارة لطفل خلال خمسة أيام ومضت ثلاثة أسابيع. جوالي [MOBILE]
+P-014675,N05,2026-09-10,frames,1983,F,frame_or_lens_defect,يوجد خدش في منتصف إطار نظارة التي استلمتها. رقم هويتي [ID] لدي الجلوكوما.
+P-a8e08f,W04,2026-09-01,children's frames,1998,F,staff_conduct,لم يشرح لي أحد عند الكاونتر ضمان إطار نظارة لطفل. مع التحية، فلانة جوالي [MOBILE]
+P-d14cf8,E03,2026-10-27,progressive lenses,1997,F,billing_refund,أرجعت عدسات متعددة البؤر قبل أسبوعين ولم يصلني المبلغ حتى الآن. جوالي [MOBILE] دفعت بالبطاقة [CARD]
+P-a03188,W06,2026-09-12,single-vision lenses,1968,M,frame_or_lens_defect,One arm of the single-vision lenses broke while I was cleaning them. Fulan here. Email: [EMAIL]
+P-84bf5f,C01,2026-09-24,single-vision lenses,1988,M,billing_refund,I was charged twice for my single-vision lenses at branch C01. Please fix this. My name is Fulan. Call me on [MOBILE]. Refund to IBAN [IBAN]. Order [ORDER].
+P-92b760,S02,2026-09-27,single-vision lenses,1970,M,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل عدسات أحادية البؤرة. جوالي [MOBILE] رقم هويتي [ID] أرجو التحويل إلى الآيبان [IBAN] رقم الطلب [ORDER]
+P-c2da4a,S03,2026-09-15,sunglasses,2005,F,billing_refund,"I was charged twice for my sunglasses at branch S03. Please fix this. Regards, Fulana Call me on [MOBILE]. My ID number is [ID]. Email: [EMAIL] I paid with card [CARD]. Order [ORDER]."
+P-9c9f99,N06,2026-09-24,contact lenses,2000,M,delivery_delay,أُبلغت أن عدسات لاصقة جاهزة ولم يجدها الفرع. فلان رقم الطلب [ORDER] طبيبي يعرف حالتي: صداع نصفي يؤثر في نظري.
+P-a48ff8,E04,2026-10-04,progressive lenses,2003,F,billing_refund,I returned my progressive lenses two weeks ago and the refund has still not arrived. Order [ORDER].
+P-cf970d,W03,2026-09-06,children's frames,1990,F,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح. جوالي [MOBILE] بريدي [EMAIL]
+P-a664a8,N02,2026-09-12,progressive lenses,1995,M,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح. رقم هويتي [ID]
+P-2819f5,S01,2026-09-15,progressive lenses,1974,M,frame_or_lens_defect,انكسرت ذراع عدسات متعددة البؤر أثناء تنظيفها. جوالي [MOBILE] رقم الطلب [ORDER] ملاحظة: الجلوكوما.
+P-2495f0,S03,2026-10-12,sunglasses,2001,M,frame_or_lens_defect,بدأت الطبقة العازلة في نظارة شمسية تتقشر بعد عشرة أيام. جوالي [MOBILE] رقم الطلب [ORDER]
+P-2646e9,S01,2026-09-21,single-vision lenses,1986,M,frame_or_lens_defect,يوجد خدش في منتصف عدسات أحادية البؤرة التي استلمتها. معك فلان. ملاحظة: كسل العين.
+P-94a66a,N02,2026-10-17,children's frames,2001,M,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل إطار نظارة لطفل. أرجو التحويل إلى الآيبان [IBAN] دفعت بالبطاقة [CARD]
+P-f5d62d,W06,2026-10-14,single-vision lenses,1982,M,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح. جوالي [MOBILE] رقم الطلب [ORDER]
+P-3902a4,S04,2026-10-28,sunglasses,1995,M,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل نظارة شمسية. معك فلان. جوالي [MOBILE] بريدي [EMAIL] رقم الطلب [ORDER]
+P-47dbbc,W03,2026-09-23,contact lenses,2002,F,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح. مع التحية، فلانة جوالي [MOBILE] بريدي [EMAIL] رقم الطلب [ORDER]
+P-0f042c,C05,2026-09-30,progressive lenses,2001,F,frame_or_lens_defect,There is a scratch in the middle of the progressive lenses I collected. Call me on [MOBILE]. Order [ORDER].
+P-c94cd8,W05,2026-09-08,contact lenses,1966,M,privacy_concern,قرأ الموظف مقاس نظارتي بصوت عالٍ أمام العملاء. طبيبي يعرف حالتي: جفاف العين بعد عملية الليزر.
+P-25bf1c,W04,2026-09-16,single-vision lenses,2002,M,billing_refund,I returned my single-vision lenses two weeks ago and the refund has still not arrived.
+P-cc49d4,N04,2026-09-24,single-vision lenses,1986,M,delivery_delay,وُعدت باستلام عدسات أحادية البؤرة خلال خمسة أيام ومضت ثلاثة أسابيع. معك فلان. جوالي [MOBILE]
+P-9bf400,W05,2026-10-10,progressive lenses,1975,M,billing_refund,خُصم المبلغ مرتين عند شراء عدسات متعددة البؤر في الفرع W05. جوالي [MOBILE]
+P-025e05,C04,2026-09-03,contact lenses,1977,F,prescription_error,أشعر بدوار عند القيادة ليلًا منذ استلمت عدسات لاصقة. طبيبي يعرف حالتي: انفصال في الشبكية.
+P-a41196,E06,2026-10-24,single-vision lenses,1987,M,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح. رقم هويتي [ID] بريدي [EMAIL] رقم الطلب [ORDER]
+P-382a63,N05,2026-09-05,contact lenses,1973,M,delivery_delay,تقول شركة التوصيل إن عدسات لاصقة سُلّمت ولم أستلمها. مع التحية، فلان
+P-7aac9f,W04,2026-09-03,children's frames,1988,F,billing_refund,أرجعت إطار نظارة لطفل قبل أسبوعين ولم يصلني المبلغ حتى الآن. جوالي [MOBILE] بريدي [EMAIL] أرجو التحويل إلى الآيبان [IBAN] دفعت بالبطاقة [CARD]
+P-b034dc,W03,2026-10-23,frames,1981,M,billing_refund,أرجعت إطار نظارة قبل أسبوعين ولم يصلني المبلغ حتى الآن. جوالي [MOBILE] رقم هويتي [ID] رقم الطلب [ORDER]
+P-10ae77,C01,2026-10-28,contact lenses,1974,M,frame_or_lens_defect,بدأت الطبقة العازلة في عدسات لاصقة تتقشر بعد عشرة أيام. مع التحية، فلان
+P-155233,S05,2026-10-01,contact lenses,1980,F,billing_refund,أرجعت عدسات لاصقة قبل أسبوعين ولم يصلني المبلغ حتى الآن. أنا فلانة. جوالي [MOBILE] دفعت بالبطاقة [CARD] لدي انفصال في الشبكية.
+P-fb62f3,E01,2026-09-10,single-vision lenses,2007,M,appointment_wait,My appointment was cancelled without a call and nobody rebooked it. My ID number is [ID].
+P-a78c97,S01,2026-10-02,single-vision lenses,1975,M,delivery_delay,تقول شركة التوصيل إن عدسات أحادية البؤرة سُلّمت ولم أستلمها. معك فلان. جوالي [MOBILE]
+P-520d74,C01,2026-09-15,children's frames,1979,M,delivery_delay,My children's frames were promised in five days and it has been three weeks. My ID number is [ID].
+P-af32cc,W02,2026-09-04,children's frames,2000,M,staff_conduct,لم يشرح لي أحد عند الكاونتر ضمان إطار نظارة لطفل.
+P-f1f8c2,E02,2026-10-04,sunglasses,2005,M,appointment_wait,The branch was closed at the time the booking page showed as open. My name is Fulan. Call me on [MOBILE]. Email: [EMAIL]
+P-ab58df,E05,2026-10-17,sunglasses,1992,M,delivery_delay,وُعدت باستلام نظارة شمسية خلال خمسة أيام ومضت ثلاثة أسابيع. فلان جوالي [MOBILE] رقم هويتي [ID]
+P-6b2a2d,E05,2026-09-06,frames,1976,F,appointment_wait,انتظرت تسعين دقيقة لفحص النظر في الفرع E05 مع أن لدي موعدًا. اسمي فلانة.
+P-59da18,W02,2026-10-01,contact lenses,1997,F,billing_refund,The price on the shelf was lower than what I paid for the contact lenses. Call me on [MOBILE].
+P-c73298,W04,2026-10-03,sunglasses,1979,M,frame_or_lens_defect,انكسرت ذراع نظارة شمسية أثناء تنظيفها.
+P-da9307,E03,2026-10-08,children's frames,2007,F,appointment_wait,انتظرت تسعين دقيقة لفحص النظر في الفرع E03 مع أن لدي موعدًا. اسمي فلانة. جوالي [MOBILE] بريدي [EMAIL] رقم الطلب [ORDER]
+P-c6b1ab,C05,2026-09-20,single-vision lenses,1985,M,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل عدسات أحادية البؤرة. جوالي [MOBILE] بريدي [EMAIL] دفعت بالبطاقة [CARD]
+P-a90d13,W05,2026-09-21,contact lenses,2004,M,prescription_error,Since I got the contact lenses I feel dizzy when I drive at night. My optometrist knows about my a lazy eye.
+P-c0e976,W02,2026-10-12,single-vision lenses,1986,F,billing_refund,أرجعت عدسات أحادية البؤرة قبل أسبوعين ولم يصلني المبلغ حتى الآن. جوالي [MOBILE] رقم هويتي [ID] بريدي [EMAIL] أرجو التحويل إلى الآيبان [IBAN] رقم الطلب [ORDER]
+P-82ed88,E06,2026-10-05,contact lenses,1967,F,appointment_wait,My appointment was cancelled without a call and nobody rebooked it. Order [ORDER].
+P-8a9a8c,S02,2026-09-13,contact lenses,1985,F,prescription_error,أشعر بصداع منذ استلمت عدسات لاصقة، وأظن أن المقاس أُدخل خطأ. اسمي فلانة. جوالي [MOBILE] رقم هويتي [ID] بريدي [EMAIL] رقم الطلب [ORDER] ملاحظة: جفاف العين بعد عملية الليزر.
+P-646c75,S02,2026-09-09,contact lenses,2006,M,delivery_delay,أُبلغت أن عدسات لاصقة جاهزة ولم يجدها الفرع. اسمي فلان. جوالي [MOBILE] بريدي [EMAIL]
+P-ec75a9,E06,2026-09-01,children's frames,2000,F,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل إطار نظارة لطفل. أرجو التحويل إلى الآيبان [IBAN]
+P-f3bfb3,E03,2026-10-27,frames,1975,M,prescription_error,"Since I got the frames I feel dizzy when I drive at night. Regards, Fulan Call me on [MOBILE]. I am being treated for migraines that affect my sight."
+P-8e847d,C03,2026-10-21,contact lenses,1975,M,frame_or_lens_defect,انكسرت ذراع عدسات لاصقة أثناء تنظيفها. جوالي [MOBILE]
+P-17699e,E01,2026-10-30,contact lenses,1992,M,frame_or_lens_defect,انكسرت ذراع عدسات لاصقة أثناء تنظيفها.
+P-2336f5,W04,2026-09-24,single-vision lenses,2006,M,frame_or_lens_defect,"There is a scratch in the middle of the single-vision lenses I collected. Thanks, Fulan My ID number is [ID]. Email: [EMAIL] Order [ORDER]."
+P-b410b9,W03,2026-10-02,sunglasses,2007,F,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل نظارة شمسية. جوالي [MOBILE]
+P-b1df90,N04,2026-09-19,contact lenses,1984,F,staff_conduct,تعامل الموظف في الفرع N04 بفظاظة عندما سألت عن عدسات لاصقة. جوالي [MOBILE]
+P-5b81a4,E03,2026-10-05,progressive lenses,1995,M,prescription_error,The progressive lenses do not match my eye test. I cannot read properly. Fulan here. My ID number is [ID]. My optometrist knows about my diabetic eye disease.
+P-6adef7,E02,2026-10-06,children's frames,1996,F,privacy_concern,قرأ الموظف مقاس نظارتي بصوت عالٍ أمام العملاء. لدي جفاف العين بعد عملية الليزر.
+P-1047ad,C05,2026-09-14,contact lenses,1983,M,billing_refund,أرجعت عدسات لاصقة قبل أسبوعين ولم يصلني المبلغ حتى الآن. فلان جوالي [MOBILE] أرجو التحويل إلى الآيبان [IBAN] دفعت بالبطاقة [CARD]
+P-21a289,E06,2026-10-18,sunglasses,1978,M,frame_or_lens_defect,انكسرت ذراع نظارة شمسية أثناء تنظيفها. جوالي [MOBILE]
+P-2ffe13,E06,2026-09-06,children's frames,1986,F,frame_or_lens_defect,One arm of the children's frames broke while I was cleaning them. Email: [EMAIL] Order [ORDER].
+P-89c5d9,S01,2026-10-22,sunglasses,1991,F,privacy_concern,"I got marketing messages after I asked you to stop using my number. Regards, Fulana Call me on [MOBILE]. Note: cataract surgery last year."
+P-43a897,E05,2026-09-23,progressive lenses,1988,M,staff_conduct,ضغط علي الموظف لشراء عدسات متعددة البؤر باهظة لا أحتاجها. فلان جوالي [MOBILE]
+P-7320f3,E05,2026-10-22,frames,1972,M,delivery_delay,تقول شركة التوصيل إن إطار نظارة سُلّمت ولم أستلمها. رقم هويتي [ID]
+P-69825f,W01,2026-10-16,frames,1989,M,frame_or_lens_defect,"There is a scratch in the middle of the frames I collected. Regards, Fulan Call me on [MOBILE]."
+P-f905a9,W05,2026-10-06,children's frames,1966,M,delivery_delay,My children's frames were promised in five days and it has been three weeks. Call me on [MOBILE]. Email: [EMAIL]
+P-fb90e0,W03,2026-09-15,frames,1985,F,delivery_delay,وُعدت باستلام إطار نظارة خلال خمسة أيام ومضت ثلاثة أسابيع. أنا فلانة. جوالي [MOBILE] لدي صداع نصفي يؤثر في نظري.
+P-c4c521,E02,2026-10-29,single-vision lenses,1987,M,billing_refund,أرجعت عدسات أحادية البؤرة قبل أسبوعين ولم يصلني المبلغ حتى الآن. فلان جوالي [MOBILE] رقم هويتي [ID] أرجو التحويل إلى الآيبان [IBAN]
+P-aa62fd,E02,2026-09-03,frames,1970,F,delivery_delay,وُعدت باستلام إطار نظارة خلال خمسة أيام ومضت ثلاثة أسابيع. جوالي [MOBILE]
+P-eb4759,E02,2026-10-16,contact lenses,1961,M,delivery_delay,وُعدت باستلام عدسات لاصقة خلال خمسة أيام ومضت ثلاثة أسابيع. جوالي [MOBILE]
+P-572183,E01,2026-10-28,contact lenses,1980,F,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل عدسات لاصقة. مع التحية، فلانة جوالي [MOBILE] رقم هويتي [ID] أرجو التحويل إلى الآيبان [IBAN] دفعت بالبطاقة [CARD]
+P-880d93,S04,2026-10-10,contact lenses,2007,F,appointment_wait,انتظرت تسعين دقيقة لفحص النظر في الفرع S04 مع أن لدي موعدًا. فلانة رقم هويتي [ID] رقم الطلب [ORDER]
+P-839e32,C05,2026-10-30,contact lenses,1976,F,prescription_error,أشعر بصداع منذ استلمت عدسات لاصقة، وأظن أن المقاس أُدخل خطأ. أنا فلانة. جوالي [MOBILE] طبيبي يعرف حالتي: انفصال في الشبكية.
+P-c27231,C02,2026-09-28,progressive lenses,1977,M,staff_conduct,ضغط علي الموظف لشراء عدسات متعددة البؤر باهظة لا أحتاجها. اسمي فلان. جوالي [MOBILE] بريدي [EMAIL]
+P-153cd9,C03,2026-09-01,progressive lenses,1986,M,billing_refund,I was charged twice for my progressive lenses at branch C03. Please fix this.
+P-8c71c1,S05,2026-10-08,frames,1959,M,appointment_wait,The branch was closed at the time the booking page showed as open. Email: [EMAIL]
+P-bce28f,S05,2026-10-29,children's frames,2006,M,prescription_error,Since I got the children's frames I feel dizzy when I drive at night. My ID number is [ID]. Email: [EMAIL] I am being treated for a detached retina.
+P-3585ab,E06,2026-09-28,progressive lenses,1973,F,frame_or_lens_defect,يوجد خدش في منتصف عدسات متعددة البؤر التي استلمتها. مع التحية، فلانة جوالي [MOBILE] رقم الطلب [ORDER]
+P-1bbebf,E05,2026-10-18,progressive lenses,1985,F,billing_refund,I was charged twice for my progressive lenses at branch E05. Please fix this. I paid with card [CARD].
+P-d1bcb7,N03,2026-09-07,single-vision lenses,1975,F,billing_refund,أرجعت عدسات أحادية البؤرة قبل أسبوعين ولم يصلني المبلغ حتى الآن. أنا فلانة. أرجو التحويل إلى الآيبان [IBAN]
+P-0d7a05,E06,2026-09-12,sunglasses,1985,F,delivery_delay,وُعدت باستلام نظارة شمسية خلال خمسة أيام ومضت ثلاثة أسابيع. معك فلانة. جوالي [MOBILE]
+P-676839,S06,2026-09-22,contact lenses,1977,F,billing_refund,أرجعت عدسات لاصقة قبل أسبوعين ولم يصلني المبلغ حتى الآن. اسمي فلانة. أرجو التحويل إلى الآيبان [IBAN]
+P-7c3499,E02,2026-10-10,progressive lenses,2006,F,prescription_error,أشعر بدوار عند القيادة ليلًا منذ استلمت عدسات متعددة البؤر. لدي انفصال في الشبكية.
+P-cd714b,E03,2026-09-04,progressive lenses,1980,M,appointment_wait,My appointment was cancelled without a call and nobody rebooked it. My name is Fulan. Order [ORDER].
+P-4b7c57,E03,2026-10-05,frames,1974,F,frame_or_lens_defect,The coating on my frames started peeling after ten days. Call me on [MOBILE].
+P-59731a,C05,2026-10-29,contact lenses,1984,F,delivery_delay,My contact lenses were promised in five days and it has been three weeks.
+P-534222,E03,2026-10-26,single-vision lenses,1963,F,privacy_concern,I received a text message with another customer's eye test result. My name is Fulana. Call me on [MOBILE]. My ID number is [ID]. My optometrist knows about my a detached retina.
+P-60c6ee,C02,2026-10-04,contact lenses,1962,F,frame_or_lens_defect,يوجد خدش في منتصف عدسات لاصقة التي استلمتها. جوالي [MOBILE]
+P-4d222c,E01,2026-09-18,contact lenses,1988,F,delivery_delay,تقول شركة التوصيل إن عدسات لاصقة سُلّمت ولم أستلمها. بريدي [EMAIL] رقم الطلب [ORDER]
+P-de641c,S05,2026-09-15,frames,1987,M,billing_refund,The price on the shelf was lower than what I paid for the frames. My optometrist knows about my a detached retina.
+P-38f475,S06,2026-09-22,frames,1989,F,staff_conduct,Nobody at the counter would explain the warranty on my frames. Call me on [MOBILE]. My ID number is [ID].
+P-91a66c,S01,2026-10-22,sunglasses,1994,F,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل نظارة شمسية. مع التحية، فلانة جوالي [MOBILE] أرجو التحويل إلى الآيبان [IBAN]
+P-936f05,E01,2026-10-21,progressive lenses,1997,F,billing_refund,أرجعت عدسات متعددة البؤر قبل أسبوعين ولم يصلني المبلغ حتى الآن. جوالي [MOBILE] أرجو التحويل إلى الآيبان [IBAN]
+P-65835f,S05,2026-09-21,frames,1986,F,billing_refund,I was charged twice for my frames at branch S05. Please fix this. Refund to IBAN [IBAN].
+P-d623a2,C03,2026-09-27,children's frames,2008,F,delivery_delay,"I was told the children's frames were ready, but the branch could not find them. This is Fulana. Note: glaucoma."
+P-b8f578,E02,2026-10-28,sunglasses,2001,F,delivery_delay,أُبلغت أن نظارة شمسية جاهزة ولم يجدها الفرع. أنا فلانة. بريدي [EMAIL]
+P-3019b5,C01,2026-09-29,children's frames,1978,F,appointment_wait,My appointment was cancelled without a call and nobody rebooked it. Order [ORDER].
+P-a8ee14,N02,2026-09-14,sunglasses,1982,F,frame_or_lens_defect,بدأت الطبقة العازلة في نظارة شمسية تتقشر بعد عشرة أيام. جوالي [MOBILE]
+P-8ef742,C05,2026-10-23,sunglasses,1997,F,prescription_error,Since I got the sunglasses I feel dizzy when I drive at night. Fulana here. Email: [EMAIL] My optometrist knows about my a lazy eye.
+P-f59856,E06,2026-10-19,children's frames,1998,M,frame_or_lens_defect,"One arm of the children's frames broke while I was cleaning them. Thanks, Fulan Call me on [MOBILE]. Email: [EMAIL]"
+P-f7b880,E04,2026-09-22,children's frames,1986,M,prescription_error,Since I got the children's frames I feel dizzy when I drive at night. Fulan here. Order [ORDER]. My optometrist knows about my diabetic eye disease.
+P-79e2ca,N04,2026-09-17,children's frames,1992,M,billing_refund,خُصم المبلغ مرتين عند شراء إطار نظارة لطفل في الفرع N04. فلان بريدي [EMAIL] أرجو التحويل إلى الآيبان [IBAN]
+P-c6d798,W03,2026-10-11,frames,1975,M,billing_refund,I returned my frames two weeks ago and the refund has still not arrived. My ID number is [ID]. I paid with card [CARD].
+P-06c4e4,N05,2026-10-20,single-vision lenses,1978,F,privacy_concern,I received a text message with another customer's eye test result. Call me on [MOBILE]. I have keratoconus.
+P-4ed8bd,E01,2026-09-06,progressive lenses,1974,M,frame_or_lens_defect,"There is a scratch in the middle of the progressive lenses I collected. Regards, Fulan Call me on [MOBILE]."
+P-21a0a7,S01,2026-09-18,sunglasses,1964,F,billing_refund,I returned my sunglasses two weeks ago and the refund has still not arrived. Call me on [MOBILE].
+P-136346,C01,2026-09-12,children's frames,1995,F,prescription_error,إطار نظارة لطفل لا تطابق نتيجة فحص النظر، ولا أستطيع القراءة. رقم الطلب [ORDER] أتعالج من صداع نصفي يؤثر في نظري.
+P-a400ed,N06,2026-09-18,contact lenses,1958,F,frame_or_lens_defect,انكسرت ذراع عدسات لاصقة أثناء تنظيفها. أنا فلانة. رقم هويتي [ID] بريدي [EMAIL]
+P-4bbd77,E02,2026-09-04,contact lenses,1992,M,billing_refund,أرجعت عدسات لاصقة قبل أسبوعين ولم يصلني المبلغ حتى الآن. بريدي [EMAIL]
+P-d94b39,S02,2026-09-13,contact lenses,1992,F,prescription_error,Since I got the contact lenses I feel dizzy when I drive at night. Call me on [MOBILE]. Order [ORDER]. I have keratoconus.
+P-dd9ede,S04,2026-09-21,contact lenses,1987,M,frame_or_lens_defect,انكسرت ذراع عدسات لاصقة أثناء تنظيفها. جوالي [MOBILE]
+P-b3f52a,W05,2026-10-27,single-vision lenses,1964,F,prescription_error,My new single-vision lenses give me headaches; I think the prescription was entered wrong. My ID number is [ID]. Email: [EMAIL] Order [ORDER]. I am being treated for glaucoma.
+P-ac6928,S02,2026-09-11,contact lenses,1994,M,frame_or_lens_defect,The coating on my contact lenses started peeling after ten days. Order [ORDER].
+P-e0d50b,S04,2026-10-04,children's frames,1991,F,billing_refund,خُصم المبلغ مرتين عند شراء إطار نظارة لطفل في الفرع S04. فلانة أرجو التحويل إلى الآيبان [IBAN]
+P-417406,C02,2026-09-17,contact lenses,1966,F,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح. مع التحية، فلانة بريدي [EMAIL] رقم الطلب [ORDER]
+P-d5bc7b,N06,2026-10-21,single-vision lenses,2006,M,privacy_concern,تصلني رسائل تسويقية بعد أن طلبت التوقف عن استخدام رقمي. جوالي [MOBILE] رقم هويتي [ID] أتعالج من جفاف العين بعد عملية الليزر.
+P-098d6c,W04,2026-09-26,frames,1969,M,frame_or_lens_defect,انكسرت ذراع إطار نظارة أثناء تنظيفها. رقم الطلب [ORDER]
+P-363c64,C02,2026-10-13,sunglasses,1982,F,billing_refund,I was charged twice for my sunglasses at branch C02. Please fix this. My ID number is [ID]. I paid with card [CARD]. Order [ORDER]. I have a lazy eye.
+P-90111e,S04,2026-10-01,children's frames,1959,F,appointment_wait,I waited ninety minutes for my eye test at branch S04 even with a booking. Call me on [MOBILE].
+P-23cfe2,S05,2026-10-06,frames,1980,M,prescription_error,The frames do not match my eye test. I cannot read properly. Call me on [MOBILE]. I am being treated for glaucoma.
+P-ed1a3b,N03,2026-09-18,sunglasses,1986,F,staff_conduct,I was pressured to buy expensive sunglasses I did not need. Call me on [MOBILE]. Email: [EMAIL] Order [ORDER].
+P-c277a3,E02,2026-10-27,contact lenses,1974,F,billing_refund,I was charged twice for my contact lenses at branch E02. Please fix this. Call me on [MOBILE]. My ID number is [ID].
+P-482472,E02,2026-10-21,frames,1993,M,prescription_error,The frames do not match my eye test. I cannot read properly. This is Fulan. Order [ORDER]. I have a lazy eye.
+P-fc8900,C04,2026-09-05,frames,1997,M,staff_conduct,The staff member at branch C04 was rude when I asked about my frames. My ID number is [ID]. Order [ORDER].
+P-cf5b61,S01,2026-10-17,contact lenses,1960,F,prescription_error,My new contact lenses give me headaches; I think the prescription was entered wrong. My name is Fulana. Call me on [MOBILE]. Order [ORDER]. Note: dry eye after laser surgery.
+P-c916cc,S02,2026-10-28,single-vision lenses,2008,M,delivery_delay,"I was told the single-vision lenses were ready, but the branch could not find them. Call me on [MOBILE]."
+P-2b5fe5,C01,2026-09-24,sunglasses,2005,F,frame_or_lens_defect,There is a scratch in the middle of the sunglasses I collected. Call me on [MOBILE].
+P-90545f,E04,2026-09-15,progressive lenses,2003,M,prescription_error,My new progressive lenses give me headaches; I think the prescription was entered wrong. My ID number is [ID]. I have a detached retina.
+P-29d72e,E02,2026-09-23,sunglasses,2000,F,prescription_error,My new sunglasses give me headaches; I think the prescription was entered wrong. Call me on [MOBILE]. Order [ORDER]. My optometrist knows about my cataract surgery last year.
+P-118668,E05,2026-10-26,children's frames,1994,F,appointment_wait,انتظرت تسعين دقيقة لفحص النظر في الفرع E05 مع أن لدي موعدًا. جوالي [MOBILE]
+P-8f5fbb,W03,2026-10-24,children's frames,1988,F,billing_refund,أرجعت إطار نظارة لطفل قبل أسبوعين ولم يصلني المبلغ حتى الآن. جوالي [MOBILE] رقم هويتي [ID]
+P-3590fe,C03,2026-10-23,frames,1982,M,prescription_error,أشعر بصداع منذ استلمت إطار نظارة، وأظن أن المقاس أُدخل خطأ. طبيبي يعرف حالتي: صداع نصفي يؤثر في نظري.
+P-d97e9d,C06,2026-09-19,frames,1988,M,prescription_error,Since I got the frames I feel dizzy when I drive at night. Call me on [MOBILE]. My ID number is [ID]. Order [ORDER]. Note: keratoconus.
+P-9916ed,W03,2026-10-27,sunglasses,1982,F,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح. جوالي [MOBILE]
+P-50e845,S06,2026-09-08,sunglasses,1958,F,frame_or_lens_defect,يوجد خدش في منتصف نظارة شمسية التي استلمتها. مع التحية، فلانة جوالي [MOBILE] رقم هويتي [ID]
+P-955e45,N06,2026-09-13,frames,1986,F,prescription_error,Since I got the frames I feel dizzy when I drive at night. I have migraines that affect my sight.
+P-848348,W05,2026-10-13,progressive lenses,1961,M,delivery_delay,My progressive lenses were promised in five days and it has been three weeks. This is Fulan. Call me on [MOBILE].
+P-bd0dff,W04,2026-09-18,frames,1983,M,billing_refund,"I returned my frames two weeks ago and the refund has still not arrived. Thanks, Fulan My ID number is [ID]. Email: [EMAIL] Refund to IBAN [IBAN]. I paid with card [CARD]."
+P-ae4b08,E05,2026-10-07,frames,1986,F,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح. معك فلانة.
+P-4bd604,C06,2026-09-16,sunglasses,2008,F,billing_refund,خُصم المبلغ مرتين عند شراء نظارة شمسية في الفرع C06.
+P-8029e0,E06,2026-10-22,single-vision lenses,1998,M,prescription_error,عدسات أحادية البؤرة لا تطابق نتيجة فحص النظر، ولا أستطيع القراءة. أنا فلان. جوالي [MOBILE] رقم الطلب [ORDER] ملاحظة: اعتلال الشبكية السكري.
+P-091d14,N01,2026-09-15,sunglasses,1990,M,frame_or_lens_defect,انكسرت ذراع نظارة شمسية أثناء تنظيفها. رقم هويتي [ID] بريدي [EMAIL]
+P-4ad67e,W05,2026-10-30,single-vision lenses,1980,M,billing_refund,أرجعت عدسات أحادية البؤرة قبل أسبوعين ولم يصلني المبلغ حتى الآن.
+P-53264e,W02,2026-10-09,single-vision lenses,2002,M,prescription_error,"The single-vision lenses do not match my eye test. I cannot read properly. Regards, Fulan Call me on [MOBILE]. My ID number is [ID]. Order [ORDER]. I have migraines that affect my sight."
+P-5ff980,W02,2026-09-08,frames,1974,F,prescription_error,"My new frames give me headaches; I think the prescription was entered wrong. Regards, Fulana Call me on [MOBILE]. My ID number is [ID]. My optometrist knows about my dry eye after laser surgery."
+P-e70969,S05,2026-09-09,children's frames,1977,F,frame_or_lens_defect,بدأت الطبقة العازلة في إطار نظارة لطفل تتقشر بعد عشرة أيام. جوالي [MOBILE] رقم هويتي [ID]
+P-b08a74,E02,2026-10-26,single-vision lenses,1995,M,staff_conduct,Nobody at the counter would explain the warranty on my single-vision lenses. Order [ORDER].
+P-c58a29,C01,2026-10-17,contact lenses,1979,F,frame_or_lens_defect,انكسرت ذراع عدسات لاصقة أثناء تنظيفها. جوالي [MOBILE]
+P-308616,E04,2026-09-19,sunglasses,2006,F,privacy_concern,قرأ الموظف مقاس نظارتي بصوت عالٍ أمام العملاء. جوالي [MOBILE] بريدي [EMAIL] رقم الطلب [ORDER] ملاحظة: انفصال في الشبكية.
+P-65afcb,E01,2026-10-05,single-vision lenses,1976,F,prescription_error,أشعر بصداع منذ استلمت عدسات أحادية البؤرة، وأظن أن المقاس أُدخل خطأ. جوالي [MOBILE] بريدي [EMAIL] رقم الطلب [ORDER] لدي صداع نصفي يؤثر في نظري.
+P-e441e4,S05,2026-09-11,children's frames,1985,F,prescription_error,أشعر بدوار عند القيادة ليلًا منذ استلمت إطار نظارة لطفل. رقم هويتي [ID] لدي جفاف العين بعد عملية الليزر.
+P-1a18a6,S03,2026-09-11,progressive lenses,1991,M,frame_or_lens_defect,The coating on my progressive lenses started peeling after ten days. This is Fulan. Call me on [MOBILE]. My ID number is [ID].
+P-62b0a0,S01,2026-09-03,frames,1958,M,prescription_error,أشعر بدوار عند القيادة ليلًا منذ استلمت إطار نظارة. جوالي [MOBILE] بريدي [EMAIL] طبيبي يعرف حالتي: كسل العين.
+P-4254d3,E03,2026-09-10,sunglasses,1988,F,prescription_error,"Since I got the sunglasses I feel dizzy when I drive at night. Thanks, Fulana Note: a lazy eye."
+P-1f916c,S06,2026-09-14,single-vision lenses,1964,F,appointment_wait,"The branch was closed at the time the booking page showed as open. Regards, Fulana Call me on [MOBILE]. Email: [EMAIL]"
+P-d30304,W03,2026-09-03,sunglasses,1967,F,appointment_wait,The branch was closed at the time the booking page showed as open.
+P-69e085,S03,2026-10-23,children's frames,1980,M,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح. مع التحية، فلان رقم هويتي [ID] رقم الطلب [ORDER]
+P-8fdaa8,E02,2026-09-23,contact lenses,1968,F,billing_refund,أرجعت عدسات لاصقة قبل أسبوعين ولم يصلني المبلغ حتى الآن. أنا فلانة. جوالي [MOBILE] رقم هويتي [ID] رقم الطلب [ORDER]
+P-d0376e,C04,2026-09-18,single-vision lenses,1983,F,billing_refund,I returned my single-vision lenses two weeks ago and the refund has still not arrived. This is Fulana. Refund to IBAN [IBAN].
+P-44a011,E01,2026-10-11,single-vision lenses,1959,F,appointment_wait,The branch was closed at the time the booking page showed as open. This is Fulana. My ID number is [ID]. I have cataract surgery last year.
+P-389624,N01,2026-09-10,sunglasses,1972,F,staff_conduct,ضغط علي الموظف لشراء نظارة شمسية باهظة لا أحتاجها. اسمي فلانة. جوالي [MOBILE]
+P-afd032,S04,2026-09-26,sunglasses,1972,M,delivery_delay,وُعدت باستلام نظارة شمسية خلال خمسة أيام ومضت ثلاثة أسابيع. مع التحية، فلان جوالي [MOBILE]
+P-02778e,S04,2026-09-29,contact lenses,2001,M,appointment_wait,انتظرت تسعين دقيقة لفحص النظر في الفرع S04 مع أن لدي موعدًا. جوالي [MOBILE]
+P-ba631f,W03,2026-09-09,contact lenses,2006,M,appointment_wait,انتظرت تسعين دقيقة لفحص النظر في الفرع W03 مع أن لدي موعدًا. جوالي [MOBILE]
+P-39e320,S06,2026-09-03,sunglasses,2007,F,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل نظارة شمسية. جوالي [MOBILE] بريدي [EMAIL] رقم الطلب [ORDER]
+P-999983,N02,2026-09-23,contact lenses,1995,F,prescription_error,My new contact lenses give me headaches; I think the prescription was entered wrong. This is Fulana. I am being treated for dry eye after laser surgery.
+P-5c4891,C03,2026-10-13,children's frames,1987,F,billing_refund,I was charged twice for my children's frames at branch C03. Please fix this. Email: [EMAIL] Refund to IBAN [IBAN]. I paid with card [CARD].
+P-cd8ae0,E04,2026-09-25,sunglasses,2003,F,billing_refund,خُصم المبلغ مرتين عند شراء نظارة شمسية في الفرع E04. مع التحية، فلانة جوالي [MOBILE] دفعت بالبطاقة [CARD] رقم الطلب [ORDER]
+P-72f46e,C04,2026-10-01,frames,2003,M,frame_or_lens_defect,يوجد خدش في منتصف إطار نظارة التي استلمتها. جوالي [MOBILE]
+P-dfa608,S06,2026-10-28,contact lenses,2007,F,delivery_delay,My contact lenses were promised in five days and it has been three weeks. My name is Fulana.
+P-4ede77,N01,2026-09-02,sunglasses,1993,F,appointment_wait,My appointment was cancelled without a call and nobody rebooked it. Order [ORDER].
+P-44f1d0,W03,2026-09-24,contact lenses,1976,F,frame_or_lens_defect,انكسرت ذراع عدسات لاصقة أثناء تنظيفها.
+P-03e74c,N03,2026-09-09,single-vision lenses,1988,F,appointment_wait,"I waited ninety minutes for my eye test at branch N03 even with a booking. Thanks, Fulana Call me on [MOBILE]."
+P-423959,W01,2026-09-07,frames,1974,F,appointment_wait,The branch was closed at the time the booking page showed as open. My ID number is [ID]. Email: [EMAIL] Order [ORDER].
+P-89c574,E01,2026-10-09,single-vision lenses,2006,F,appointment_wait,My appointment was cancelled without a call and nobody rebooked it. My name is Fulana. Call me on [MOBILE].
+P-646bd3,S06,2026-09-21,sunglasses,1975,M,billing_refund,The price on the shelf was lower than what I paid for the sunglasses. My ID number is [ID]. Refund to IBAN [IBAN].
+P-6a62d1,C03,2026-09-01,frames,1999,F,frame_or_lens_defect,There is a scratch in the middle of the frames I collected. This is Fulana.
+P-8263dc,S04,2026-09-08,children's frames,1958,F,frame_or_lens_defect,انكسرت ذراع إطار نظارة لطفل أثناء تنظيفها. رقم هويتي [ID]
+P-88269f,S02,2026-10-12,single-vision lenses,1964,M,billing_refund,أرجعت عدسات أحادية البؤرة قبل أسبوعين ولم يصلني المبلغ حتى الآن. جوالي [MOBILE] أرجو التحويل إلى الآيبان [IBAN]
+P-a9ff81,C01,2026-10-07,sunglasses,1961,F,billing_refund,خُصم المبلغ مرتين عند شراء نظارة شمسية في الفرع C01. جوالي [MOBILE] رقم هويتي [ID] أرجو التحويل إلى الآيبان [IBAN] دفعت بالبطاقة [CARD] رقم الطلب [ORDER] أتعالج من انفصال في الشبكية.
+P-13a561,N02,2026-10-13,contact lenses,1986,M,appointment_wait,I waited ninety minutes for my eye test at branch N02 even with a booking. Fulan here. Call me on [MOBILE]. Order [ORDER].
+P-7539c7,W05,2026-09-01,single-vision lenses,1971,F,staff_conduct,The staff member at branch W05 was rude when I asked about my single-vision lenses. Call me on [MOBILE].
+P-e16eed,W05,2026-10-04,sunglasses,1969,M,staff_conduct,تعامل الموظف في الفرع W05 بفظاظة عندما سألت عن نظارة شمسية.
+P-b3095d,W06,2026-09-17,contact lenses,1963,M,billing_refund,خُصم المبلغ مرتين عند شراء عدسات لاصقة في الفرع W06. أنا فلان. جوالي [MOBILE] رقم هويتي [ID] أرجو التحويل إلى الآيبان [IBAN] دفعت بالبطاقة [CARD] رقم الطلب [ORDER]
+P-61efcc,E04,2026-09-13,sunglasses,1960,M,staff_conduct,تعامل الموظف في الفرع E04 بفظاظة عندما سألت عن نظارة شمسية.
+P-65aaa4,N03,2026-09-01,single-vision lenses,1990,M,staff_conduct,The staff member at branch N03 was rude when I asked about my single-vision lenses. Order [ORDER]. My optometrist knows about my diabetic eye disease.
+P-066976,C06,2026-09-16,sunglasses,1975,M,billing_refund,I was charged twice for my sunglasses at branch C06. Please fix this. Call me on [MOBILE]. Refund to IBAN [IBAN]. Order [ORDER].
+P-0bc87a,C01,2026-10-26,progressive lenses,1980,M,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح. جوالي [MOBILE] رقم الطلب [ORDER]
+P-83c45c,C01,2026-09-25,progressive lenses,2004,F,frame_or_lens_defect,بدأت الطبقة العازلة في عدسات متعددة البؤر تتقشر بعد عشرة أيام. معك فلانة. جوالي [MOBILE] رقم هويتي [ID]
+P-90b572,E06,2026-09-21,frames,2004,M,billing_refund,خُصم المبلغ مرتين عند شراء إطار نظارة في الفرع E06. رقم هويتي [ID] دفعت بالبطاقة [CARD]
+P-a156a5,N05,2026-10-18,frames,1960,F,appointment_wait,انتظرت تسعين دقيقة لفحص النظر في الفرع N05 مع أن لدي موعدًا. معك فلانة. رقم هويتي [ID]
+P-8b2d48,S02,2026-09-08,children's frames,1987,M,frame_or_lens_defect,يوجد خدش في منتصف إطار نظارة لطفل التي استلمتها. جوالي [MOBILE] رقم هويتي [ID] رقم الطلب [ORDER]
+P-5147c6,S05,2026-09-17,sunglasses,1979,F,appointment_wait,انتظرت تسعين دقيقة لفحص النظر في الفرع S05 مع أن لدي موعدًا. مع التحية، فلانة رقم الطلب [ORDER]
+P-78e8f2,N04,2026-10-10,sunglasses,1984,F,delivery_delay,وُعدت باستلام نظارة شمسية خلال خمسة أيام ومضت ثلاثة أسابيع. مع التحية، فلانة بريدي [EMAIL] رقم الطلب [ORDER]
+P-7a44bc,E06,2026-09-05,single-vision lenses,1990,F,staff_conduct,The staff member at branch E06 was rude when I asked about my single-vision lenses. Fulana here. Call me on [MOBILE].
+P-877291,N02,2026-09-12,children's frames,2006,M,staff_conduct,تعامل الموظف في الفرع N02 بفظاظة عندما سألت عن إطار نظارة لطفل. رقم الطلب [ORDER]
+P-88348f,E03,2026-09-16,frames,1960,F,billing_refund,خُصم المبلغ مرتين عند شراء إطار نظارة في الفرع E03. جوالي [MOBILE] بريدي [EMAIL] أرجو التحويل إلى الآيبان [IBAN]
+P-428d13,W02,2026-10-17,progressive lenses,1967,F,frame_or_lens_defect,There is a scratch in the middle of the progressive lenses I collected. My name is Fulana. My ID number is [ID]. Email: [EMAIL]
+P-a70b13,C01,2026-09-14,contact lenses,1999,M,frame_or_lens_defect,One arm of the contact lenses broke while I was cleaning them.
+P-4f9702,E01,2026-10-21,single-vision lenses,1981,M,staff_conduct,"Nobody at the counter would explain the warranty on my single-vision lenses. Regards, Fulan My ID number is [ID]. Order [ORDER]."
+P-eceb04,N02,2026-09-06,children's frames,2006,M,staff_conduct,I was pressured to buy expensive children's frames I did not need. Call me on [MOBILE]. I have cataract surgery last year.
+P-9db822,S06,2026-10-23,contact lenses,2002,F,billing_refund,خُصم المبلغ مرتين عند شراء عدسات لاصقة في الفرع S06. بريدي [EMAIL] دفعت بالبطاقة [CARD]
+P-f5e2b0,C02,2026-09-02,frames,1996,F,prescription_error,أشعر بدوار عند القيادة ليلًا منذ استلمت إطار نظارة. جوالي [MOBILE] رقم الطلب [ORDER] ملاحظة: عملية الساد العام الماضي.
+P-65e508,S06,2026-10-17,progressive lenses,1985,F,billing_refund,خُصم المبلغ مرتين عند شراء عدسات متعددة البؤر في الفرع S06. أنا فلانة. جوالي [MOBILE] دفعت بالبطاقة [CARD]
+P-62c316,C06,2026-09-20,single-vision lenses,1965,F,billing_refund,خُصم المبلغ مرتين عند شراء عدسات أحادية البؤرة في الفرع C06. اسمي فلانة. جوالي [MOBILE] أرجو التحويل إلى الآيبان [IBAN] دفعت بالبطاقة [CARD]
+P-88b828,W04,2026-10-09,contact lenses,1969,M,staff_conduct,تعامل الموظف في الفرع W04 بفظاظة عندما سألت عن عدسات لاصقة. اسمي فلان. جوالي [MOBILE] بريدي [EMAIL]
+P-a591ec,E01,2026-10-04,sunglasses,1984,F,prescription_error,أشعر بصداع منذ استلمت نظارة شمسية، وأظن أن المقاس أُدخل خطأ. أنا فلانة. رقم الطلب [ORDER] لدي عملية الساد العام الماضي.
+P-d123df,N06,2026-09-30,progressive lenses,1990,F,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح.
+P-4c6104,C05,2026-09-25,sunglasses,1979,F,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل نظارة شمسية. جوالي [MOBILE] رقم هويتي [ID] أرجو التحويل إلى الآيبان [IBAN] دفعت بالبطاقة [CARD]
+P-ecb0b7,C02,2026-10-11,children's frames,1980,F,privacy_concern,تصلني رسائل تسويقية بعد أن طلبت التوقف عن استخدام رقمي. بريدي [EMAIL] طبيبي يعرف حالتي: عملية الساد العام الماضي.
+P-3f79e0,E06,2026-09-17,contact lenses,2001,M,staff_conduct,لم يشرح لي أحد عند الكاونتر ضمان عدسات لاصقة. معك فلان.
+P-067eb1,C03,2026-10-14,contact lenses,1999,M,prescription_error,أشعر بدوار عند القيادة ليلًا منذ استلمت عدسات لاصقة. معك فلان. جوالي [MOBILE] لدي القرنية المخروطية.
+P-bf8fe0,S04,2026-10-28,frames,1969,M,appointment_wait,أُلغي موعدي دون اتصال ولم يحجز لي أحد موعدًا آخر. اسمي فلان. رقم الطلب [ORDER]
+P-ca92f2,E04,2026-09-11,single-vision lenses,2005,M,staff_conduct,ضغط علي الموظف لشراء عدسات أحادية البؤرة باهظة لا أحتاجها. رقم الطلب [ORDER]
+P-95e135,S04,2026-09-20,frames,1965,F,delivery_delay,تقول شركة التوصيل إن إطار نظارة سُلّمت ولم أستلمها. مع التحية، فلانة جوالي [MOBILE] رقم الطلب [ORDER]
+P-a5b4a8,N03,2026-09-10,single-vision lenses,1992,F,delivery_delay,"I was told the single-vision lenses were ready, but the branch could not find them. Call me on [MOBILE]. Order [ORDER]."
+P-2ec2d2,S02,2026-10-08,frames,2008,M,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل إطار نظارة. فلان جوالي [MOBILE] أرجو التحويل إلى الآيبان [IBAN] دفعت بالبطاقة [CARD]
+P-137e2d,S05,2026-09-23,sunglasses,2001,M,prescription_error,نظارة شمسية لا تطابق نتيجة فحص النظر، ولا أستطيع القراءة. فلان جوالي [MOBILE] رقم هويتي [ID] بريدي [EMAIL] ملاحظة: القرنية المخروطية.
+P-838de4,S04,2026-10-23,progressive lenses,1996,F,staff_conduct,The staff member at branch S04 was rude when I asked about my progressive lenses. Email: [EMAIL]
+P-418c0c,E02,2026-09-11,sunglasses,1978,F,appointment_wait,The branch was closed at the time the booking page showed as open. My name is Fulana. Call me on [MOBILE]. I am being treated for cataract surgery last year.
+P-d45b34,N06,2026-10-25,single-vision lenses,1970,M,staff_conduct,ضغط علي الموظف لشراء عدسات أحادية البؤرة باهظة لا أحتاجها. رقم هويتي [ID]
+P-a30358,S01,2026-10-24,contact lenses,1978,F,frame_or_lens_defect,There is a scratch in the middle of the contact lenses I collected. Order [ORDER].
+P-fd3208,E01,2026-10-03,children's frames,1965,F,appointment_wait,The branch was closed at the time the booking page showed as open. Call me on [MOBILE]. Email: [EMAIL]
+P-de5c45,N01,2026-10-28,progressive lenses,1989,F,prescription_error,أشعر بصداع منذ استلمت عدسات متعددة البؤر، وأظن أن المقاس أُدخل خطأ. رقم هويتي [ID] طبيبي يعرف حالتي: صداع نصفي يؤثر في نظري.
+P-9cc1d3,N06,2026-09-01,children's frames,1991,M,delivery_delay,تقول شركة التوصيل إن إطار نظارة لطفل سُلّمت ولم أستلمها. أنا فلان. جوالي [MOBILE]
+P-c4df59,E02,2026-10-17,single-vision lenses,1999,M,frame_or_lens_defect,يوجد خدش في منتصف عدسات أحادية البؤرة التي استلمتها. مع التحية، فلان جوالي [MOBILE] رقم الطلب [ORDER]
+P-d0cb83,C01,2026-09-07,contact lenses,1990,M,prescription_error,My new contact lenses give me headaches; I think the prescription was entered wrong. Call me on [MOBILE]. I have a lazy eye.
+P-7eea32,W03,2026-09-27,progressive lenses,1984,M,billing_refund,The price on the shelf was lower than what I paid for the progressive lenses. Call me on [MOBILE]. Refund to IBAN [IBAN]. I paid with card [CARD].
+P-07968d,W02,2026-09-26,single-vision lenses,1963,M,frame_or_lens_defect,بدأت الطبقة العازلة في عدسات أحادية البؤرة تتقشر بعد عشرة أيام. جوالي [MOBILE]
+P-537e5e,S04,2026-09-26,contact lenses,2000,M,prescription_error,My new contact lenses give me headaches; I think the prescription was entered wrong. Call me on [MOBILE]. My optometrist knows about my diabetic eye disease.
+P-c6c79f,C06,2026-09-23,frames,1973,M,frame_or_lens_defect,The coating on my frames started peeling after ten days. Call me on [MOBILE].
+P-ec91ef,E01,2026-09-22,progressive lenses,1985,F,frame_or_lens_defect,يوجد خدش في منتصف عدسات متعددة البؤر التي استلمتها. جوالي [MOBILE] رقم هويتي [ID] بريدي [EMAIL]
+P-560f40,C06,2026-09-21,children's frames,1996,F,prescription_error,إطار نظارة لطفل لا تطابق نتيجة فحص النظر، ولا أستطيع القراءة. رقم هويتي [ID] لدي القرنية المخروطية.
+P-4afe09,E05,2026-09-18,progressive lenses,1985,M,delivery_delay,وُعدت باستلام عدسات متعددة البؤر خلال خمسة أيام ومضت ثلاثة أسابيع. جوالي [MOBILE] بريدي [EMAIL]
+P-cd4df5,N02,2026-10-05,single-vision lenses,1998,F,prescription_error,My new single-vision lenses give me headaches; I think the prescription was entered wrong. Call me on [MOBILE]. My ID number is [ID]. Email: [EMAIL] Order [ORDER]. I have keratoconus.
+P-994461,E04,2026-10-20,progressive lenses,1994,M,delivery_delay,تقول شركة التوصيل إن عدسات متعددة البؤر سُلّمت ولم أستلمها. أنا فلان.
+P-808932,C05,2026-09-12,sunglasses,1995,M,prescription_error,أشعر بصداع منذ استلمت نظارة شمسية، وأظن أن المقاس أُدخل خطأ. جوالي [MOBILE] لدي القرنية المخروطية.
+P-d0141e,W03,2026-10-02,single-vision lenses,1982,F,billing_refund,أرجعت عدسات أحادية البؤرة قبل أسبوعين ولم يصلني المبلغ حتى الآن. فلانة رقم هويتي [ID] أرجو التحويل إلى الآيبان [IBAN]
+P-d6facb,E06,2026-10-19,frames,2005,F,appointment_wait,The branch was closed at the time the booking page showed as open. My ID number is [ID]. Order [ORDER].
+P-d3ac14,N06,2026-10-28,frames,1960,F,frame_or_lens_defect,يوجد خدش في منتصف إطار نظارة التي استلمتها. اسمي فلانة. جوالي [MOBILE]
+P-275f59,E05,2026-09-01,children's frames,1962,M,frame_or_lens_defect,One arm of the children's frames broke while I was cleaning them. Call me on [MOBILE]. Note: a detached retina.
+P-a75883,S02,2026-09-12,single-vision lenses,1976,F,billing_refund,أرجعت عدسات أحادية البؤرة قبل أسبوعين ولم يصلني المبلغ حتى الآن. فلانة جوالي [MOBILE]
+P-eff690,N03,2026-09-19,contact lenses,1982,M,billing_refund,"I was charged twice for my contact lenses at branch N03. Please fix this. Regards, Fulan Refund to IBAN [IBAN]. Order [ORDER]."
+P-05266d,N01,2026-09-10,sunglasses,1967,F,billing_refund,أرجعت نظارة شمسية قبل أسبوعين ولم يصلني المبلغ حتى الآن. أنا فلانة. أرجو التحويل إلى الآيبان [IBAN] رقم الطلب [ORDER]
+P-017f28,N03,2026-09-11,single-vision lenses,1968,F,frame_or_lens_defect,انكسرت ذراع عدسات أحادية البؤرة أثناء تنظيفها. مع التحية، فلانة جوالي [MOBILE]
+P-1cb5fc,E03,2026-10-22,children's frames,1988,M,billing_refund,The price on the shelf was lower than what I paid for the children's frames. This is Fulan. My ID number is [ID]. Email: [EMAIL] Refund to IBAN [IBAN]. I paid with card [CARD]. Order [ORDER].
+P-5f0b55,E02,2026-09-04,contact lenses,1974,F,privacy_concern,I received a text message with another customer's eye test result. Call me on [MOBILE]. Note: glaucoma.
+P-6f267c,S02,2026-09-22,children's frames,1969,M,staff_conduct,I was pressured to buy expensive children's frames I did not need. This is Fulan. Call me on [MOBILE].
+P-325a55,C04,2026-10-25,sunglasses,1991,F,delivery_delay,The courier says my sunglasses were delivered but I never received them. This is Fulana. Call me on [MOBILE]. Order [ORDER].
+P-9ad163,C04,2026-09-06,children's frames,1995,F,appointment_wait,انتظرت تسعين دقيقة لفحص النظر في الفرع C04 مع أن لدي موعدًا. أنا فلانة. طبيبي يعرف حالتي: كسل العين.
+P-c09714,E04,2026-09-26,children's frames,2008,F,frame_or_lens_defect,بدأت الطبقة العازلة في إطار نظارة لطفل تتقشر بعد عشرة أيام. اسمي فلانة. رقم الطلب [ORDER] أتعالج من الجلوكوما.
+P-67322c,W06,2026-09-20,sunglasses,1993,M,billing_refund,خُصم المبلغ مرتين عند شراء نظارة شمسية في الفرع W06. جوالي [MOBILE] رقم الطلب [ORDER]
+P-dc9991,N01,2026-10-15,frames,1977,F,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح. مع التحية، فلانة
+P-94cb94,C06,2026-10-25,children's frames,1973,M,frame_or_lens_defect,There is a scratch in the middle of the children's frames I collected. My name is Fulan. Call me on [MOBILE]. My ID number is [ID].
+P-bc28f3,S03,2026-10-02,contact lenses,1968,M,staff_conduct,"I was pressured to buy expensive contact lenses I did not need. Thanks, Fulan"
+P-b52a50,E01,2026-09-28,children's frames,1964,F,billing_refund,I returned my children's frames two weeks ago and the refund has still not arrived. Refund to IBAN [IBAN].
+P-330bd6,C05,2026-09-10,children's frames,1959,M,staff_conduct,ضغط علي الموظف لشراء إطار نظارة لطفل باهظة لا أحتاجها. جوالي [MOBILE] رقم الطلب [ORDER]
+P-984a98,C06,2026-09-08,sunglasses,1983,M,privacy_concern,I received a text message with another customer's eye test result. Call me on [MOBILE]. Note: a lazy eye.
+P-e88cbf,C06,2026-09-20,frames,1981,M,privacy_concern,قرأ الموظف مقاس نظارتي بصوت عالٍ أمام العملاء. جوالي [MOBILE] رقم الطلب [ORDER] طبيبي يعرف حالتي: اعتلال الشبكية السكري.
+P-ad059d,N04,2026-09-08,frames,1971,F,privacy_concern,I received a text message with another customer's eye test result. Fulana here. Email: [EMAIL] I have migraines that affect my sight.
+P-088dbd,N04,2026-09-10,children's frames,1964,F,delivery_delay,تقول شركة التوصيل إن إطار نظارة لطفل سُلّمت ولم أستلمها.
+P-be27cc,E02,2026-09-06,sunglasses,1973,M,billing_refund,أرجعت نظارة شمسية قبل أسبوعين ولم يصلني المبلغ حتى الآن. مع التحية، فلان أرجو التحويل إلى الآيبان [IBAN]
+P-3e4ef8,W03,2026-09-11,single-vision lenses,1973,M,billing_refund,أرجعت عدسات أحادية البؤرة قبل أسبوعين ولم يصلني المبلغ حتى الآن. أنا فلان. أرجو التحويل إلى الآيبان [IBAN] دفعت بالبطاقة [CARD] طبيبي يعرف حالتي: جفاف العين بعد عملية الليزر.
+P-54cebd,W06,2026-09-28,sunglasses,1986,F,delivery_delay,أُبلغت أن نظارة شمسية جاهزة ولم يجدها الفرع. مع التحية، فلانة جوالي [MOBILE] رقم هويتي [ID] بريدي [EMAIL]
+P-1b2e34,C03,2026-10-06,contact lenses,1990,F,billing_refund,The price on the shelf was lower than what I paid for the contact lenses. Refund to IBAN [IBAN].
+P-b20eb3,N02,2026-10-09,frames,2008,M,staff_conduct,لم يشرح لي أحد عند الكاونتر ضمان إطار نظارة. أنا فلان. جوالي [MOBILE] رقم هويتي [ID] ملاحظة: عملية الساد العام الماضي.
+P-f3a1fd,W02,2026-10-02,children's frames,1984,M,billing_refund,I returned my children's frames two weeks ago and the refund has still not arrived. Refund to IBAN [IBAN]. Order [ORDER].
+P-90add3,E04,2026-09-23,contact lenses,1999,F,prescription_error,أشعر بدوار عند القيادة ليلًا منذ استلمت عدسات لاصقة. جوالي [MOBILE] بريدي [EMAIL] لدي الجلوكوما.
+P-3a888f,W04,2026-10-15,contact lenses,1972,M,prescription_error,أشعر بدوار عند القيادة ليلًا منذ استلمت عدسات لاصقة. مع التحية، فلان رقم الطلب [ORDER] لدي صداع نصفي يؤثر في نظري.
+P-cbb7d9,W05,2026-10-20,children's frames,1992,F,prescription_error,أشعر بصداع منذ استلمت إطار نظارة لطفل، وأظن أن المقاس أُدخل خطأ. اسمي فلانة. جوالي [MOBILE] بريدي [EMAIL] طبيبي يعرف حالتي: عملية الساد العام الماضي.
+P-7c2f70,C06,2026-10-06,progressive lenses,1981,F,delivery_delay,تقول شركة التوصيل إن عدسات متعددة البؤر سُلّمت ولم أستلمها. جوالي [MOBILE] بريدي [EMAIL] رقم الطلب [ORDER]
+P-b3fa6c,W04,2026-09-21,children's frames,2005,M,billing_refund,أرجعت إطار نظارة لطفل قبل أسبوعين ولم يصلني المبلغ حتى الآن. جوالي [MOBILE] أرجو التحويل إلى الآيبان [IBAN]
+P-75e236,N04,2026-09-27,single-vision lenses,1972,M,prescription_error,Since I got the single-vision lenses I feel dizzy when I drive at night. Call me on [MOBILE]. My optometrist knows about my a lazy eye.
+P-b32fc9,S06,2026-09-11,sunglasses,1988,M,delivery_delay,تقول شركة التوصيل إن نظارة شمسية سُلّمت ولم أستلمها. اسمي فلان.
+P-132aba,S02,2026-09-14,contact lenses,1973,F,prescription_error,عدسات لاصقة لا تطابق نتيجة فحص النظر، ولا أستطيع القراءة. بريدي [EMAIL] رقم الطلب [ORDER] لدي اعتلال الشبكية السكري.
+P-043572,S02,2026-10-20,progressive lenses,2000,F,frame_or_lens_defect,"There is a scratch in the middle of the progressive lenses I collected. Thanks, Fulana My ID number is [ID]. Order [ORDER]."
+P-1629f5,S06,2026-09-09,single-vision lenses,1979,F,delivery_delay,وُعدت باستلام عدسات أحادية البؤرة خلال خمسة أيام ومضت ثلاثة أسابيع. أنا فلانة. رقم الطلب [ORDER]
+P-de968f,W03,2026-09-26,contact lenses,1983,M,prescription_error,أشعر بصداع منذ استلمت عدسات لاصقة، وأظن أن المقاس أُدخل خطأ. معك فلان. رقم الطلب [ORDER] طبيبي يعرف حالتي: اعتلال الشبكية السكري.
+P-4d049b,N06,2026-09-09,frames,1973,F,appointment_wait,أُلغي موعدي دون اتصال ولم يحجز لي أحد موعدًا آخر. جوالي [MOBILE] رقم هويتي [ID]
+P-28de43,W03,2026-09-22,children's frames,2000,F,delivery_delay,أُبلغت أن إطار نظارة لطفل جاهزة ولم يجدها الفرع. رقم هويتي [ID]
+P-e0c027,C04,2026-10-04,progressive lenses,1961,M,staff_conduct,ضغط علي الموظف لشراء عدسات متعددة البؤر باهظة لا أحتاجها. جوالي [MOBILE] طبيبي يعرف حالتي: صداع نصفي يؤثر في نظري.
+P-8be6ea,C06,2026-10-26,sunglasses,2004,F,appointment_wait,أُلغي موعدي دون اتصال ولم يحجز لي أحد موعدًا آخر.
+P-aff7a8,N03,2026-10-03,children's frames,1976,F,delivery_delay,أُبلغت أن إطار نظارة لطفل جاهزة ولم يجدها الفرع. فلانة جوالي [MOBILE] رقم الطلب [ORDER]
+P-9e1add,S02,2026-10-06,progressive lenses,2007,M,delivery_delay,أُبلغت أن عدسات متعددة البؤر جاهزة ولم يجدها الفرع. جوالي [MOBILE] رقم الطلب [ORDER]
+P-3aca3c,C05,2026-09-22,frames,1992,M,prescription_error,إطار نظارة لا تطابق نتيجة فحص النظر، ولا أستطيع القراءة. جوالي [MOBILE] طبيبي يعرف حالتي: انفصال في الشبكية.
+P-41138e,C03,2026-10-04,single-vision lenses,1994,M,prescription_error,أشعر بصداع منذ استلمت عدسات أحادية البؤرة، وأظن أن المقاس أُدخل خطأ. جوالي [MOBILE] بريدي [EMAIL] طبيبي يعرف حالتي: القرنية المخروطية.
+P-113518,C02,2026-10-21,children's frames,2007,M,billing_refund,I returned my children's frames two weeks ago and the refund has still not arrived. Call me on [MOBILE]. I paid with card [CARD].
+P-0952bc,W02,2026-09-27,single-vision lenses,2003,M,frame_or_lens_defect,انكسرت ذراع عدسات أحادية البؤرة أثناء تنظيفها. جوالي [MOBILE] ملاحظة: عملية الساد العام الماضي.
+P-806b83,C01,2026-10-03,progressive lenses,1975,F,prescription_error,Since I got the progressive lenses I feel dizzy when I drive at night. Call me on [MOBILE]. My optometrist knows about my dry eye after laser surgery.
+P-1b3718,C02,2026-09-19,progressive lenses,1987,M,delivery_delay,My progressive lenses were promised in five days and it has been three weeks. My name is Fulan.
+P-05bbac,N04,2026-09-05,frames,1970,M,privacy_concern,وصلتني رسالة نصية فيها نتيجة فحص نظر لعميل آخر. مع التحية، فلان جوالي [MOBILE] رقم هويتي [ID] ملاحظة: انفصال في الشبكية.
+P-bff115,C05,2026-10-10,contact lenses,2008,F,frame_or_lens_defect,يوجد خدش في منتصف عدسات لاصقة التي استلمتها.
+P-281143,S05,2026-09-10,children's frames,1973,F,frame_or_lens_defect,بدأت الطبقة العازلة في إطار نظارة لطفل تتقشر بعد عشرة أيام. فلانة جوالي [MOBILE]
+P-75e412,N02,2026-10-07,frames,1998,F,prescription_error,أشعر بدوار عند القيادة ليلًا منذ استلمت إطار نظارة. جوالي [MOBILE] أتعالج من كسل العين.
+P-4c7131,E06,2026-10-13,sunglasses,1962,M,frame_or_lens_defect,One arm of the sunglasses broke while I was cleaning them. Call me on [MOBILE].
+P-7b62c7,S03,2026-10-11,frames,1985,M,prescription_error,أشعر بدوار عند القيادة ليلًا منذ استلمت إطار نظارة. مع التحية، فلان جوالي [MOBILE] بريدي [EMAIL] ملاحظة: الجلوكوما.
+P-adf2dd,E03,2026-10-06,single-vision lenses,1990,M,privacy_concern,وصلتني رسالة نصية فيها نتيجة فحص نظر لعميل آخر. جوالي [MOBILE] رقم هويتي [ID] رقم الطلب [ORDER] أتعالج من جفاف العين بعد عملية الليزر.
+P-03e73e,N01,2026-09-11,children's frames,1972,M,billing_refund,أرجعت إطار نظارة لطفل قبل أسبوعين ولم يصلني المبلغ حتى الآن. اسمي فلان. جوالي [MOBILE] أرجو التحويل إلى الآيبان [IBAN] أتعالج من اعتلال الشبكية السكري.
+P-f35d8d,C02,2026-10-06,frames,2003,F,appointment_wait,انتظرت تسعين دقيقة لفحص النظر في الفرع C02 مع أن لدي موعدًا. جوالي [MOBILE] رقم الطلب [ORDER]
+P-286e65,S02,2026-09-21,single-vision lenses,1967,M,staff_conduct,تعامل الموظف في الفرع S02 بفظاظة عندما سألت عن عدسات أحادية البؤرة. جوالي [MOBILE] رقم الطلب [ORDER]
+P-4194c1,N04,2026-09-17,sunglasses,1962,M,prescription_error,"Since I got the sunglasses I feel dizzy when I drive at night. Regards, Fulan Call me on [MOBILE]. Order [ORDER]. I am being treated for migraines that affect my sight."
+P-ea54a1,S03,2026-10-03,frames,1993,M,prescription_error,أشعر بصداع منذ استلمت إطار نظارة، وأظن أن المقاس أُدخل خطأ. جوالي [MOBILE] لدي كسل العين.
+P-750370,W02,2026-10-14,children's frames,1982,F,billing_refund,أرجعت إطار نظارة لطفل قبل أسبوعين ولم يصلني المبلغ حتى الآن. رقم الطلب [ORDER]
+P-11f544,C06,2026-09-20,sunglasses,2001,M,frame_or_lens_defect,"The coating on my sunglasses started peeling after ten days. Thanks, Fulan Email: [EMAIL]"
+P-154e4f,E06,2026-09-10,single-vision lenses,2001,F,privacy_concern,تصلني رسائل تسويقية بعد أن طلبت التوقف عن استخدام رقمي. مع التحية، فلانة جوالي [MOBILE] بريدي [EMAIL] ملاحظة: اعتلال الشبكية السكري.
+P-777788,W05,2026-09-20,single-vision lenses,1960,M,billing_refund,I returned my single-vision lenses two weeks ago and the refund has still not arrived. Call me on [MOBILE]. Refund to IBAN [IBAN].
+P-ce05df,N03,2026-09-27,contact lenses,1985,M,prescription_error,My new contact lenses give me headaches; I think the prescription was entered wrong. Call me on [MOBILE]. Order [ORDER]. My optometrist knows about my cataract surgery last year.
+P-c3ac8e,E02,2026-10-22,progressive lenses,1973,F,privacy_concern,I received a text message with another customer's eye test result. Call me on [MOBILE]. My ID number is [ID]. Note: a lazy eye.
+P-58eec5,E03,2026-10-18,contact lenses,1960,F,frame_or_lens_defect,بدأت الطبقة العازلة في عدسات لاصقة تتقشر بعد عشرة أيام. جوالي [MOBILE]
+P-0f1fcb,N02,2026-09-07,sunglasses,1991,F,billing_refund,I returned my sunglasses two weeks ago and the refund has still not arrived. Call me on [MOBILE]. My ID number is [ID]. Email: [EMAIL]
+P-18cec5,N03,2026-10-18,frames,1967,F,billing_refund,أرجعت إطار نظارة قبل أسبوعين ولم يصلني المبلغ حتى الآن. معك فلانة. جوالي [MOBILE] رقم هويتي [ID] أرجو التحويل إلى الآيبان [IBAN]
+P-35e12c,E01,2026-10-23,children's frames,1967,M,delivery_delay,أُبلغت أن إطار نظارة لطفل جاهزة ولم يجدها الفرع. جوالي [MOBILE]
+P-73edcc,S01,2026-10-19,sunglasses,1958,M,billing_refund,خُصم المبلغ مرتين عند شراء نظارة شمسية في الفرع S01. اسمي فلان. ملاحظة: الجلوكوما.
+P-0b748b,C03,2026-09-07,children's frames,1962,F,staff_conduct,"The staff member at branch C03 was rude when I asked about my children's frames. Regards, Fulana Call me on [MOBILE]. My ID number is [ID]."
+P-9579e4,W06,2026-10-06,sunglasses,1986,F,delivery_delay,"I was told the sunglasses were ready, but the branch could not find them. Thanks, Fulana Call me on [MOBILE]."
+P-b9cf1e,E05,2026-10-18,children's frames,1982,F,billing_refund,The price on the shelf was lower than what I paid for the children's frames. Call me on [MOBILE]. Refund to IBAN [IBAN].
+P-6ba9be,S05,2026-10-10,children's frames,1977,F,frame_or_lens_defect,بدأت الطبقة العازلة في إطار نظارة لطفل تتقشر بعد عشرة أيام. أنا فلانة.
+P-f7c2a0,N06,2026-10-08,sunglasses,1973,F,billing_refund,I returned my sunglasses two weeks ago and the refund has still not arrived. Call me on [MOBILE].
+P-29de20,C03,2026-09-13,frames,2000,M,privacy_concern,قرأ الموظف مقاس نظارتي بصوت عالٍ أمام العملاء. جوالي [MOBILE] بريدي [EMAIL] رقم الطلب [ORDER] طبيبي يعرف حالتي: انفصال في الشبكية.
+P-0e7a98,S06,2026-09-06,sunglasses,1979,M,prescription_error,أشعر بدوار عند القيادة ليلًا منذ استلمت نظارة شمسية. مع التحية، فلان ملاحظة: كسل العين.
+P-2fb7a4,E03,2026-09-22,single-vision lenses,1986,F,frame_or_lens_defect,The coating on my single-vision lenses started peeling after ten days. Call me on [MOBILE].
+P-abb0c8,N02,2026-10-13,frames,1972,F,delivery_delay,وُعدت باستلام إطار نظارة خلال خمسة أيام ومضت ثلاثة أسابيع. معك فلانة. جوالي [MOBILE] رقم هويتي [ID] رقم الطلب [ORDER]
+P-72bcf8,C01,2026-09-30,single-vision lenses,1995,F,prescription_error,أشعر بصداع منذ استلمت عدسات أحادية البؤرة، وأظن أن المقاس أُدخل خطأ. أنا فلانة. جوالي [MOBILE] رقم هويتي [ID] طبيبي يعرف حالتي: كسل العين.
+P-635ea9,S04,2026-09-12,contact lenses,1997,F,appointment_wait,The branch was closed at the time the booking page showed as open. Fulana here. Call me on [MOBILE]. Order [ORDER].
+P-656532,W05,2026-10-26,sunglasses,1986,F,billing_refund,أرجعت نظارة شمسية قبل أسبوعين ولم يصلني المبلغ حتى الآن. رقم هويتي [ID] أرجو التحويل إلى الآيبان [IBAN] رقم الطلب [ORDER]
+P-d1fadf,C03,2026-09-28,sunglasses,1980,M,prescription_error,The sunglasses do not match my eye test. I cannot read properly. I am being treated for dry eye after laser surgery.
+P-c9e8c1,S04,2026-09-27,contact lenses,1979,M,appointment_wait,My appointment was cancelled without a call and nobody rebooked it. My name is Fulan. Call me on [MOBILE]. Order [ORDER].
+P-fae642,S02,2026-09-16,frames,1959,M,prescription_error,أشعر بدوار عند القيادة ليلًا منذ استلمت إطار نظارة. رقم هويتي [ID] بريدي [EMAIL] رقم الطلب [ORDER] لدي كسل العين.
+P-7c0e5b,N05,2026-09-05,single-vision lenses,2001,M,billing_refund,أرجعت عدسات أحادية البؤرة قبل أسبوعين ولم يصلني المبلغ حتى الآن. أنا فلان. رقم هويتي [ID] بريدي [EMAIL] أرجو التحويل إلى الآيبان [IBAN] رقم الطلب [ORDER]
+P-b8886a,E02,2026-10-02,contact lenses,1966,M,privacy_concern,I got marketing messages after I asked you to stop using my number. This is Fulan. Call me on [MOBILE]. Order [ORDER]. I am being treated for dry eye after laser surgery.
+P-a61e68,N02,2026-10-16,contact lenses,1968,M,frame_or_lens_defect,انكسرت ذراع عدسات لاصقة أثناء تنظيفها.
+P-8d6b4d,C03,2026-10-29,single-vision lenses,1975,M,frame_or_lens_defect,There is a scratch in the middle of the single-vision lenses I collected. This is Fulan.
+P-5fbda1,E01,2026-09-12,contact lenses,1978,M,frame_or_lens_defect,The coating on my contact lenses started peeling after ten days. My name is Fulan. Order [ORDER].
+P-7607fc,W05,2026-09-08,children's frames,1984,F,frame_or_lens_defect,يوجد خدش في منتصف إطار نظارة لطفل التي استلمتها. اسمي فلانة. جوالي [MOBILE] بريدي [EMAIL] رقم الطلب [ORDER]
+P-ace7ef,S05,2026-10-09,single-vision lenses,1974,M,frame_or_lens_defect,One arm of the single-vision lenses broke while I was cleaning them. My name is Fulan. Order [ORDER].
+P-396849,N03,2026-10-26,single-vision lenses,1994,F,staff_conduct,تعامل الموظف في الفرع N03 بفظاظة عندما سألت عن عدسات أحادية البؤرة. فلانة جوالي [MOBILE] بريدي [EMAIL] رقم الطلب [ORDER] ملاحظة: عملية الساد العام الماضي.
+P-96dc84,C04,2026-10-08,frames,1977,F,appointment_wait,"I waited ninety minutes for my eye test at branch C04 even with a booking. Thanks, Fulana Call me on [MOBILE]."
+P-2be557,S03,2026-10-06,contact lenses,1973,F,delivery_delay,أُبلغت أن عدسات لاصقة جاهزة ولم يجدها الفرع. جوالي [MOBILE]
+P-9cd34c,S01,2026-09-17,children's frames,1969,M,frame_or_lens_defect,One arm of the children's frames broke while I was cleaning them. Call me on [MOBILE]. Email: [EMAIL]
+P-9a7ec6,W05,2026-10-10,sunglasses,1962,F,delivery_delay,أُبلغت أن نظارة شمسية جاهزة ولم يجدها الفرع.
+P-056667,C02,2026-10-28,sunglasses,1996,F,billing_refund,I was charged twice for my sunglasses at branch C02. Please fix this. Call me on [MOBILE]. Refund to IBAN [IBAN].
+P-a3d221,C01,2026-10-09,progressive lenses,1966,F,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل عدسات متعددة البؤر. جوالي [MOBILE] رقم هويتي [ID] أرجو التحويل إلى الآيبان [IBAN]
+P-ad00ae,C06,2026-09-15,single-vision lenses,2004,M,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل عدسات أحادية البؤرة. دفعت بالبطاقة [CARD]
+P-75aeb3,S02,2026-10-13,children's frames,2000,M,billing_refund,I was charged twice for my children's frames at branch S02. Please fix this.
+P-bdbdf3,E02,2026-10-15,single-vision lenses,1968,F,delivery_delay,The courier says my single-vision lenses were delivered but I never received them. This is Fulana. Call me on [MOBILE].
+P-6c606e,C02,2026-09-13,progressive lenses,1976,F,prescription_error,Since I got the progressive lenses I feel dizzy when I drive at night. My name is Fulana. Call me on [MOBILE]. Note: a lazy eye.
+P-fb421a,W05,2026-10-08,progressive lenses,1968,M,frame_or_lens_defect,يوجد خدش في منتصف عدسات متعددة البؤر التي استلمتها. جوالي [MOBILE] رقم هويتي [ID]
+P-ce5103,S02,2026-09-15,frames,1961,F,appointment_wait,The branch was closed at the time the booking page showed as open. Call me on [MOBILE]. Order [ORDER].
+P-2d52d1,S01,2026-09-21,progressive lenses,1967,F,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح. اسمي فلانة. رقم هويتي [ID]
+P-7c2fb3,E04,2026-10-06,children's frames,2007,M,appointment_wait,"I waited ninety minutes for my eye test at branch E04 even with a booking. Thanks, Fulan Call me on [MOBILE]."
+P-9a1237,N06,2026-09-26,frames,2000,M,privacy_concern,تصلني رسائل تسويقية بعد أن طلبت التوقف عن استخدام رقمي. اسمي فلان. جوالي [MOBILE] طبيبي يعرف حالتي: اعتلال الشبكية السكري.
+P-59d94d,W02,2026-09-03,frames,1996,F,frame_or_lens_defect,انكسرت ذراع إطار نظارة أثناء تنظيفها. ملاحظة: الجلوكوما.
+P-984509,E04,2026-10-29,frames,2001,F,privacy_concern,قرأ الموظف مقاس نظارتي بصوت عالٍ أمام العملاء. جوالي [MOBILE] بريدي [EMAIL] رقم الطلب [ORDER] ملاحظة: عملية الساد العام الماضي.
+P-d30d01,C02,2026-10-16,single-vision lenses,1975,M,prescription_error,أشعر بدوار عند القيادة ليلًا منذ استلمت عدسات أحادية البؤرة. رقم الطلب [ORDER] ملاحظة: الجلوكوما.
+P-ac7fd5,S05,2026-10-26,sunglasses,1972,F,billing_refund,خُصم المبلغ مرتين عند شراء نظارة شمسية في الفرع S05. مع التحية، فلانة جوالي [MOBILE] أرجو التحويل إلى الآيبان [IBAN]
+P-8f30c7,S04,2026-10-23,progressive lenses,1971,M,appointment_wait,أُلغي موعدي دون اتصال ولم يحجز لي أحد موعدًا آخر. جوالي [MOBILE]
+P-b4c367,E03,2026-10-26,single-vision lenses,1979,F,privacy_concern,تصلني رسائل تسويقية بعد أن طلبت التوقف عن استخدام رقمي. اسمي فلانة. جوالي [MOBILE] طبيبي يعرف حالتي: كسل العين.
+P-0b9237,E02,2026-09-11,sunglasses,1995,F,frame_or_lens_defect,انكسرت ذراع نظارة شمسية أثناء تنظيفها. مع التحية، فلانة جوالي [MOBILE]
+P-14ac4e,N02,2026-10-10,single-vision lenses,1959,F,appointment_wait,انتظرت تسعين دقيقة لفحص النظر في الفرع N02 مع أن لدي موعدًا. جوالي [MOBILE]
+P-0cc6a3,E04,2026-09-25,single-vision lenses,2006,M,privacy_concern,I got marketing messages after I asked you to stop using my number. I have a detached retina.
+P-5685ce,W04,2026-10-19,frames,1959,M,staff_conduct,I was pressured to buy expensive frames I did not need. Call me on [MOBILE]. My ID number is [ID].
+P-3b3099,N02,2026-10-29,children's frames,2001,M,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح. معك فلان.
+P-d5fef0,N06,2026-10-25,contact lenses,1973,F,delivery_delay,"I was told the contact lenses were ready, but the branch could not find them. Regards, Fulana Call me on [MOBILE]."
+P-80800d,W02,2026-10-11,progressive lenses,1961,M,appointment_wait,أُلغي موعدي دون اتصال ولم يحجز لي أحد موعدًا آخر. رقم الطلب [ORDER]
+P-984d0a,C01,2026-09-27,children's frames,1990,F,billing_refund,The price on the shelf was lower than what I paid for the children's frames.
+P-469436,N06,2026-09-17,progressive lenses,1986,M,frame_or_lens_defect,بدأت الطبقة العازلة في عدسات متعددة البؤر تتقشر بعد عشرة أيام. فلان رقم هويتي [ID] ملاحظة: عملية الساد العام الماضي.
+P-3a76f4,E01,2026-10-22,children's frames,1993,M,frame_or_lens_defect,بدأت الطبقة العازلة في إطار نظارة لطفل تتقشر بعد عشرة أيام. رقم الطلب [ORDER]
+P-29ad83,S01,2026-09-08,frames,1997,F,billing_refund,خُصم المبلغ مرتين عند شراء إطار نظارة في الفرع S01. جوالي [MOBILE] رقم الطلب [ORDER]
+P-3003f4,W02,2026-09-25,children's frames,1967,M,delivery_delay,وُعدت باستلام إطار نظارة لطفل خلال خمسة أيام ومضت ثلاثة أسابيع. جوالي [MOBILE] رقم هويتي [ID]
+P-bb0085,N04,2026-10-30,progressive lenses,1991,F,prescription_error,عدسات متعددة البؤر لا تطابق نتيجة فحص النظر، ولا أستطيع القراءة. اسمي فلانة. أتعالج من اعتلال الشبكية السكري.
+P-7b1f75,E01,2026-10-09,sunglasses,1998,M,staff_conduct,Nobody at the counter would explain the warranty on my sunglasses. My ID number is [ID].
+P-166ce2,W01,2026-09-09,sunglasses,1992,F,billing_refund,السعر المعروض كان أقل من السعر الذي دفعته مقابل نظارة شمسية. جوالي [MOBILE] رقم هويتي [ID] أرجو التحويل إلى الآيبان [IBAN] دفعت بالبطاقة [CARD]
+P-1d785c,N02,2026-10-26,sunglasses,1995,M,appointment_wait,وجدت الفرع مغلقًا في الوقت الذي تظهر فيه صفحة الحجز أنه مفتوح. جوالي [MOBILE]
+P-8c29b2,N06,2026-10-20,contact lenses,1960,M,appointment_wait,أُلغي موعدي دون اتصال ولم يحجز لي أحد موعدًا آخر. فلان رقم الطلب [ORDER]
+P-506157,N06,2026-09-16,progressive lenses,1961,M,frame_or_lens_defect,"One arm of the progressive lenses broke while I was cleaning them. Thanks, Fulan My ID number is [ID]."

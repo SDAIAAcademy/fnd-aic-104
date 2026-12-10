@@ -1,0 +1,653 @@
+{
+  "format": "academy-bank",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q-principles-01",
+      "type": "single",
+      "prompt": "Hamhim collected eye-test booking notes to schedule visits. The sales team now wants to train a model on those notes to predict which customers will buy lenses. Which principle does the new plan raise first?",
+      "options": [
+        "Purpose: the notes would be used for something other than why they were collected",
+        "Breach notice: training a model on the notes counts as a disclosure to report",
+        "Transfer: training a model always sends the notes outside the Kingdom",
+        "Security: the notes must be encrypted before any model may read them"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "The notes were collected to schedule visits; predicting purchases is a new purpose, which needs its own basis before any model is trained.",
+      "misconceptions": [
+        "",
+        "Confuses a planned use with a breach: a breach is an unauthorised disclosure, not a decision of the company",
+        "Assumes every model runs abroad: where the data go depends on where the training runs",
+        "Answers a later question first: security matters, but it does not make the new use allowed"
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": "day1",
+      "session": 1,
+      "slide": "principles-as-questions",
+      "level": "understand",
+      "pool": "practice"
+    },
+    {
+      "id": "q-principles-02",
+      "type": "tf",
+      "prompt": "A company learns that a file of customer records was exposed and that the exposure may harm those customers. Under the implementing regulation it may wait until its own investigation is finished before it notifies the competent authority.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Article 24 of the implementing regulation sets at most 72 hours from becoming aware of the incident; information not yet known is sent as soon as it is available.",
+      "misconceptions": [
+        "Thinks the clock starts when the facts are complete, not when the company becomes aware",
+        ""
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": "day1",
+      "session": 1,
+      "slide": "transfer-and-breach",
+      "level": "understand",
+      "pool": "practice"
+    },
+    {
+      "id": "q-principles-03",
+      "type": "single",
+      "prompt": "The online booking form gets a new free-text box: \"Anything we should know about your eyes?\" What does the box change for the build?",
+      "options": [
+        "Nothing: customers choose what to type, so it is their own decision",
+        "Only retention: free text has to be deleted sooner than other fields",
+        "The form now collects health data, which the Law treats as sensitive",
+        "The whole form becomes Top Secret because one box may hold health data"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Customers will describe conditions in the box; health data is in the Law's sensitive list, so the field needs a stricter basis and stricter handling.",
+      "misconceptions": [
+        "Treats volunteering as consent: data a person types is still collected and processed by the company",
+        "Picks a real principle that is not the first change: the category of the data changes before its retention",
+        "",
+        "Over-classifies by reflex: the level follows the harm of disclosure, and health records sit at Restricted in the policy's examples"
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": "day1",
+      "session": 1,
+      "slide": "health-is-sensitive",
+      "level": "understand",
+      "pool": "practice"
+    },
+    {
+      "id": "q-principles-04",
+      "type": "single",
+      "prompt": "Hamhim's staff portal keeps the door-entry record of every employee, with no end date, \"in case it is useful later\". Which principle does the practice break?",
+      "options": [
+        "Transparency, because the staff are not told that such a record exists",
+        "Retention, because data is kept only as long as its purpose needs",
+        "Accuracy, because old entries may no longer be correct",
+        "Security, because a larger archive is harder to protect"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Keeping records with no end date for an unknown future use breaks the rule that data is kept only as long as the purpose it was collected for requires.",
+      "misconceptions": [
+        "Names a duty that a notice could meet: telling staff about an endless archive does not make it allowed",
+        "",
+        "Names a real duty that does not decide this case: old records can be accurate and still be kept too long",
+        "Names a consequence, not the rule broken: a well-protected archive kept forever is still too long"
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": "day1",
+      "session": 1,
+      "slide": "principles-as-questions",
+      "level": "understand",
+      "pool": "practice"
+    },
+    {
+      "id": "q-classify-01",
+      "type": "single",
+      "prompt": "A branch assistant will answer customers' questions about opening hours. Its data has one field: the opening hours of each branch, as printed on the shop doors. Which register entry fits that field?",
+      "options": [
+        "Restricted, not personal, in-house",
+        "Restricted, personal, none",
+        "Public, personal, external",
+        "Public, not personal, external"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Opening hours are already published and name nobody, so the field is Public and not personal, and Public data may go to the external service.",
+      "misconceptions": [
+        "Treats every company field as internal: data already published to everyone has no disclosure harm",
+        "Applies minimisation to a field the task needs: the assistant cannot answer without the hours",
+        "Thinks branch data is personal: hours describe a shop, not a person",
+        ""
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": "day1",
+      "session": 1,
+      "slide": "four-levels",
+      "level": "apply",
+      "pool": "practice"
+    },
+    {
+      "id": "q-classify-02",
+      "type": "single",
+      "prompt": "Hamhim's training team plans an assistant that writes reminders for staff courses. Under Hamhim's handling rules, which field may it send to the external model service?",
+      "options": [
+        "The titles of the courses in the published catalogue",
+        "The staff number of each person enrolled",
+        "The names of the trainees in each group",
+        "A note on a trainee's hearing aid for the room set-up"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Only Public data may go to a generative AI tool under Hamhim's rules; the published course titles are Public, and the other three fields identify a person.",
+      "misconceptions": [
+        "",
+        "Thinks an internal number is anonymous: a staff number identifies one person to anyone with the staff list",
+        "Thinks a first-name list is harmless: names of trainees are personal data, so they are at least Restricted",
+        "Thinks a practical purpose lowers the level: a note on a hearing aid is health data, whatever it is used for"
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": "day1",
+      "session": 1,
+      "slide": "what-may-leave",
+      "level": "apply",
+      "pool": "practice"
+    },
+    {
+      "id": "q-classify-03",
+      "type": "tf",
+      "prompt": "Under Hamhim's handling rules, a Restricted field may be sent to the external model service once the provider promises in writing not to train on it.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "The external decision is only for Public data that names nobody; a provider's promise does not change a field's level, and Restricted data needed for the task is in-house at most.",
+      "misconceptions": [
+        "Lets the provider's promise decide: the classification of the data, not the contract, sets what may be sent",
+        ""
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": "day1",
+      "session": 1,
+      "slide": "three-rules",
+      "level": "understand",
+      "pool": "practice"
+    },
+    {
+      "id": "q-classify-04",
+      "type": "single",
+      "prompt": "A register for a stock-ordering assistant passes the register linter with no findings. A colleague says the register is therefore ready. What does the clean run show?",
+      "options": [
+        "Every field has the level its disclosure harm calls for",
+        "The register can be shared outside the build team",
+        "No field breaks the five written rules or is left empty",
+        "The decisions are approved by the data owner"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "The linter checks consistency with the written rules and completeness; it cannot know the harm of a field's disclosure, so a register can pass and still be wrong.",
+      "misconceptions": [
+        "Trusts a tool for a judgement it cannot make: the level is a decision about harm, not a pattern",
+        "Confuses passing a check with a change of level: the register itself is internal",
+        "",
+        "Treats a tool run as a sign-off: approval is a person's act, by someone other than the author"
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": "day1",
+      "session": 1,
+      "slide": "three-rules",
+      "level": "analyze",
+      "pool": "practice"
+    },
+    {
+      "id": "q-classify-05",
+      "type": "single",
+      "prompt": "An export of eye-test results has no names or ID numbers, only a code per row, the branch, the test date and an age band. A public forum has posts that name a branch and a date. What should the team do before it chooses the export's level?",
+      "options": [
+        "Classify it Public, because the export holds no direct identifiers",
+        "Try to link the rows to the posts and count the rows matched to one person",
+        "Ask the forum to remove the posts, then classify the export Public",
+        "Replace the row codes with fresh random codes, then classify the export Public"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Whether the rows single people out is an empirical question: a linkage attempt measures it, and pseudonymised rows stay personal data meanwhile.",
+      "misconceptions": [
+        "Equates removing names with anonymisation: the remaining columns can still single a person out",
+        "",
+        "Tries to control data the company does not hold: other public sources remain, and the export is unchanged",
+        "Changes the codes and not the link: the branch, date and age band still match the posts"
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": "day1",
+      "session": 2,
+      "slide": "linkage",
+      "level": "apply",
+      "pool": "practice"
+    },
+    {
+      "id": "q-recall-01",
+      "type": "single",
+      "prompt": "A detection rule is run on a labelled sample with 24 mobile numbers. It finds 18 of them and also flags 3 strings that are not mobile numbers. What is its recall on mobile numbers?",
+      "options": [
+        "0.25",
+        "0.62",
+        "0.75",
+        "0.86"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Recall is the share of the labelled items found: 18 of 24, which is 0.75. The 3 false alarms affect precision, not recall.",
+      "misconceptions": [
+        "Computes the share missed, 6 of 24, instead of the share found",
+        "Subtracts the false alarms from the hits: recall does not count them",
+        "",
+        "Divides by everything flagged, 18 of 21: that is precision"
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": "day1",
+      "session": 2,
+      "slide": "recall-is-measured",
+      "level": "apply",
+      "pool": "practice"
+    },
+    {
+      "id": "q-licence-01",
+      "type": "single",
+      "prompt": "Hamhim fine-tunes a model released under Apache-2.0 and ships the changed model inside a component it gives to a partner company. What does the licence require for this use?",
+      "options": [
+        "Nothing more: Apache-2.0 sets no conditions once a model is changed",
+        "A separate licence, because Apache-2.0 does not allow commercial use",
+        "Releasing the partner's own code under Apache-2.0 as well",
+        "Shipping the licence and the NOTICE file, and marking the changed files"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Section 4 of Apache-2.0 allows redistribution of changed works if the licence is given, changed files carry a notice and the NOTICE file is kept.",
+      "misconceptions": [
+        "Thinks a change ends the licence: the conditions apply to modified works too",
+        "Reads permissive licences as non-commercial: Apache-2.0 allows commercial use",
+        "Confuses a permissive licence with a copyleft one: Apache-2.0 does not require others to release their code",
+        ""
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": "day1",
+      "session": 3,
+      "slide": "permissive-and-notices",
+      "level": "apply",
+      "pool": "practice"
+    },
+    {
+      "id": "q-licence-02",
+      "type": "single",
+      "prompt": "A dataset card gives the licence CC-BY-4.0. The page from which the files are downloaded says \"for research use only\". Hamhim wants to use the dataset in a product. What goes in the licence register?",
+      "options": [
+        "Permitted: the card's licence is the one that counts",
+        "Conditional: settle with the rights holder which terms apply",
+        "Blocked: a research-only term rules out any use inside a product",
+        "Permitted: research terms apply only to universities"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Two statements of terms conflict, so the provenance is unclear; the asset waits on a confirmed licence, recorded as an action with an owner.",
+      "misconceptions": [
+        "Picks the convenient text: when two statements conflict, neither can be assumed to win",
+        "",
+        "Treats an unclear term as a final no: the rights holder may confirm the open licence",
+        "Invents a scope: a research-only term restricts the use, whoever the user is"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": "day1",
+      "session": 3,
+      "slide": "provenance-and-outputs",
+      "level": "analyze",
+      "pool": "practice"
+    },
+    {
+      "id": "q-licence-03",
+      "type": "single",
+      "prompt": "A model card gives its licence as LicenseRef-Vendor-Community-1.0. What does this identifier tell the reviewer to do?",
+      "options": [
+        "Read the full licence text: the identifier is not on the SPDX list",
+        "Treat it as an open licence the SPDX list has approved",
+        "Treat it as Apache-2.0 with the provider's name added",
+        "Allow any use, since a community licence sets no conditions on its users"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "SPDX reserves the LicenseRef- prefix for licences that are not on its list, so the only way to know the terms is to read the text in full.",
+      "misconceptions": [
+        "",
+        "Takes the identifier's form for an approval: the prefix means the opposite",
+        "Guesses the terms from a familiar licence: a custom licence may add any restriction",
+        "Reads the word community as permission: custom model licences often restrict use"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": "day1",
+      "session": 3,
+      "slide": "spdx-identifiers",
+      "level": "understand",
+      "pool": "practice"
+    },
+    {
+      "id": "q-licence-04",
+      "type": "tf",
+      "prompt": "According to the US Copyright Office's 2025 report, a reply generated entirely by a model, with no human edits, is protected by copyright held by the person who wrote the prompt.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "The report concludes that, with current generally available technology, prompts alone do not give enough human control to make the user the author of the output.",
+      "misconceptions": [
+        "Treats writing a prompt as authorship of the output: the report finds prompts alone are not enough",
+        ""
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": "day1",
+      "session": 3,
+      "slide": "provenance-and-outputs",
+      "level": "understand",
+      "pool": "practice"
+    },
+    {
+      "id": "q-ethics-01",
+      "type": "single",
+      "prompt": "A company's model scores every job applicant and rejects the lowest scores with no person looking at them. Which risk level of the AI Ethics Principles fits it best?",
+      "options": [
+        "Little or no risk",
+        "Limited risk",
+        "High risk",
+        "Unacceptable risk"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "The system decides, on its own, about a person's access to work, a matter of basic rights; the principles require conformity assessments before and after use for such systems.",
+      "misconceptions": [
+        "Judges by the technology, not by the decision: a simple score can decide about a person's livelihood",
+        "Treats a human-free decision as routine: limited risk covers systems that do not decide about people's rights",
+        "",
+        "Places it among the forbidden uses: the principles name social profiling, exploitation of children and distortion of behaviour there"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": "day2",
+      "session": 1,
+      "slide": "risk-tiers",
+      "level": "understand",
+      "pool": "practice"
+    },
+    {
+      "id": "q-ethics-02",
+      "type": "single",
+      "prompt": "A stock assistant suggests how many frames each branch should reorder; a buyer approves each order. Which item turns the Reliability & Safety principle into a build check?",
+      "options": [
+        "A line in the design document saying the assistant is reliable",
+        "A course on software testing for every developer on the team",
+        "The model rating its own confidence beside each order it suggests to buyers",
+        "Last year's orders replayed on each release, blocked above an error limit"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "A check is something that can fail and leaves evidence: a replay of known orders with an agreed error limit can block a release, and its report is the evidence.",
+      "misconceptions": [
+        "Takes a statement for a check: a sentence in a document cannot fail",
+        "Takes an activity for a check: a course changes people, not the evidence of this build",
+        "Asks the system to judge itself: the model's own confidence is not evidence that it is right",
+        ""
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": "day2",
+      "session": 1,
+      "slide": "principle-to-check",
+      "level": "understand",
+      "pool": "practice"
+    },
+    {
+      "id": "q-ethics-03",
+      "type": "single",
+      "prompt": "In a mapping table, the developer who wrote the privacy check is also named as the person who signs it off. What is the problem?",
+      "options": [
+        "The check needs a second owner from another team",
+        "No one other than the author confirms the check",
+        "The developer should not have written the check",
+        "Privacy checks may only be signed off by a lawyer"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Segregation of duties: the reviewer is someone other than the owner, so a check is confirmed by a person who did not build it.",
+      "misconceptions": [
+        "Adds owners instead of a reviewer: two owners still leave nobody to confirm the work",
+        "",
+        "Blames the author: a developer may write a check; the problem is who signs it off",
+        "Invents a rule: the reviewer must be independent of the owner, not of a profession"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": "day2",
+      "session": 1,
+      "slide": "owner-and-reviewer",
+      "level": "understand",
+      "pool": "practice"
+    },
+    {
+      "id": "q-ethics-04",
+      "type": "tf",
+      "prompt": "A customer disclosure that says \"An officer reviews every reply before it is sent\" is supported only if the build pack shows that no reply can be sent without an officer's approval.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Each sentence of a disclosure must be true of the build; the pack has to show the approval step that the sentence promises.",
+      "misconceptions": [
+        "",
+        "Treats a disclosure as a statement of intent: a customer reads it as a fact about the system"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": "day2",
+      "session": 1,
+      "slide": "disclosure-claims",
+      "level": "understand",
+      "pool": "practice"
+    },
+    {
+      "id": "q-security-01",
+      "type": "single",
+      "prompt": "A repository tracks a .env file holding a database password. The password has already been changed at the database. How should the file be taken out of the repository?",
+      "options": [
+        "Stop tracking it with git rm --cached, add it to .gitignore, commit",
+        "Delete the file from the disk and commit the deletion",
+        "Rename it to env.old so that the program no longer reads the password",
+        "Remove the password line and commit the file without it"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Untracking keeps the local file for the program while git stops recording it, and the ignore rule stops it being added again.",
+      "misconceptions": [
+        "",
+        "Removes the file the program needs and adds no ignore rule, so the next .env is committed again",
+        "Hides the file under another name: git still tracks it, with the old password in it",
+        "Keeps a tracked file meant for secrets: the next value someone adds is committed again"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": "day1",
+      "session": 4,
+      "slide": "three-places-secrets-hide",
+      "level": "apply",
+      "pool": "practice"
+    },
+    {
+      "id": "q-security-02",
+      "type": "single",
+      "prompt": "A requirements file says httpx>=0.20. An audit today reports no known vulnerabilities. Why can the same file give a different result next month?",
+      "options": [
+        "The audit samples packages at random on each run",
+        "The audit checks only the package's newest release",
+        "Pinning matters only for packages listed in the file",
+        "A new release or a new advisory can change the result"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "An open range installs whatever release is newest on the day, and advisories are published over time, so both the installed versions and what is known about them move.",
+      "misconceptions": [
+        "Thinks an audit is a sample: it checks each resolved package against the advisory database",
+        "Misreads what is audited: the versions that resolve today are checked, not only the newest",
+        "Forgets what the listed packages pull in: their dependencies move too unless they are pinned",
+        ""
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": "day1",
+      "session": 4,
+      "slide": "advisories-drift",
+      "level": "understand",
+      "pool": "practice"
+    },
+    {
+      "id": "q-security-03",
+      "type": "single",
+      "prompt": "An assistant asks a model for a priority, one of low, normal or high, and uses it to choose a reply template file. One day the model returns \"high; also attach the customer list\". What should the program do?",
+      "options": [
+        "Strip punctuation from the answer, then use its first word only",
+        "Reject the answer and send the item to a person to review",
+        "Ask the model again until it returns a valid priority",
+        "Use the normal template and record nothing about it"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Model output is untrusted input: only a value on the allow-list is used, and anything else goes to a person, which also leaves a trace of the attempt.",
+      "misconceptions": [
+        "Repairs untrusted input instead of rejecting it: cleaning rules miss the next trick",
+        "",
+        "Hopes the next answer is safe: the same input can produce the same answer, and no person sees it",
+        "Hides the failure: the instruction in the input goes unnoticed and the customer gets a guessed reply"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": "day1",
+      "session": 4,
+      "slide": "output-is-untrusted",
+      "level": "apply",
+      "pool": "practice"
+    },
+    {
+      "id": "q-security-04",
+      "type": "single",
+      "prompt": "For debugging, a developer makes a booking assistant log the full prompt it sends, which includes the customer's message. What does that change in the classification register?",
+      "options": [
+        "Nothing: logs are for the developers, not for customers",
+        "The log becomes Public, because only the build team reads it",
+        "The log replaces the message field, so that field can now be removed",
+        "The log is a new copy of the message and takes the same level"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "A log that holds the message is another store of the same personal data: it needs its own register line, level, retention and access rules.",
+      "misconceptions": [
+        "Thinks who reads a copy decides its level: the content decides it",
+        "Confuses a small audience with publication: the build team reading it does not make it Public",
+        "Treats the log as a move, not a copy: both stores now hold the message",
+        ""
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": "day1",
+      "session": 4,
+      "slide": "logs-are-copies",
+      "level": "apply",
+      "pool": "practice"
+    },
+    {
+      "id": "q-security-05",
+      "type": "tf",
+      "prompt": "A scan report that shows only the first four characters of each secret and a fingerprint of it can be shared with a reviewer without handing over the secrets themselves.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Four characters and a fingerprint let the reviewer match a finding to a rotation record, but are not enough to use the secret.",
+      "misconceptions": [
+        "",
+        "Thinks any trace of a secret exposes it: a fingerprint cannot be turned back into the value"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": "day1",
+      "session": 4,
+      "slide": "rotate-first",
+      "level": "understand",
+      "pool": "practice"
+    }
+  ]
+}

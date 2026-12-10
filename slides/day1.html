@@ -1,0 +1,565 @@
+<!-- ======================= OPENING ======================= -->
+<section class="slide title" id="title" data-auto="title">
+  <aside class="notes"><p>Welcome the room and introduce yourself. Calibrating question: "Who has shipped something that sent data to an outside service?" Most hands up is normal: nearly every build does. The course assumes FND-PRG-102 or equivalent: participants can use git and run a Python script with uv. Today is long: four sessions of about 108 minutes, each about 48 of ideas and checkpoint and a 60-minute lab. Breaks are yours: press B.</p></aside>
+</section>
+
+<section class="slide" id="one-build-five-checks" data-label="The course">
+  <div class="kicker">The course at a glance</div>
+  <h2>One assistant, made responsible before a line of it is written</h2>
+  <div class="cols cols-3 gap-s">
+    <div class="card c-teal"><h4>Day 1 · Before the code</h4><p class="small mb0">Classify its data, test what masking hides, read the licences, clean the repository.</p></div>
+    <div class="card c-coral"><h4>Day 2 · Half a day</h4><p class="small mb0">Seven ethics principles become checks and a disclosure; then the scenario check.</p></div>
+    <div class="card c-purple"><h4>Follow-up · The review</h4><p class="small mb0">Your responsible build pack, defended in ten minutes the week after.</p></div>
+  </div>
+  <div class="callout tip mt"><b>Five labs, one pack.</b> Each lab produces one part of the build pack the review scores.</div>
+  <aside class="notes"><p>Name the five labs in order: classification register, detection and a re-identification attempt, licence register, repository clean-up, ethics mapping and disclosure. The pack also holds the annotated brief from Lab 1.1. Assessment: the AI-off scenario check counts 30%, the pack with its review 70%; to pass, 70% overall and no highest-sensitivity field misclassified.</p></aside>
+</section>
+
+<section class="slide" id="ai-policy-by-lab" data-label="AI policy">
+  <div class="kicker">How AI tools are used in this course</div>
+  <h2>Each lab states how much help an AI assistant may give</h2>
+  <table class="t small">
+    <tr><th>Level</th><th>Where</th><th>What it means</th></tr>
+    <tr><td><b>AI-off</b></td><td>Lab 1.1, the scenario check</td><td>Your own judgement, on paper or in a CSV</td></tr>
+    <tr><td><b>AI-tutor</b></td><td>Labs 1.2, 1.3, 1.4</td><td>Explain a clause, a pattern or a scan report; no data pasted in</td></tr>
+    <tr><td><b>AI-full</b></td><td>The disclosure in Lab 2.1</td><td>May draft it; you check each sentence against the pack</td></tr>
+  </table>
+  <div class="callout warn mt"><b>Only Public data goes into a generative AI tool.</b> The course data is synthetic, but you practise the habit as if it were real.</div>
+  <aside class="notes"><p>The three levels come from the catalog entry: AI-off for the scenario check and the classification register, AI-tutor for licences and scan output, AI-full for drafting the disclosure. Lab 1.2's level is the course's choice: AI-tutor for the regular expressions only. The rule on Public data follows SDAIA's Generative AI Guidelines for Government, section 3.5: staff of government entities must not enter data classified Restricted or higher, and use is limited to data classified Public. Source: SDAIA, Generative Artificial Intelligence Guidelines for Government (2025), 3.5.</p></aside>
+</section>
+
+<section class="slide" id="hamhim-optics" data-label="Case study">
+  <div class="kicker">One case study, both days</div>
+  <h2>Hamhim Optics plans a complaint-triage assistant</h2>
+  <p class="lead">A fictional private chain of about 30 optical branches. The build team wants an assistant that reads each complaint, suggests a category and drafts a reply.</p>
+  <div class="cols cols-3 gap-s mt-s">
+    <div class="card c-teal flat"><h4>The complaints</h4><p class="small mb0">400 synthetic complaints, Arabic and English, some quoting prescriptions and eye conditions.</p></div>
+    <div class="card c-cyan flat"><h4>The plan</h4><p class="small mb0">A ten-line build brief, a 24-field inventory, four candidate models and datasets.</p></div>
+    <div class="card c-coral flat"><h4>The repository</h4><p class="small mb0">A first version built in a hurry, with its problems still in it.</p></div>
+  </div>
+  <aside class="notes"><p>Everything is synthetic and generated with seed 104 by labs/_tools/prepare_data.py. Every national ID, mobile, IBAN and card number in the files is invalid on purpose (wrong length or failing check digit), so nothing can match a real person. People appear by first name or by role only: the complaints lead, the developer, the data protection officer, the quality reviewer, the security officer. Hamhim is private: say now that the national classification policy and the government guideline are Hamhim's own rules by adoption, and that the Personal Data Protection Law applies to it directly.</p></aside>
+</section>
+
+<section class="slide" id="setup-check" data-label="Setup">
+  <div class="kicker">Before Session 1 reaches its lab</div>
+  <h2>Run the setup check: three tools and the case files</h2>
+  <div class="cols cols-2">
+    <ul class="bullets">
+      <li><b>git</b> and <b>uv</b> installed; Python comes through uv</li>
+      <li>The course repository cloned; every lab runs from <code>labs/</code></li>
+      <li>The setup check reads every case file and prints <b>setup: ready</b></li>
+      <li>Lab 1.4 needs the network once: two small packages and a public advisory database</li>
+    </ul>
+    <pre class="code s" data-file="terminal"><code class="language-bash">git clone https://github.com/SDAIAAcademy/fnd-aic-104
+cd fnd-aic-104/labs
+uv run tools/setup_check.py</code></pre>
+  </div>
+  <aside class="notes"><p>Make everyone run it now. Common failures: uv not on the path (reopen the terminal after installing), a proxy that blocks package downloads (Lab 1.4's audit then fails; pair with a neighbour), an old git. No model key is needed anywhere: the triage repository uses a scripted stand-in model.</p></aside>
+</section>
+
+<section class="slide" id="agenda" data-auto="agenda"></section>
+
+<!-- ======================= SESSION 1 ======================= -->
+<section class="slide section" id="s1" data-auto="section" data-session="1"></section>
+
+<section class="slide" id="where-personal-data-goes" data-label="Data paths" data-lo="LO1">
+  <div class="kicker">Before any principle: follow the data</div>
+  <h2>An assistant copies personal data into more places than the form</h2>
+  <div class="flow">
+    <div class="step c-navy"><b>1 · Form</b>what the person types</div>
+    <div class="arrow">→</div>
+    <div class="step c-teal"><b>2 · Prompt</b>sent to a model</div>
+    <div class="arrow">→</div>
+    <div class="step c-cyan"><b>3 · Reply</b>stored with the case</div>
+    <div class="arrow">→</div>
+    <div class="step c-coral"><b>4 · Log</b>kept for debugging</div>
+    <div class="arrow">→</div>
+    <div class="step c-purple"><b>5 · Training</b>if anyone keeps it</div>
+  </div>
+  <div class="callout warn mt"><b>What goes wrong.</b> Teams review the form and forget steps 2 to 5: each is a copy with its own place, its own reader and its own retention.</div>
+  <aside class="notes"><p>Ask the room for one more copy the flow misses. Typical answers: the provider's own logs, an error tracker, a backup, a screenshot in a ticket. Every copy is a processing operation under the Personal Data Protection Law, whose definition of processing covers collecting, recording, storing, using, transmitting and destroying, among others (Article 1). Sources: Personal Data Protection Law, Article 1.</p></aside>
+</section>
+
+<section class="slide" id="principles-as-questions" data-label="Principles" data-lo="LO1">
+  <div class="kicker">The Personal Data Protection Law, as build questions</div>
+  <h2>Nine questions a build brief must answer</h2>
+  <table class="t small">
+    <tr><th>Principle</th><th>The question for the build</th><th>Where</th></tr>
+    <tr><td>Lawful basis</td><td>Consent, or which exception?</td><td>Art. 5, 6</td></tr>
+    <tr><td>Purpose</td><td>Is this use the purpose we collected for?</td><td>Art. 5, 10, 11</td></tr>
+    <tr><td>Minimisation</td><td>Is each field the minimum needed?</td><td>Art. 11</td></tr>
+    <tr><td>Retention</td><td>When is it destroyed?</td><td>Art. 18</td></tr>
+    <tr><td>Transfer</td><td>Does any copy leave the Kingdom?</td><td>Art. 29</td></tr>
+    <tr><td>Security</td><td>What protects each copy?</td><td>Art. 19</td></tr>
+    <tr><td>Breach notice</td><td>Who is told, and how fast?</td><td>Art. 20</td></tr>
+    <tr><td>Transparency</td><td>Does the notice say what the assistant does?</td><td>Art. 12, 13</td></tr>
+    <tr><td>Rights</td><td>Can a person see, correct, ask to destroy?</td><td>Art. 4</td></tr>
+  </table>
+  <aside class="notes"><p>This is the annotation key of Lab 1.1's first step, as questions, not answers. Do not walk the brief's lines now. Point out the order: lawful basis first, because a missing basis cannot be fixed by security. Sources: Personal Data Protection Law (SDAIA's published text), Articles 4, 5, 6, 10, 11, 12, 13, 18, 19, 20, 29; the English and Arabic editions were compared for Articles 1, 4 to 6, 10 to 13, 18 to 20 and 29.</p></aside>
+</section>
+
+<section class="slide" id="health-is-sensitive" data-label="Sensitive data" data-lo="LO1 LO2">
+  <div class="kicker">One category changes the lawful basis</div>
+  <h2>Health data is sensitive data, and legitimate interest does not cover it</h2>
+  <div class="cols cols-2">
+    <div class="stack">
+      <div class="card c-coral flat"><h4>Sensitive data</h4><p class="small mb0">The Law's list includes health data, genetic and biometric data for identification, beliefs, ethnic origin, and security and criminal data.</p></div>
+      <div class="card c-teal flat"><h4>Legitimate interest</h4><p class="small mb0">An exception to consent, available only when no sensitive data is processed and the person's rights are not prejudiced.</p></div>
+    </div>
+    <div class="card c-navy tint"><h4>In an HR leave assistant</h4><p class="small mb0">A sick-leave note says why someone was absent. The leave dates alone are personal; the note is health data. One field moves the whole flow onto a different basis.</p></div>
+  </div>
+  <aside class="notes"><p>The HR example is a parallel case, not Hamhim's: participants classify Hamhim's fields themselves in the lab. Ask: where could health data hide in a complaint about glasses? Let them answer only in general terms. Sources: Personal Data Protection Law, Article 1 (definition 11, «البيانات الحساسة») and Article 6, paragraph 4.</p></aside>
+</section>
+
+<section class="slide" id="transfer-and-breach" data-label="Transfer, breach" data-lo="LO1">
+  <div class="kicker">Two clocks a build must plan for</div>
+  <h2>A copy that leaves the Kingdom has conditions; a leak has 72 hours</h2>
+  <div class="cols cols-2">
+    <div class="card c-cyan"><h4>Transfer</h4><p class="small mb0">Allowed for listed purposes and under conditions: no harm to national security or vital interests, an adequate level of protection abroad, and only the minimum personal data needed. A provider that does not name its country is a transfer until it does.</p></div>
+    <div class="card c-coral"><h4>Breach notice</h4><p class="small mb0">The controller notifies the competent authority within 72 hours of becoming aware, when the incident may harm the data or the person, and tells the person without undue delay when it may harm them.</p></div>
+  </div>
+  <aside class="notes"><p>Teams plan neither. For transfer, the action is an inventory: where is each copy processed, in writing. For breach, the action is a runbook with a named person, not "the team lead will decide later". Sources: Personal Data Protection Law, Article 29 (English and Arabic compared); Implementing Regulation of the Personal Data Protection Law, Article 24 (Arabic and English compared: «خلال مدة لا تتجاوز (72) ساعة»).</p></aside>
+</section>
+
+<section class="slide" id="four-levels" data-label="Four levels" data-lo="LO2">
+  <div class="kicker">The national Data Classification Policy</div>
+  <h2>The level follows the harm that disclosure would do</h2>
+  <table class="t small">
+    <tr><th>Level</th><th>Impact</th><th>Examples the policy gives</th></tr>
+    <tr><td>Top Secret</td><td>High</td><td>National interests, exceptionally serious and irreparable harm</td></tr>
+    <tr><td>Secret</td><td>Medium</td><td>Serious harm, such as significant harm to a group of people's lives</td></tr>
+    <tr class="hl"><td>Restricted</td><td>Low</td><td>Personally identifiable information, an individual's medical file, internal procedures, security designs</td></tr>
+    <tr><td>Public</td><td>None</td><td>Published reports, announcements, anything on the organisation's website</td></tr>
+  </table>
+  <p class="xsmall muted mt-s">The policy applies to public entities. Hamhim is private and adopts the four levels as its own rule.</p>
+  <aside class="notes"><p>"Low impact" still means harm: a leaked medical file harms a person. Restricted has three sub-levels (A, B, C) by how wide the impact is; the labs do not need them. Note the Arabic: Top Secret «سري للغاية», Secret «سري», Restricted «مقيد», Public «عام». Sources: Data Classification Policy (National Data Management Office, SDAIA), section 1.3, Table 1, English and Arabic compared.</p></aside>
+</section>
+
+<section class="slide" id="three-rules" data-label="Three rules" data-lo="LO2">
+  <div class="kicker">Rules that settle most fields</div>
+  <h2>Personal means Restricted at least; unclassified means Restricted; the highest part wins</h2>
+  <div class="cols cols-3 gap-s">
+    <div class="card c-teal"><h4>Personal</h4><p class="small mb0">Names, ID numbers, phone and account numbers sit in the policy's Restricted examples. No name is needed: a date and a place can single someone out.</p></div>
+    <div class="card c-amber"><h4>Not yet classified</h4><p class="small mb0">Data nobody has classified is treated as Restricted until someone does.</p></div>
+    <div class="card c-coral"><h4>The highest part</h4><p class="small mb0">A set that mixes levels takes the highest. A Public list in one prompt with one Restricted record makes a Restricted prompt.</p></div>
+  </div>
+  <aside class="notes"><p>The third rule is the policy's fourth principle, "Highest Level of Protection"; the second is in its section 1.4 on controls. Ask the room to classify a prompt made of a published holiday calendar and one employee's leave request: Restricted. The Arabic reads the same: principle 4 «المستوى الأعلى من الحماية», and section 1.4 treats unclassified data as «مقيّدة» until it is classified. Sources: Data Classification Policy, principle 4 and section 1.4, English and Arabic compared.</p></aside>
+</section>
+
+<section class="slide" id="what-may-leave" data-label="External services" data-lo="LO2">
+  <div class="kicker">The decision the lab asks for</div>
+  <h2>Only Public data that names nobody may reach an external model service</h2>
+  <table class="t small">
+    <tr><th>Field is</th><th>Decision</th></tr>
+    <tr><td>Public, names nobody</td><td><b>external</b>: may go to the outside service</td></tr>
+    <tr><td>Restricted, needed for the task</td><td><b>in-house</b>: only a model Hamhim serves, or one under a contract keeping data in the Kingdom and out of training</td></tr>
+    <tr><td>Not needed, or Secret and above</td><td><b>none</b>: reaches no model</td></tr>
+  </table>
+  <div class="callout note mt"><b>Whose rule.</b> The government guideline tells staff of government entities to keep data classified Restricted or higher out of generative AI tools and to use them on Public data. The table is Hamhim's own rule built on it.</div>
+  <aside class="notes"><p>"None" is the most common right answer, and the cheapest: a field the task does not need is a field nobody has to protect in a prompt. The guideline's Arabic lists the levels as «مقيد، وسري، وسري للغاية»; the English edition writes "confidential" for Secret. Sources: SDAIA, Generative AI Guidelines for Government, 3.5, items 1 and 3, English and Arabic compared.</p></aside>
+</section>
+
+<section class="slide" id="worked-hr-register" data-label="Worked example" data-lo="LO2">
+  <div class="kicker">A parallel example: an HR leave assistant</div>
+  <h2>Four fields, four answers, each with a reason</h2>
+  <table class="t small">
+    <tr><th>Field</th><th>Level</th><th>Personal</th><th>Sensitive</th><th>Decision</th></tr>
+    <tr><td>Published public-holiday calendar</td><td>Public</td><td>no</td><td>no</td><td>external</td></tr>
+    <tr><td>Leave dates of one employee</td><td>Restricted</td><td>yes</td><td>no</td><td>in-house</td></tr>
+    <tr><td>Sick-leave note</td><td>Restricted</td><td>yes</td><td>yes</td><td>none</td></tr>
+    <tr><td>Payroll account number</td><td>Restricted</td><td>yes</td><td>no</td><td>none</td></tr>
+  </table>
+  <p class="small mt-s">The note is <b>none</b>, not in-house: the assistant schedules cover; it never needs the reason for an absence.</p>
+  <aside class="notes"><p>Walk one row aloud with its reason, then let pairs argue the account number: personal, Restricted, and not needed for scheduling, so none. This example belongs to another department on purpose: Hamhim's 24 fields are the lab's work, with Hamhim's own handling rules in labs/data/handling_rules.md.</p></aside>
+</section>
+
+<section class="slide" id="check-classify" data-lo="LO2">
+  <div class="kicker">Checkpoint</div>
+  <h2>Which decision fits this field?</h2>
+  <div class="quiz" data-type="single" data-lo="LO2">
+    <p class="lead">An HR assistant drafts shift rosters. One field is the employee's emergency contact: a relative's name and mobile number. Which entry belongs in the register?</p>
+    <div class="opts">
+      <div class="opt" data-why="Treats the relative as outside the law: a relative's name and number are personal data about that relative">Public, not personal, external</div>
+      <div class="opt" data-why="Confuses sensitivity with need: Restricted data may be in-house only when the task uses it, and rosters do not">Restricted, personal, in-house</div>
+      <div class="opt" data-ok>Restricted, personal, none</div>
+      <div class="opt" data-why="Reads 'family' as a sensitive category: the Law's sensitive list names health, beliefs and similar, not contacts">Restricted, sensitive, none</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> The number identifies a person, so it is Restricted and personal; drafting rosters never needs it, so minimisation makes it none.</div>
+  </div>
+  <aside class="notes"><p>Answer: C. If many choose B, ask what the roster would do with the number. If many choose D, return to the sensitive-data slide: sensitivity is a defined list, not a feeling.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-1-1" data-auto="lab" data-lab="1.1">
+  <aside class="notes"><p>AI-off: assistants closed. Walk the room during the classification step and ask "what harm, to whom?" for any field a pair is stuck on. The linter cannot know a field's right level: a register can pass and still be wrong, which is why the last step compares with a neighbour. Typical trouble: CSV saved with a different separator by a spreadsheet; ask them to save as CSV UTF-8. Nothing in later labs depends on this register: Lab 1.2 starts from supplied files.</p></aside>
+</section>
+
+<!-- ======================= SESSION 2 ======================= -->
+<section class="slide section" id="s2" data-auto="section" data-session="2" data-label="Session 2 · Masking"></section>
+
+<section class="slide" id="debrief-1-1" data-label="Debrief 1.1" data-lo="LO1 LO2">
+  <div class="kicker">Debrief · Lab 1.1</div>
+  <h2>Most of Hamhim's fields reach no model at all</h2>
+  <div class="cols cols-3 gap-s">
+    <div class="stat center"><div class="big">14</div><div class="lbl">of 24 fields: none</div></div>
+    <div class="stat center"><div class="big">6</div><div class="lbl">in-house</div></div>
+    <div class="stat center"><div class="big">4</div><div class="lbl">external, all published</div></div>
+  </div>
+  <div class="callout warn mt"><b>The disputed seven.</b> Complaint text, national ID, prescription, eye-condition note, IBAN, card number and the request log are the highest-sensitivity fields: none may be Public or external.</div>
+  <aside class="notes"><p>Numbers from the reference register (labs/solutions/D1_1_register.csv). Ask two pairs that disagreed to state both reasons. The complaint text is the hard one: it is needed, personal and sometimes sensitive, so in-house only, and this session tests whether masking could change that. Brief annotations to settle aloud: line 4 (an unnamed country is a transfer until shown otherwise), line 5 (a new purpose, training), line 8 (72 hours).</p></aside>
+</section>
+
+<section class="slide" id="rules-find-shapes" data-label="Detection" data-lo="LO2">
+  <div class="kicker">Personal data detection, the simple way</div>
+  <h2>A rule finds the shape of an identifier, not its meaning</h2>
+  <div class="cols cols-2">
+    <pre class="code s" data-file="rules.py"><code class="language-python">RULES = {
+    "email":  r"[\w.+-]+@[\w-]+\.[\w.]+",
+    "mobile": r"(?&lt;!\d)05\d{7}(?!\d)",
+}
+# HR message: "call me on 053214768"
+# found: mobile 053214768</code></pre>
+    <div class="stack">
+      <div class="card c-teal flat"><h4>Cheap and local</h4><p class="small mb0">Runs on a laptop; the text never leaves it.</p></div>
+      <div class="card c-coral flat"><h4>Literal</h4><p class="small mb0">It finds exactly the forms you wrote, and nothing else.</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p>The course's synthetic mobiles are one digit short on purpose (05 and 7 digits), so the rule on the slide is the course's, not a production rule, which would expect 05 and 8 digits. Tool slot: personal data detection, for example Presidio or regular-expression rules. Presidio's recognisers for names use a language model the house rules do not let us download, and the course text is half Arabic, so the labs use rules.</p></aside>
+</section>
+
+<section class="slide" id="recall-is-measured" data-label="Recall" data-lo="LO2">
+  <div class="kicker">How good is a detector?</div>
+  <h2>Recall is measured on labelled text, one type at a time</h2>
+  <div class="cols cols-2">
+    <table class="t small">
+      <tr><th>Labelled in 5 HR messages</th><th>Found?</th></tr>
+      <tr><td><code>053214768</code></td><td>yes</td></tr>
+      <tr><td><code>053 214 768</code></td><td>no</td></tr>
+      <tr><td><code>٠٥٣٢١٤٧٦٨</code></td><td>no</td></tr>
+      <tr><td>an e-mail</td><td>yes</td></tr>
+      <tr><td>an e-mail</td><td>yes</td></tr>
+    </table>
+    <div class="stack">
+      <div class="stat center"><div class="big">1 of 3</div><div class="lbl">mobile recall 0.33</div></div>
+      <div class="stat center"><div class="big">2 of 2</div><div class="lbl">e-mail recall 1.00</div></div>
+    </div>
+  </div>
+  <aside class="notes"><p>An overall figure (3 of 5) hides that the detector fails on two of three written forms of a mobile. Always report recall per type. The labelled set must contain the forms people really write: spaces, the international prefix, Arabic-Indic digits. These five messages are invented for the slide; the lab measures 133 labelled items in 60 complaints.</p></aside>
+</section>
+
+<section class="slide" id="what-rules-miss" data-label="Limits of rules" data-lo="LO2">
+  <div class="kicker">What no pattern will catch</div>
+  <h2>Names and health details have no shape</h2>
+  <div class="cols cols-3 gap-s">
+    <div class="card c-coral"><h4>Names</h4><p class="small mb0">"Thanks, Fulana" and «أنا فلانة» have no pattern a rule can rely on.</p></div>
+    <div class="card c-purple"><h4>Health</h4><p class="small mb0">A keyword list finds the words on the list. A new phrasing walks past it.</p></div>
+    <div class="card c-amber"><h4>Context</h4><p class="small mb0">"The tall optometrist at the north branch" names someone without a name.</p></div>
+  </div>
+  <div class="callout warn mt"><b>What goes wrong.</b> A detector reported as "96% recall" counts identifiers only. The text it passes still names and diagnoses people.</div>
+  <aside class="notes"><p>The lab will show this on its own numbers; do not give them. Ask the room what kind of personal data a complaint about glasses could carry without any number in it. Lead into masking: if detection is incomplete, what does masking promise?</p></aside>
+</section>
+
+<section class="slide" id="pseudonymised-is-personal" data-label="Pseudonymisation" data-lo="LO1 LO2">
+  <div class="kicker">The national guideline on masking</div>
+  <h2>Pseudonymised data is still personal data</h2>
+  <div class="cols cols-2">
+    <div class="card c-teal"><h4>Pseudonymisation · «الترميز»</h4><p class="small mb0">Identifiers replaced by codes; the key kept apart. It protects, and the data remains personal data under the Law.</p></div>
+    <div class="card c-navy"><h4>Anonymisation · «إخفاء الهوية»</h4><p class="small mb0">Re-identification made impossible and checked by an impact assessment. Only then is the data outside the Law.</p></div>
+  </div>
+  <div class="callout note mt"><b>For the register.</b> Masking does not move a field from Restricted to Public by itself. Evidence has to.</div>
+  <aside class="notes"><p>Quote the idea, not the text: the guideline says pseudonymised data is considered personal data because it may, one way or another, identify a person, and that anonymisation requires irreversibility and an assessment of re-identification. Sources: SDAIA, Personal Data Destruction, Anonymization and Pseudonymisation Guideline, sections Second and Third, English and Arabic compared. Keyed hashing and k-anonymity are taught in DEV-SEC-303.</p></aside>
+</section>
+
+<section class="slide" id="linkage" data-label="Linkage" data-lo="LO2">
+  <div class="kicker">How masking is undone</div>
+  <h2>Join the masked rows to anything public on what they still share</h2>
+  <div class="flow">
+    <div class="step c-navy"><b>Masked export</b>code · team · date · reason</div>
+    <div class="arrow">→</div>
+    <div class="step c-amber"><b>Join on</b>team and date</div>
+    <div class="arrow">→</div>
+    <div class="step c-teal"><b>Public post</b>"Back at the north office after my leave on 3 May! Fulana"</div>
+  </div>
+  <div class="callout warn mt"><b>One match, one name.</b> When a team and a date fit one post only, the code now has a name, and the leave reason with it.</div>
+  <aside class="notes"><p>The HR example is invented for the slide. The columns that make linkage possible are rarely the ones the task needs: ask which of "team" and "date" a scheduling assistant actually uses. Also say that a wrong match is a harm of its own: it pins a record on the wrong person. The lab counts both right and wrong links against the generator's truth.</p></aside>
+</section>
+
+<section class="slide" id="check-masking" data-lo="LO2 LO1" data-label="Checkpoint">
+  <div class="kicker">Checkpoint</div>
+  <h2>Can the masked file go out?</h2>
+  <div class="quiz" data-type="single" data-lo="LO2">
+    <p class="lead">An HR team masks names and ID numbers in a leave export. The file still has team, date and leave type. A colleague wants to send it to an external AI service. What is the sound answer?</p>
+    <div class="opts">
+      <div class="opt" data-ok>Not as Public: it is still personal data until linkage is ruled out</div>
+      <div class="opt" data-why="Equates masking with anonymisation: codes keep the rows personal under the guideline">Yes: without names or IDs it is no longer personal data</div>
+      <div class="opt" data-why="Moves the problem to the provider: the classification of the data, not the provider's promise, decides what may be sent">Yes, once the provider promises in writing not to train any model on it</div>
+      <div class="opt" data-why="Assumes a higher level fixes the problem: leave data is Restricted, and the decision follows the level and the need">Only after classifying it as Secret</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> Team, date and leave type can single people out; pseudonymised data stays personal, so the file stays Restricted and in-house.</div>
+  </div>
+  <aside class="notes"><p>Answer: A. If B is popular, return to the guideline slide. If C is popular, ask what the provider's promise does to the classification: nothing.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-1-2" data-auto="lab" data-lab="1.2">
+  <aside class="notes"><p>AI-tutor for patterns only; no complaint text into an assistant. Watch for rules that match too much (a 9-digit pattern that also swallows order numbers) and for edits that break the Python file: detect_pii.py prints a clear message instead of a traceback. On Windows terminals the Arabic in --show-misses prints correctly; if a terminal shows boxes, the counts are still right. The linkage step needs no code: it is two runs of link_reviews.py and a decision.</p></aside>
+</section>
+
+<!-- ======================= SESSION 3 ======================= -->
+<section class="slide section" id="s3" data-auto="section" data-session="3"></section>
+
+<section class="slide" id="debrief-1-2" data-label="Debrief 1.2" data-lo="LO2">
+  <div class="kicker">Debrief · Lab 1.2</div>
+  <h2>Every identifier found, and 49 people named anyway</h2>
+  <div class="bars">
+    <div class="row"><span>Identifiers, reference rules</span><div class="bar c-teal" style="--w:100%"></div><span class="val">1.00</span></div>
+    <div class="row"><span>Health details</span><div class="bar c-amber" style="--w:72%"></div><span class="val">0.72</span></div>
+    <div class="row"><span>Names</span><div class="bar c-coral" style="--w:20%"></div><span class="val">0.20</span></div>
+  </div>
+  <p class="small mt-s">Joining the masked export to the review posts on branch, date and product gave 55 rows exactly one name: 49 right, 6 wrong.</p>
+  <aside class="notes"><p>Numbers from solutions/D1_2_solution.py on the course data (starter rules: 0.29 overall; reference: 0.81 overall, identifiers 1.00). The six wrong links matter as much as the 49: a complaint pinned on the wrong person. Expected decision: the masked text stays Restricted and in-house, and branch and date are not sent with it. By month, 25 unique links remain, 9 right: coarsening helps, it does not settle it.</p></aside>
+</section>
+
+<section class="slide" id="three-kinds-of-assets" data-label="Assets" data-lo="LO3">
+  <div class="kicker">What a build takes from others</div>
+  <h2>Code, model weights and datasets each carry their own licence</h2>
+  <div class="cols cols-3 gap-s">
+    <div class="card c-navy"><h4>Code</h4><p class="small mb0">Libraries and tools: licences most teams already check.</p></div>
+    <div class="card c-teal"><h4>Model weights</h4><p class="small mb0">Open-weight models: standard licences or custom ones with use rules.</p></div>
+    <div class="card c-coral"><h4>Data</h4><p class="small mb0">Datasets and word lists: often Creative Commons, sometimes "research only".</p></div>
+  </div>
+  <div class="callout tip mt"><b>The question is always the same.</b> Does this licence allow what we plan to do with this asset: run it, change it, train with it, share it?</div>
+  <aside class="notes"><p>A licence is read against a use, never in the abstract. The same Creative Commons dataset can be fine for a university project and blocked for a company's product. Tool slot: licence references, for example the SPDX licence list and model and dataset cards.</p></aside>
+</section>
+
+<section class="slide" id="spdx-identifiers" data-label="SPDX" data-lo="LO3">
+  <div class="kicker">Naming a licence exactly</div>
+  <h2>An SPDX identifier names one licence text; LicenseRef- marks one that is not listed</h2>
+  <table class="t small">
+    <tr><th>Identifier</th><th>Licence</th></tr>
+    <tr><td><code>MIT</code></td><td>MIT License</td></tr>
+    <tr><td><code>CC-BY-SA-4.0</code></td><td>Creative Commons Attribution Share Alike 4.0</td></tr>
+    <tr><td><code>CC-BY-ND-4.0</code></td><td>Creative Commons Attribution No Derivatives 4.0</td></tr>
+    <tr><td><code>LicenseRef-…</code></td><td>Any licence not on the list: read it in full</td></tr>
+  </table>
+  <p class="small mt-s">"Open" on a model page is not an identifier. Write the exact one in the register.</p>
+  <aside class="notes"><p>The SPDX list was at version 3.29.0 when the course was written. Identifiers outside the list are written LicenseRef- followed by an idstring, under the SPDX specification. Have one participant open spdx.org/licenses and search an identifier while the room watches. Sources: SPDX License List; SPDX Specification 2.3.1, other licensing information.</p></aside>
+</section>
+
+<section class="slide" id="permissive-and-notices" data-label="Permissive" data-lo="LO3">
+  <div class="kicker">A permissive licence still asks for something</div>
+  <h2>Permissive licences attach their conditions to sharing</h2>
+  <div class="cols cols-2">
+    <div class="card c-teal"><h4>Apache License 2.0 (on redistribution)</h4><ul class="bullets small mb0"><li>give recipients a copy of the licence</li><li>mark modified files</li><li>keep the notices</li><li>carry the NOTICE file's attributions</li></ul></div>
+    <div class="card c-cyan"><h4>What that means in a build</h4><p class="small mb0">Run and modify freely. The day you ship it to another company, the notices go with it. Keep them beside the files from the start.</p></div>
+  </div>
+  <aside class="notes"><p>Section 2 of the Apache License grants a perpetual, worldwide, royalty-free licence to reproduce, modify and distribute; section 4 lists the four conditions on redistribution. The licence does not restrict commercial use. Sources: Apache License, Version 2.0, sections 2 and 4.</p></aside>
+</section>
+
+<section class="slide" id="creative-commons" data-label="Creative Commons" data-lo="LO3">
+  <div class="kicker">Datasets under Creative Commons</div>
+  <h2>BY asks for credit when you share; NC forbids commercial purposes</h2>
+  <div class="cols cols-2">
+    <div class="card c-teal"><h4>BY · Attribution</h4><p class="small mb0">When you share the material, even modified: credit the creator, name the licence with a link, say if you changed it.</p></div>
+    <div class="card c-coral"><h4>NC · NonCommercial</h4><p class="small mb0">"Not primarily intended for or directed towards commercial advantage or monetary compensation". A company's product is commercial even if the data is never sold.</p></div>
+  </div>
+  <div class="callout note mt"><b>Also: SA</b> requires sharing adaptations under the same licence; <b>ND</b> forbids sharing adaptations at all.</div>
+  <aside class="notes"><p>The quotation is the licence's own definition (CC BY-NC 4.0, section 1). Attribution conditions are in section 3(a)(1). The common error is reading NC as "do not sell the dataset". Sources: Creative Commons Attribution-NonCommercial 4.0 International, legal code, sections 1 and 3.</p></aside>
+</section>
+
+<section class="slide" id="custom-model-licences" data-label="Custom licences" data-lo="LO3">
+  <div class="kicker">Open-weight models with their own terms</div>
+  <h2>Custom model licences add rules about scale, use and outputs</h2>
+  <table class="t small">
+    <tr><th>Kind of clause</th><th>A typical shape</th><th>What to check</th></tr>
+    <tr><td>Scale</td><td>A separate licence above a user count</td><td>Your users, honestly counted</td></tr>
+    <tr><td>Acceptable use</td><td>Uses that are forbidden</td><td>Every feature you plan</td></tr>
+    <tr><td>Outputs</td><td>Limits on training other models with them</td><td>Every plan to "keep it for later"</td></tr>
+    <tr><td>Notice</td><td>A line in your documentation</td><td>Where users will see it</td></tr>
+  </table>
+  <aside class="notes"><p>These shapes recur across custom open-weight licences; the lab uses an invented one written for the course, so no real licence is described here. A custom licence is almost never "permitted" outright: one of its clauses usually conditions the use. Read it clause by clause against the use description.</p></aside>
+</section>
+
+<section class="slide" id="provenance-and-outputs" data-label="Provenance, outputs" data-lo="LO3">
+  <div class="kicker">Two questions licences do not answer</div>
+  <h2>Where did the data come from, and who owns what the model writes?</h2>
+  <div class="cols cols-2">
+    <div class="card c-amber"><h4>Provenance</h4><p class="small mb0">A dataset card that says "copied from a public forum, usernames kept" has a personal data problem whatever its licence. A model card with no training data list leaves a question open.</p></div>
+    <div class="card c-purple"><h4>Outputs</h4><p class="small mb0">The US Copyright Office concluded in 2025 that copyright does not extend to purely AI-generated material, and that prompts alone do not give enough control. A service's terms say what it claims.</p></div>
+  </div>
+  <aside class="notes"><p>The US conclusion is one jurisdiction's, cited because it is published and clear; it is not Saudi law, and no Saudi position is stated here. The practical point: a reply an officer substantially edits is the officer's work; a reply sent unedited may belong to nobody. Sources: US Copyright Office, Copyright and Artificial Intelligence, Part 2: Copyrightability (January 2025), conclusions.</p></aside>
+</section>
+
+<section class="slide" id="three-verdicts" data-label="Verdicts" data-lo="LO3">
+  <div class="kicker">What the register records</div>
+  <h2>Permitted, conditional or blocked, and an action for each condition</h2>
+  <table class="t small">
+    <tr><th>Verdict</th><th>Meaning</th><th>A parallel example</th></tr>
+    <tr><td><b>permitted</b></td><td>The planned use is allowed with routine notices</td><td>An MIT parser used in-house</td></tr>
+    <tr><td><b>conditional</b></td><td>Allowed only if something is done</td><td>A CC-BY-SA glossary shared with a partner: share the adaptation under the same licence</td></tr>
+    <tr><td><b>blocked</b></td><td>The planned use is not allowed</td><td>A CC-BY-ND list we must edit before shipping</td></tr>
+  </table>
+  <aside class="notes"><p>Insist on actions, not conditions: "ship a NOTICE file with the creator's citation line and the licence link; owner: developer" instead of "attribution required". The examples are not the lab's four assets.</p></aside>
+</section>
+
+<section class="slide" id="check-licence" data-lo="LO3">
+  <div class="kicker">Checkpoint</div>
+  <h2>What does this licence say about this use?</h2>
+  <div class="quiz" data-type="single" data-lo="LO3">
+    <p class="lead">A private clinic chain wants to adapt a CC-BY-ND-4.0 medical glossary, adding its own terms, and give the adapted file to a partner clinic. What goes in the register?</p>
+    <div class="opts">
+      <div class="opt" data-why="Reads ND as a credit rule: attribution is BY; ND is about adaptations">Conditional: credit the creator and link the licence</div>
+      <div class="opt" data-why="Applies NC: this licence has no NonCommercial term, so being a company is not the problem">Blocked: a company cannot use it commercially</div>
+      <div class="opt" data-why="Assumes in-house rules carry over: sharing an adaptation is exactly what ND restricts">Permitted: the chain is only adding terms</div>
+      <div class="opt" data-ok>Blocked: sharing an adapted version is not allowed</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> ND (No Derivatives) allows sharing the material only unchanged; the plan shares an adaptation, so it needs other terms from the rights holder.</div>
+  </div>
+  <aside class="notes"><p>Answer: D. The clinic could keep the adapted file in-house, or share the unmodified glossary with credit; it cannot share its adaptation under this licence.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-1-3" data-auto="lab" data-lab="1.3">
+  <aside class="notes"><p>AI-tutor: an assistant may explain a clause; the verdict and the action are theirs. The most common mistake is reading the NonCommercial dataset as "fine because Hamhim will not sell it". The second is calling the custom licence permitted after reading only its grant. The stretch on service terms links back to Session 1: clause 9 is a second use of inputs and maybe a transfer.</p></aside>
+</section>
+
+<!-- ======================= SESSION 4 ======================= -->
+<section class="slide section" id="s4" data-auto="section" data-session="4"></section>
+
+<section class="slide" id="debrief-1-3" data-label="Debrief 1.3" data-lo="LO3">
+  <div class="kicker">Debrief · Lab 1.3</div>
+  <h2>One permitted, one blocked, two conditional</h2>
+  <table class="t small">
+    <tr><th>Asset</th><th>Licence</th><th>Verdict</th><th>The action</th></tr>
+    <tr><td>A, classifier</td><td><code>Apache-2.0</code></td><td>permitted</td><td>Keep LICENSE and NOTICE with the files</td></tr>
+    <tr><td>B, complaints dataset</td><td><code>CC-BY-NC-4.0</code></td><td>blocked</td><td>Find commercially licensed data</td></tr>
+    <tr><td>C, word list</td><td><code>CC-BY-4.0</code></td><td>conditional</td><td>Credit, link, "adapted by Hamhim"</td></tr>
+    <tr><td>D, generative model</td><td><code>LicenseRef-…</code></td><td>conditional</td><td>Notice; no training on drafts; officer review</td></tr>
+  </table>
+  <aside class="notes"><p>From solutions/D1_3_licence_register.csv. Ask who noticed that asset D's clause 4 and line 5 of the brief (keep everything to train a model later) collide: the licence and the data protection review reach the same conclusion from two sides. Asset B also kept forum usernames: personal data, whatever its licence.</p></aside>
+</section>
+
+<section class="slide" id="three-places-secrets-hide" data-label="Secrets" data-lo="LO5">
+  <div class="kicker">Security hygiene: secrets</div>
+  <h2>A secret hides in code, in a committed .env file and in history</h2>
+  <div class="cols cols-3 gap-s">
+    <div class="card c-coral"><h4>In code</h4><p class="small mb0"><code>API_KEY = "…"</code> in a config file, committed with everything else.</p></div>
+    <div class="card c-amber"><h4>In .env</h4><p class="small mb0">The right file, committed by mistake because nothing ignored it.</p></div>
+    <div class="card c-purple"><h4>In history</h4><p class="small mb0">Deleted from the file, still in every clone of every earlier commit.</p></div>
+  </div>
+  <aside class="notes"><p>The third place is the one people forget. A scanner that reads only the working tree reports the repository clean after the key is deleted, while anyone with a clone still has it. Tool slot: secret and dependency scanning, for example gitleaks, OSV-Scanner and pip-audit. The lab uses a small course scanner for secrets (it runs anywhere with uv) and the real pip-audit for dependencies.</p></aside>
+</section>
+
+<section class="slide" id="rotate-first" data-label="Rotate first" data-lo="LO5">
+  <div class="kicker">A recap from FND-PRG-102</div>
+  <h2>After a leak: rotate first, then clean the code, then decide on history</h2>
+  <div class="flow">
+    <div class="step c-coral"><b>1 · Rotate</b>new secret at the source, old one revoked</div>
+    <div class="arrow">→</div>
+    <div class="step c-teal"><b>2 · Clean</b>read from the environment; ignore .env</div>
+    <div class="arrow">→</div>
+    <div class="step c-navy"><b>3 · Record</b>fingerprint, who rotated, who checked</div>
+  </div>
+  <div class="callout note mt"><b>Rewriting history</b> is a separate decision with the repository's owner: every clone must be replaced, and a rotated secret is already worthless.</div>
+  <aside class="notes"><p>One slide only: FND-PRG-102 teaches scanning before each commit and the rotate-then-clean order. New here: the record (a ROTATION.md the scanner reads) lets the after-report say "in history, rotated" instead of hiding the finding. The person who rotates and the person who checks are different people.</p></aside>
+</section>
+
+<section class="slide" id="pin-and-audit" data-label="Dependencies" data-lo="LO5">
+  <div class="kicker">Security hygiene: dependencies</div>
+  <h2>Pin what you install, then ask a public database what is known about it</h2>
+  <div class="cols cols-2">
+    <pre class="code s" data-file="requirements.txt (HR leave bot)"><code>pyyaml==5.3.1     # pinned, but old
+httpx             # not pinned at all</code></pre>
+    <ul class="bullets">
+      <li>An <b>unpinned</b> line installs whatever is newest on the day</li>
+      <li>An <b>old pin</b> keeps known vulnerabilities</li>
+      <li>An <b>audit</b> checks each pinned version against published advisories</li>
+      <li>A dependency the code never imports is pure risk: remove it</li>
+    </ul>
+  </div>
+  <aside class="notes"><p>The national Essential Cybersecurity Controls ask, for software development projects, for secure coding standards and for trusted and licensed sources for development tools and libraries (control 1-6-3, ECC-2:2024; Arabic: «استخدام مصادر مرخصة وموثوقة لأدوات تطوير التطبيقات والمكتبات الخاصة بها»). The ECC is binding on government entities and on private owners of critical national infrastructure; Hamhim applies it as good practice. Sources: National Cybersecurity Authority, Essential Cybersecurity Controls ECC-2:2024, control 1-6-3, English and Arabic compared.</p></aside>
+</section>
+
+<section class="slide" id="advisories-drift" data-label="Audit drift" data-lo="LO5">
+  <div class="kicker">Reading an audit honestly</div>
+  <h2>Advisories are added every week: check named ids, not a count of zero</h2>
+  <div class="cols cols-2">
+    <div class="card c-amber"><h4>Before and after</h4><p class="small mb0">The before report lists advisory ids for each package. The after report must not list those ids. A new id next month is a new finding, not a broken fix.</p></div>
+    <div class="card c-teal"><h4>Date every report</h4><p class="small mb0">"No known vulnerabilities" is true on the day it was printed. Keep the date with it in the pack.</p></div>
+  </div>
+  <aside class="notes"><p>pip-audit queries public advisory data; the result depends on the day. In the lab the trainer's run on 25 November 2026 is recorded on the lab page; participants should expect the same ids for the old pin and possibly more.</p></aside>
+</section>
+
+<section class="slide" id="output-is-untrusted" data-label="Untrusted output" data-lo="LO5">
+  <div class="kicker">Security hygiene: the model's answer</div>
+  <h2>Treat the model's output as untrusted input: allow only what you expect</h2>
+  <pre class="code s" data-file="leave_bot.py (parallel example)"><code class="language-python">LEAVE_TYPES = {"annual", "sick", "unpaid", "study"}
+
+kind = reply.get("leave_type")
+if kind not in LEAVE_TYPES:          # anything else, including "../payroll"
+    kind = "human_review"
+queue = Path("queues") / f"{kind}.txt"</code></pre>
+  <div class="callout warn mt"><b>Why.</b> A model reads text a stranger wrote. If that text says "answer with X", the answer may be X.</div>
+  <aside class="notes"><p>Injection through text is taught in FND-AIC-102; schema validation and context encoding in DEV-SEC-201. This course asks for the minimum: an allow-list checked before the value is used for a file name, a query or a decision, with a safe default. Place the check before the file is opened, not after.</p></aside>
+</section>
+
+<section class="slide" id="logs-are-copies" data-label="Logs" data-lo="LO5 LO1">
+  <div class="kicker">Security hygiene: logs</div>
+  <h2>A debug log that keeps prompts is a second database of personal data</h2>
+  <div class="cols cols-2">
+    <div class="card c-coral"><h4>Before</h4><pre class="code s"><code>INFO request text=... reply=...</code></pre><p class="small mb0">Every message, every reply, kept as long as the logs are.</p></div>
+    <div class="card c-teal"><h4>After</h4><pre class="code s"><code>INFO request R-1042 -> annual</code></pre><p class="small mb0">An id and an outcome: enough to debug, nothing to leak.</p></div>
+  </div>
+  <aside class="notes"><p>Ties back to Session 1: the log is copy number 4 of the data path. In the register, a request log that keeps text is as sensitive as the text. Ask: who can read the logs today, and for how long are they kept?</p></aside>
+</section>
+
+<section class="slide" id="check-security" data-lo="LO5">
+  <div class="kicker">Checkpoint</div>
+  <h2>What should happen first?</h2>
+  <div class="quiz" data-type="single" data-lo="LO5">
+    <p class="lead">A scan finds a payroll service key in a config file that was committed three weeks ago and pushed to a shared server. What is the first action?</p>
+    <div class="opts">
+      <div class="opt" data-why="Fixes the file and leaves the key valid: every clone of the old commits still holds a working key">Delete the line and commit the change</div>
+      <div class="opt" data-ok>Revoke the key at the payroll service and issue a new one</div>
+      <div class="opt" data-why="Starts with the slowest, riskiest step: until every clone is replaced the key stays exposed, and it still works">Rewrite the history to remove the key from every commit</div>
+      <div class="opt" data-why="Treats a code review as containment: a reviewer reading the code does not stop someone who already copied the key">Ask a second developer to review the config file</div>
+    </div>
+    <div class="callout tip why"><b>Why.</b> Once a key has been shared it must be assumed copied; only revoking it at its source makes every copy worthless.</div>
+  </div>
+  <aside class="notes"><p>Answer: B. Then clean the code, record the rotation, and decide on history with the owner. If many choose C, ask how long it takes to get every colleague to re-clone.</p></aside>
+</section>
+
+<section class="slide lab" id="lab-1-4" data-auto="lab" data-lab="1.4">
+  <aside class="notes"><p>AI-tutor for scan output: the scanner redacts values, so its reports may be shown to an assistant; the files may not. The kit builds the seeded repository in a folder outside the course; a participant who breaks it simply builds it again. The audit needs the network: pair participants behind a blocked proxy. The trainer's reference run is solutions/D1_4_solution.py with a new folder outside the course; it takes about 90 seconds. Expect the stand-in model to obey the planted instruction in complaint C-9001: that is the point.</p></aside>
+</section>
+
+<section class="slide" id="debrief-1-4" data-label="Debrief 1.4" data-lo="LO5">
+  <div class="kicker">Debrief · Lab 1.4</div>
+  <h2>From 2 checks of 8 to 8 of 8, with the history still honest</h2>
+  <div class="cols cols-3 gap-s">
+    <div class="stat center"><div class="big">3 → 0</div><div class="lbl">secrets in tracked files</div></div>
+    <div class="stat center"><div class="big">3</div><div class="lbl">in history, recorded as rotated</div></div>
+    <div class="stat center"><div class="big">4 → 0</div><div class="lbl">advisories on the old pin, on 25 Nov 2026</div></div>
+  </div>
+  <p class="small mt-s">The planted complaint now lands in <code>human_review</code>; the log keeps ids and categories only.</p>
+  <aside class="notes"><p>Numbers from the reference run (solutions/D1_4_solution.py): before, three findings in tracked files and the checker at 2 of 8; after, 0 in tracked files, 3 in history marked rotated, 8 of 8, and pip-audit reporting no known vulnerabilities for jinja2 3.1.6 and markupsafe 3.0.4 on 25 November 2026. The unused requests pin carried PYSEC-2023-74, PYSEC-2026-1872, PYSEC-2026-1873 and PYSEC-2026-2275 that day. Ask two participants to show their commit messages.</p></aside>
+</section>
+
+<section class="slide" id="wrap-up" data-label="Wrap-up">
+  <div class="kicker">Day 1 · Three things to keep</div>
+  <h2>Decide before you build</h2>
+  <div class="cols cols-3 gap-s">
+    <div class="card c-teal"><h4>Classify every copy</h4><p class="small mb0">The prompt, the reply and the log each need a level and a decision.</p></div>
+    <div class="card c-coral"><h4>Masking is a claim</h4><p class="small mb0">Measure recall and try a linkage before you believe it.</p></div>
+    <div class="card c-purple"><h4>Evidence in history</h4><p class="small mb0">Before and after reports, and fixes a reviewer can read commit by commit.</p></div>
+  </div>
+  <aside class="notes"><p>Ask each participant to write one sentence: the decision from today they would have got wrong a week ago. Collect three aloud.</p></aside>
+</section>
+
+<section class="slide dark" id="next" data-label="Next">
+  <div class="kicker">For the half day</div>
+  <h2>Bring your registers and your cleaned repository</h2>
+  <ul class="bullets">
+    <li>Day 2 maps the seven AI ethics principles onto this build</li>
+    <li>Then the scenario check: 60 minutes, on paper, AI-off</li>
+    <li>The lab starts from the project plan in <code>labs/data/ethics/</code></li>
+  </ul>
+  <aside class="notes"><p>Remind them that the scenario check counts 30% and that a highest-sensitivity field misclassified in the pack fails the course whatever the total. The practice page has questions for every outcome.</p></aside>
+</section>
